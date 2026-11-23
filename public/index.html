@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Omoggle</title>
+<meta name="theme-color" content="#0b0b10">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<section id="home" class="screen">
+  <div class="card">
+    <h1>omoggle</h1>
+    <p class="sub">1v1 video duels. Code required.</p>
+    <input id="code" maxlength="6" placeholder="CODE" autocomplete="off" autocapitalize="characters" spellcheck="false">
+    <button id="join" class="primary">Join duel</button>
+    <div class="or">or</div>
+    <input id="hostKey" type="password" placeholder="Host key" autocomplete="off" hidden>
+    <button id="create">Create duel</button>
+    <p id="err" class="err"></p>
+    <p class="fine">18+. Video is peer-to-peer and never recorded.</p>
+  </div>
+</section>
+
+<section id="duel" class="screen" hidden>
+  <div class="stage">
+    <video id="remote" autoplay playsinline></video>
+    <video id="local" autoplay playsinline muted></video>
+    <div class="top">
+      <span id="badge" class="badge">—</span>
+      <span id="score" class="badge">0 – 0</span>
+      <span id="codeTag" class="badge"></span>
+    </div>
+    <div id="center" class="center"></div>
+    <div id="rate" class="rate" hidden>
+      <div class="rt">Rate your opponent</div>
+      <div id="nums" class="nums"></div>
+    </div>
+    <div class="bar">
+      <button id="mic" class="ico" title="Mute">🎙</button>
+      <button id="action" class="primary">Ready</button>
+      <button id="cam" class="ico" title="Camera">📷</button>
+      <button id="leave" class="ico danger" title="Leave">✕</button>
+    </div>
+  </div>
+</section>
+<script src="/app.js"></script>
+</body>
+</html>

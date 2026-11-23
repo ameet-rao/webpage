@@ -1,0 +1,13 @@
+{
+  "name": "omoggle",
+  "version": "1.0.0",
+  "description": "Code-gated 1v1 video duels",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/e2e.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "ws": "^8.18.0" },
+  "license": "MIT"
+}
