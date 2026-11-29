@@ -111,6 +111,7 @@ function doPost(e) {
     try { b = JSON.parse((e.postData && e.postData.contents) || '{}'); } catch (err) { b = {}; }
     b = Object.assign({}, e.parameter || {}, b);
     auth_(b.key);
+    if (b.action === 'process') return process_();
     return withLock_(() => {
       switch (b.action || 'add') {
         case 'add': return add_(b);
@@ -257,6 +258,45 @@ function check_(b) {
   if (!r) throw new Error('not found');
   setCell_(sh, r, 'results', 'done', bool_(b.done) ? 'TRUE' : 'FALSE');
   return { ok: true };
+}
+
+/* ------------------------------------------------------------------ process now */
+
+/**
+ * "Process now": refresh agent/queue.json, then fire the Claude scheduled task through its API trigger.
+ * Needs two Script Properties (Project Settings ▸ Script properties):
+ *   FIRE_URL   = https://api.anthropic.com/v1/claude_code/routines/trig_…/fire
+ *   FIRE_TOKEN = the token shown once when you add the API trigger
+ */
+function process_() {
+  tick();
+  const p = props_();
+  const url = p.getProperty('FIRE_URL');
+  const token = p.getProperty('FIRE_TOKEN');
+  if (!url || !token) return { ok: true, fired: false, reason: 'not_configured' };
+  const res = UrlFetchApp.fetch(url, {
+    method: 'post',
+    contentType: 'application/json',
+    headers: {
+      Authorization: 'Bearer ' + token,
+      'anthropic-beta': 'experimental-cc-routine-2026-04-01',
+      'anthropic-version': '2023-06-01',
+    },
+    payload: JSON.stringify({ text: 'Manual "Process now" from the Daily Dump app. queue.json was just refreshed.' }),
+    muteHttpExceptions: true,
+  });
+  const code = res.getResponseCode();
+  if (code === 429) throw new Error('Claude is rate-limiting runs, try again in a bit');
+  if (code === 401 || code === 403) throw new Error('FIRE_TOKEN was rejected, regenerate it');
+  if (code >= 300) throw new Error('Claude returned ' + code);
+  let j = {};
+  try { j = JSON.parse(res.getContentText()); } catch (err) { /* ignore */ }
+  return { ok: true, fired: true, session_url: j.claude_code_session_url || '' };
+}
+
+/** Run this once from the editor after adding FIRE_URL / FIRE_TOKEN: approves the new permission and fires a test run. */
+function testProcess() {
+  Logger.log(JSON.stringify(process_()));
 }
 
 /* ------------------------------------------------------------------ agent bridge */

@@ -63,12 +63,23 @@ Before you set up the backend, you can tap **Try with sample data** to look arou
 
 The backend figures out whether something is a link, repo or text, and stamps it with today's date (New York time). Thumbnails for Shortcut uploads are filled in automatically the next time the app loads that day.
 
-## 4. Evening agent (Claude scheduled task)
+## 4. Evening agent + "Process now"
 
-1. In Claude, make sure the **Google Drive**, **Google Calendar** and **Firecrawl** connectors are connected.
-2. Create a scheduled task that runs daily at **6:47 pm** (America/New_York) and uses the prompt in [`agent/PROMPT.md`](agent/PROMPT.md). Put your outbox folder ID into it.
-3. Run it once by hand on a sample day (milestone M4). Check that `results` fills in the Sheet within about 5 minutes and that a second run adds nothing new.
-4. In the app, go to Settings ▸ **Process now** and paste the link to your scheduled task. The button in the Tonight tab opens that link.
+The scheduled task **Daily Dump** runs daily at 6:47 pm ET with the prompt in [`agent/PROMPT.md`](agent/PROMPT.md) and the Google Drive, Google Calendar and Firecrawl connectors.
+
+To make the app's **Process now** button start it:
+
+1. Open <https://claude.ai/code/routines>, click **Daily Dump**, then **⋯ ▸ Edit**.
+2. In the **Trigger** row, click **+ ▸ API**. Copy the **Fire URL**, then click **Generate token** and copy the token. It's only shown once.
+3. In Apps Script, go to **Project Settings** (gear) ▸ **Script Properties** ▸ **Add script property** and add two properties:
+   - `FIRE_URL` = the Fire URL
+   - `FIRE_TOKEN` = the token
+   Then click **Save script properties**.
+4. Paste the latest [`apps-script/Code.gs`](apps-script/Code.gs) over your current code and save.
+5. Pick **`testProcess`** in the function dropdown and click **Run**. Approve the new permission ("Connect to an external service"). The log should say `"fired":true`, and a run starts in Claude.
+6. Go to **Deploy ▸ Manage deployments ▸ pencil ▸ Version: New version ▸ Deploy**.
+
+From then on, tapping **Process now** refreshes the queue, starts Claude, and shows "Claude is working…". The checklist appears by itself when the results land, usually within a few minutes.
 
 ## Troubleshooting
 
@@ -77,6 +88,7 @@ The backend figures out whether something is a link, repo or text, and stamps it
 | "Check your secret key" | The key in the app doesn't match the `KEY` Script Property. |
 | "Couldn't reach the script" | Use the `/exec` URL (not `/dev`), and check that access is set to **Anyone**. |
 | Items stay at "N waiting" | You're offline, or the script is erroring. Open Apps Script ▸ Executions. |
+| Process now says "Update your Apps Script deployment" | You skipped step 6 above. |
 | Results never show up | Look in `Daily Dump/outbox/` for an `ERROR - …` file. It means the agent wrote invalid JSON. |
 | Haptics don't fire on iPhone | They need iOS 18 or later, and they only fire on taps (iOS doesn't allow them otherwise). |
 | Mic button missing | Your browser has no speech recognition. Use the mic on the keyboard instead. |

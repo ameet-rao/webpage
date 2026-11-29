@@ -271,6 +271,11 @@ main.dayswap{animation:dayswap .5s var(--out)}
 .btn.ghost{background:var(--surface);color:var(--text);border:1px solid var(--line-2)}
 .btn.block{width:100%}
 .btn[disabled]{opacity:.5;pointer-events:none}
+.btn.working{opacity:1;pointer-events:none}
+.btn.working svg{animation:spin 1.4s linear infinite}
+.waiting.working .orb i{animation-duration:3s}
+.waiting.working .orb i:nth-child(2){animation-duration:2s}
+.waiting.working .orb i:nth-child(3){animation-duration:1.2s}
 
 .progress{display:flex;align-items:center;gap:12px;margin:4px 2px 14px}
 .progress .lbl{font-size:13px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -449,6 +454,7 @@ main.dayswap{animation:dayswap .5s var(--out)}
         <div class="progress" id="progress"><span class="lbl" id="progLbl"></span><div class="bar"><i id="progBar"></i></div></div>
         <div class="summary" id="summary" hidden><div class="lbl">From Claude</div><p id="sumText"></p><ul class="events" id="events"></ul></div>
         <div class="results" id="results"></div>
+        <div id="moreWrap" style="text-align:center;margin:18px 0 4px" hidden><button class="btn ghost" id="processMore"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>Process new items</span></button></div>
         <div id="shotsWrap" hidden>
           <div class="divider"><span>Screenshots</span></div>
           <div class="shots" id="shots"></div>
@@ -940,14 +946,26 @@ function resInner(r) {
       ${srcs.length ? `<div class="srcs">${srcs.map((s) => `<a href="${esc(s)}" target="_blank" rel="noopener">${esc(host(s))}</a>`).join('')}</div>` : ''}
     </div>`;
 }
+function renderProcessButtons(v) {
+  const w = working();
+  const fresh = v.inbox.filter((i) => i.status !== 'processed' && i.status !== 'failed' && !i.pending).length;
+  $('#moreWrap').hidden = !(fresh && v.results.length) && !w;
+  [$('#processBtn'), $('#processMore')].forEach((b) => {
+    b.classList.toggle('working', !!w);
+    b.querySelector('span').textContent = w ? 'Claude is working…' : b.id === 'processBtn' ? 'Process now' : `Process ${fresh} new item${fresh === 1 ? '' : 's'}`;
+  });
+  $('#waiting').classList.toggle('working', !!w);
+}
 function renderTonight(v) {
+  renderProcessButtons(v);
   const has = v.results.length || v.notes?.summary;
   $('#waiting').hidden = !!has;
   $('#tonight').hidden = !has;
   if (!has) {
     const n = v.inbox.filter((i) => i.status !== 'processed').length;
     const isToday = S.date === today();
-    $('#waitText').textContent = !v.inbox.length && !v.notes?.raw_notes
+    $('#waitText').textContent = working() ? 'Claude is researching your dump. Results show up here as soon as they land — usually a few minutes.'
+      : !v.inbox.length && !v.notes?.raw_notes
       ? (isToday ? `Nothing in today’s dump yet. Claude checks in around ${RUN_TIME}.` : 'Nothing was dumped this day.')
       : `${n} item${n === 1 ? '' : 's'} queued. Claude processes your dump around ${RUN_TIME}.`;
     return;
@@ -1398,21 +1416,54 @@ $('#shots').addEventListener('click', (e) => {
   const it = dayView(S.date).inbox.find((i) => i.id === el.dataset.key);
   if (it?.thumb) openLightbox(it);
 });
-$('#processBtn').onclick = async () => {
+/* process now: fire the scheduled task through Apps Script, then poll for results */
+const working = () => { const w = ls.get('dd.working', null); return w && w.until > Date.now() ? w : null; };
+let pollT;
+function startPolling() {
+  clearInterval(pollT);
+  pollT = setInterval(async () => {
+    const w = working();
+    if (!w) { clearInterval(pollT); render(); return; }
+    await refresh(w.date, true);
+    const v = dayView(w.date);
+    const left = v.inbox.filter((i) => i.status === 'new' && !i.pending).length;
+    if (v.results.length > w.baseline && !left) {
+      ls.set('dd.working', null); clearInterval(pollT);
+      if (S.date === w.date) { setView('tonight'); Haptics.success(); }
+      toast('Your list is ready ✦');
+      render();
+    }
+  }, 20000);
+}
+async function processNow() {
+  if (working()) return;
   if (cfg.demo) {
-    const btn = $('#processBtn'); btn.disabled = true; btn.querySelector('span').textContent = 'Processing…';
+    ls.set('dd.working', { date: S.date, until: Date.now() + 1500, baseline: 0 }); render();
     await sleep(1400);
     const n = Demo.run(S.date);
-    btn.disabled = false; btn.querySelector('span').textContent = 'Process now';
-    await refresh(S.date, true);
+    ls.set('dd.working', null);
+    await refresh(S.date, true); render();
     n ? (Haptics.success(), toast(`${n} item${n > 1 ? 's' : ''} processed`)) : toast('Nothing new to process');
     return;
   }
   if (!configured()) { openSettings(true); return; }
   Haptics.light();
-  window.open(cfg.processUrl || 'https://claude.ai/code', '_blank', 'noopener');
-  toast('Ask Claude: “run my daily dump”');
-};
+  await flush();
+  const baseline = dayView(S.date).results.length;
+  ls.set('dd.working', { date: S.date, until: Date.now() + 15 * 60e3, baseline }); render();
+  try {
+    const j = await api('process');
+    if (j.fired) { toast('Claude is on it ✦'); startPolling(); return; }
+    ls.set('dd.working', null); render();
+    toast('Add FIRE_URL and FIRE_TOKEN in Apps Script first');
+    if (cfg.processUrl) window.open(cfg.processUrl, '_blank', 'noopener');
+  } catch (e) {
+    ls.set('dd.working', null); render(); Haptics.warn();
+    toast(/unknown action/i.test(e.message) ? 'Update your Apps Script deployment (new version)' : e.server ? e.message : 'Couldn’t reach the script');
+  }
+}
+$('#processBtn').onclick = processNow;
+$('#processMore').onclick = processNow;
 
 // header glass on scroll
 let ticking = false;
@@ -1512,6 +1563,7 @@ async function boot() {
   refresh(S.date, true);
   flush();
   consumeShare();
+  if (working()) startPolling();
   if (!configured()) setTimeout(() => openSettings(true), 900);
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 }
