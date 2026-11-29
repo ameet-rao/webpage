@@ -1192,7 +1192,7 @@ function openSettings(welcome) {
     <p class="help" style="text-align:center;opacity:.7">Daily Dump · v1.0</p>`,
   (b) => {
     $('#sConnect', b).onclick = async () => {
-      const url = $('#sUrl', b).value.trim(), key = $('#sKey', b).value.trim();
+      const url = $('#sUrl', b).value.trim().replace(/\?.*$/, ''), key = $('#sKey', b).value.trim();
       if (!/^https:\/\/script\.google(usercontent)?\.com\//.test(url)) { Haptics.warn(); toast('That doesn’t look like an Apps Script URL'); return; }
       if (!key) { Haptics.warn(); toast('Add your secret key'); return; }
       const btn = $('#sConnect', b); btn.disabled = true; btn.textContent = 'Connecting…';
@@ -1205,7 +1205,14 @@ function openSettings(welcome) {
         closeSheet(); setSync(); refresh(S.date); flush();
       } catch (e) {
         Object.assign(cfg, prev); Haptics.warn();
-        toast(e.server ? e.message : 'Couldn’t reach the script');
+        let msg = e.server ? e.message : 'Couldn’t reach the script';
+        if (!e.server) {
+          // Distinguish "offline" from "script answered but not readable" (usually a sign-in page).
+          try { await fetch(url + '?action=ping', { mode: 'no-cors' }); msg = 'Script needs sign-in: set access to “Anyone”'; }
+          catch { msg = navigator.onLine ? 'Can’t reach script.google.com' : 'You’re offline'; }
+        }
+        if (/unauthorized/i.test(msg)) msg = 'Wrong secret key';
+        toast(msg);
         btn.disabled = false; btn.textContent = 'Connect';
       }
     };
