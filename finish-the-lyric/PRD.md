@@ -20,12 +20,12 @@ A song plays with karaoke lyrics. The music stops mid-song and you sing the next
 | Works with audio files you already own | Streaming from Spotify, Apple Music or iTunes previews (you can't choose which 30 s you get) |
 
 ## 3. Audio source decision
+**Goal:** the clip and its instrumental are served with the page (`audio/we-found-love.mp3`, `audio/we-found-love.bed.mp3`), so it plays with no upload. The page already looks for them there first.
+**Status:** not hosted yet. Committing them makes them downloadable by anyone, because the repo is public, so that step is waiting for the owner's approval. Until then the page asks for the MP3 once and keeps it in the browser (IndexedDB).
 
-Use audio files you already own, loaded from your device. They are stored only in that browser's IndexedDB. Don't commit or post the MP3s publicly; `audio/*.mp3` is git-ignored.
-
-Optional extras per song, each made once offline:
-- **Instrumental** (`*.bed.mp3`): keeps the beat going while you sing. Without one, the app low-passes the original, keeping the kick and bass but making the words unintelligible.
-- **Vocal pitch reference:** pitch scoring is much more accurate against an isolated vocal. Make one with Demucs (`demucs --two-stems=vocals`).
+Extras for each song, made once offline:
+- **Instrumental** (`*.bed.mp3`): keeps the beat going while you sing. Without one, the app low-passes the original.
+- **Vocal pitch reference:** from Demucs (`demucs --two-stems=vocals`) → pYIN, stored as numbers in the page.
 
 ## 4. User flow
 
@@ -65,14 +65,31 @@ For when you can't sing out loud: type the lines during the 25 s. Only lyrics ar
 
 $$L = 10\cdot\frac{\sum_i c_i}{N_{\text{words}}}$$
 
-### 5.2 Pitch $P$ (25%): the shape of the melody, not the key
-1. Track your pitch with YIN at about 60 fps from the mic. The reference comes from the isolated vocal (pYIN, 20 ms frames).
-2. Take a 50 ms median of each, then subtract each one's median. This makes the key irrelevant.
-3. Distance is octave-folded: $d(u,r)=\big|\,((u-r) \bmod 12) - 6\,\big|$ mapped into $[0,6]$, so singing an octave lower is not penalized.
-4. Dynamic time warping (DTW) over the two contours absorbs small timing differences. The best transposition offset in $[-2, 2]$ semitones is used.
-5. The mean error $\bar e$ (in semitones) maps to a score, scaled by how much you actually sang:
+### 5.2 Pitch $P$ (25%): only the ups and downs
+You don't have to sound like the original singer. Any voice, key, octave or vocal range scores 10 if the melody rises and falls in the same places.
 
-$$P = 10\cdot\operatorname{clamp}\!\left(\frac{3.0-\bar e}{2.5}\right)\cdot\sqrt{\operatorname{clamp}\!\left(\frac{\text{your voiced time}}{0.5\cdot\text{original voiced time}}\right)}$$
+1. **Tracking.** YIN pitch tracking at about 60 fps from the mic. The reference is the isolated vocal (Demucs → pYIN with a 180 Hz floor, octave errors folded toward the melody's median).
+2. **Cleanup.** 40 ms bins. Octave slips are folded toward the singer's own typical pitch ($\pm 8.5$ semitones), spikes are removed and the result is median-smoothed.
+3. **Notes.** Each track is cut into notes: stable stretches whose pitch changes by more than 0.9 semitones become new notes.
+4. **Where you sang it.** One time offset $\delta \in [-0.8, 2.4]$ s is found for the whole attempt, and each line can adjust it by $\pm 0.17$ s. Lateness is Timing's job, so it isn't charged twice.
+5. **Two checks per line:**
+   - **Moves $M$:** at every note change in the original, did your voice go the same way (up, down or level) within $\pm 60$ ms? Your threshold scales with your own range, so a narrow voice still counts. Guessing is corrected for, because a random voice gets about half right: $M = \operatorname{clamp}\big((\text{hit rate} - 0.4)/0.55\big)$.
+   - **Shape $H$:** both curves are z-scored, which removes key and range: $z = (m-\mu)/\sigma$. Then the mean distance is taken with $\pm 80$ ms of slack: $H = \operatorname{clamp}\big((1.0 - \bar d)/0.65\big)$. A monotone ($\sigma < 0.45$) gets almost no shape credit.
+6. **Line score.** Both checks must agree: $\ell = \sqrt{M \cdot H}\cdot\sqrt{\text{sung fraction}}$.
+7. **Generous curve:** $P = 10\cdot\operatorname{clamp}\!\big((\bar\ell - 0.28)/0.5\big)^{0.8}$, so a right-shaped melody maxes out.
+
+The results sheet shows a **Melody check** for each line: your curve (green, mapped into the original's key) over the original (grey), with a dot at every up or down, filled if you hit it and hollow if you missed it. It adds a tip on which line drifted most.
+
+**Calibration** (synthetic singers, then the real mic pipeline):
+
+| Singer | $P$ |
+|---|---|
+| Original vocal, any octave or key; 40% or 180% range; wobbly with vibrato; 0.35 s late with octave slips | 10.0 |
+| Right ups and downs with wrong step sizes; a messy amateur (wobbly timing, noise, gaps) | 10.0 |
+| Half right, then drifting flat | 4.3 |
+| Random sliding voice / random notes | 0–6.7 |
+| Upside-down melody, monotone speaking, silence | 0 |
+| **Real mic pipeline:** Rihanna's vocal / the same an octave lower and 2 s late | 10.0 / 9.95 |
 
 ### 5.3 Timing $T$ (25%)
 For each hidden line $k$ (window = original start − 0.35 s to end + 0.35 s):
@@ -96,11 +113,11 @@ The MVP has one song, so it shows $10S$ out of 100.
 ### 5.5 Test results (automated, headless Chromium with a fake mic)
 | Input | L | P | T | Grade |
 |---|---|---|---|---|
-| The original vocal, on time, plus one misheard word ("face") | 9.5 | 8.7 | 9.5 | A |
-| The same vocal an **octave lower** and **2 s late**, no words | 0 | 8.0 | 4.0 | F |
+| The original vocal, on time, plus one misheard word ("face") | 9.5 | 10 | 9.5 | A |
+| The same vocal an **octave lower** and **2 s late**, same words | 9.5 | 9.95 | 4.1 | B+ |
 | Silence | 0 | 0 | 0 | F |
 
-So the octave and key are ignored, lateness is penalized, and silence scores zero.
+So the octave and key are ignored, lateness costs only Timing, and silence scores zero.
 
 ## 6. Daily, streak, share
 - The first finished round each day is official. Replays are "practice" and don't change the score or streak.
