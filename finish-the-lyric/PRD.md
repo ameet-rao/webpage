@@ -20,8 +20,7 @@ A song plays with karaoke lyrics. The music stops mid-song and you sing the next
 | Works with audio files you already own | Streaming from Spotify, Apple Music or iTunes previews (you can't choose which 30 s you get) |
 
 ## 3. Audio source decision
-**Goal:** the clip and its instrumental are served with the page (`audio/we-found-love.mp3`, `audio/we-found-love.bed.mp3`), so it plays with no upload. The page already looks for them there first.
-**Status:** not hosted yet. Committing them makes them downloadable by anyone, because the repo is public, so that step is waiting for the owner's approval. Until then the page asks for the MP3 once and keeps it in the browser (IndexedDB).
+The clip and its instrumental are **hosted with the page** (`audio/we-found-love.mp3`, `audio/we-found-love.bed.mp3`), so the game plays with no upload. The owner approved this knowing the repo is public, so anyone with the link can download them. A file picker remains only as a fallback if the download fails.
 
 Extras for each song, made once offline:
 - **Instrumental** (`*.bed.mp3`): keeps the beat going while you sing. Without one, the app low-passes the original.
