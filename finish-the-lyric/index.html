@@ -224,6 +224,17 @@ body.ph-listen .ctx .line{font-size:clamp(28px,7.4vw,42px);margin-bottom:16px}
 .row.na .track i{background:rgba(255,255,255,.2);box-shadow:none}
 .row .v{text-align:right;font-weight:900;font-size:20px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 .row .v span{font-size:12px;color:var(--mute);font-weight:700}
+.mel{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);opacity:0;transform:translateY(10px);transition:opacity .5s var(--ease),transform .6s var(--ease)}
+.mel.in{opacity:1;transform:none}
+.mel-h{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;margin-bottom:8px}
+.mel-h b{font-weight:800}.mel-h span{color:var(--sub);font-weight:600}
+.mel-row{display:grid;grid-template-columns:52px 1fr 40px;gap:10px;align-items:center;margin:6px 0}
+.mel-row .ln{font-size:11px;font-weight:800;color:var(--mute);text-transform:uppercase;letter-spacing:.08em}
+.mel-row canvas{width:100%;height:44px;display:block;border-radius:8px;background:rgba(255,255,255,.04)}
+.mel-row .ct{font-size:12px;font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
+.mel-leg{display:flex;gap:14px;font-size:11px;color:var(--mute);margin-top:6px;font-weight:600}
+.mel-leg i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.mel-tip{font-size:12px;color:var(--sub);margin-top:8px;line-height:1.45}
 .total{display:flex;align-items:center;gap:16px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line);opacity:0;transition:opacity .6s}
 .total.in{opacity:1}
 .grade{width:76px;height:76px;flex:none;border-radius:18px;background:var(--green);color:#000;display:grid;place-items:center;font-size:36px;font-weight:900;letter-spacing:-.04em;transform:scale(0) rotate(-12deg)}
@@ -311,6 +322,12 @@ body.ph-listen .ctx .line{font-size:clamp(28px,7.4vw,42px);margin-bottom:16px}
   <div class="row" data-k="L"><div class="k">Lyrics<small>50%</small></div><div class="track"><i></i></div><div class="v"><b>0.0</b><span>/10</span></div></div>
   <div class="row" data-k="P"><div class="k">Pitch<small>25%</small></div><div class="track"><i></i></div><div class="v"><b>0.0</b><span>/10</span></div></div>
   <div class="row" data-k="T"><div class="k">Timing<small>25%</small></div><div class="track"><i></i></div><div class="v"><b>0.0</b><span>/10</span></div></div>
+  <div class="mel" id="mel" hidden>
+    <div class="mel-h"><b>Melody check</b><span id="melSum"></span></div>
+    <div id="melRows"></div>
+    <div class="mel-leg"><span><i style="background:rgba(255,255,255,.55)"></i>Original</span><span><i style="background:var(--green)"></i>You (any key)</span><span>● hit &nbsp;○ missed</span></div>
+    <div class="mel-tip" id="melTip"></div>
+  </div>
   <div class="total" id="total">
     <div class="grade" id="grade">A</div>
     <div><div class="s"><b id="sVal">0.0</b><span> / 10</span></div><div class="f" id="sFormula"></div></div>
@@ -351,7 +368,7 @@ const SONG = {
   ],
 };
 /* [songTime, midi|null] every 20 ms from the isolated vocal */
-const REF_PITCH = [[13.41,70.0],[13.43,69.8],[13.45,69.8],[13.47,69.8],[13.49,70.0],[13.51,70.1],[13.53,70.2],[13.55,70.2],[13.57,70.0],[13.59,69.9],[13.61,69.9],[13.63,70.0],[13.65,70.2],[13.67,70.4],[13.69,70.4],[13.71,70.1],[13.73,69.9],[13.75,69.9],[13.77,69.9],[13.79,69.9],[13.81,70.0],[13.83,70.1],[13.85,70.0],[13.87,69.9],[13.89,69.9],[13.91,69.8],[13.93,69.9],[13.95,70.0],[13.97,70.3],[13.99,70.5],[14.01,70.5],[14.03,70.4],[14.05,70.3],[14.07,70.0],[14.09,69.9],[14.11,70.0],[14.13,null],[14.15,null],[14.17,60.1],[14.19,60.3],[14.21,60.7],[14.23,60.8],[14.25,60.9],[14.27,61.0],[14.29,61.0],[14.31,61.1],[14.33,61.2],[14.35,61.3],[14.37,61.5],[14.39,61.5],[14.41,null],[14.43,null],[14.45,null],[14.47,71.5],[14.49,71.7],[14.51,72.3],[14.53,72.9],[14.55,73.1],[14.57,71.4],[14.59,null],[14.61,null],[14.63,73.4],[14.65,73.5],[14.67,73.3],[14.69,73.1],[14.71,73.1],[14.73,73.0],[14.75,73.0],[14.77,72.9],[14.79,72.9],[14.81,72.9],[14.83,72.9],[14.85,72.9],[14.87,72.8],[14.89,72.6],[14.91,72.1],[14.93,71.4],[14.95,71.1],[14.97,71.0],[14.99,71.0],[15.01,71.0],[15.03,71.0],[15.05,71.0],[15.07,71.0],[15.09,71.0],[15.11,71.0],[15.13,71.0],[15.15,70.9],[15.17,70.9],[15.19,70.9],[15.21,71.0],[15.22,71.1],[15.24,71.1],[15.27,71.2],[15.29,71.1],[15.3,70.9],[15.32,70.5],[15.35,70.0],[15.37,69.4],[15.38,69.0],[15.4,68.8],[15.43,68.7],[15.45,68.9],[15.46,69.1],[15.48,69.3],[15.51,69.8],[15.53,70.0],[15.54,70.1],[15.56,70.0],[15.59,69.9],[15.61,69.9],[15.62,69.9],[15.64,70.0],[15.66,70.0],[15.68,70.0],[15.7,70.0],[15.72,70.0],[15.74,70.0],[15.76,70.0],[15.78,69.5],[15.8,68.7],[15.82,68.3],[15.84,68.1],[15.86,68.1],[15.88,68.2],[15.9,68.3],[15.92,68.9],[15.94,69.1],[15.96,69.5],[15.98,69.8],[16.0,70.1],[16.02,null],[16.04,null],[16.06,66.2],[16.08,66.1],[16.1,66.0],[16.12,66.0],[16.14,65.8],[16.16,65.7],[16.18,65.8],[16.2,65.9],[16.22,66.0],[16.24,66.1],[16.26,66.1],[16.28,66.1],[16.3,66.0],[16.32,65.9],[16.34,65.8],[16.36,65.8],[16.38,65.9],[16.4,66.0],[16.42,66.1],[16.44,66.1],[16.46,66.1],[16.48,66.0],[16.5,65.9],[16.52,65.9],[16.54,66.0],[16.56,66.1],[16.58,66.1],[16.6,66.1],[16.62,66.0],[16.64,66.0],[16.66,65.9],[16.68,65.9],[16.7,66.0],[16.72,66.1],[16.74,66.1],[16.76,66.1],[16.78,66.1],[16.8,66.0],[16.82,66.0],[16.84,65.9],[16.86,65.9],[16.88,66.0],[16.9,66.1],[16.92,66.2],[16.94,66.2],[16.96,66.0],[16.98,65.9],[17.0,65.9],[17.02,66.0],[17.04,66.1],[17.06,66.2],[17.08,66.1],[17.1,66.0],[17.12,65.9],[17.14,65.9],[17.16,66.0],[17.18,66.0],[17.2,66.1],[17.22,66.1],[17.24,66.1],[17.26,66.0],[17.28,66.0],[17.3,66.0],[17.32,66.0],[17.34,66.0],[17.36,66.1],[17.38,66.1],[17.4,66.1],[17.42,66.1],[17.44,66.0],[17.46,65.9],[17.48,66.0],[17.5,66.0],[17.52,66.1],[17.54,66.2],[17.56,null],[17.58,null],[17.6,null],[17.62,null],[17.64,null],[17.66,65.9],[17.68,65.9],[17.7,65.9],[17.72,65.9],[17.74,65.8],[17.76,65.7],[17.78,65.7],[17.8,65.8],[17.82,66.0],[17.84,66.1],[17.86,66.1],[17.88,66.1],[17.9,66.1],[17.92,66.0],[17.94,66.1],[17.96,65.9],[17.98,65.9],[18.0,null],[18.02,null],[18.04,65.1],[18.06,65.0],[18.08,65.0],[18.1,65.0],[18.12,65.0],[18.14,65.0],[18.16,65.1],[18.18,65.2],[18.2,null],[18.22,null],[18.24,null],[18.26,null],[18.28,null],[18.3,null],[18.32,null],[18.34,null],[18.36,null],[18.38,null],[18.4,null],[18.42,null],[18.44,null],[18.46,null],[18.48,null],[18.5,null],[18.52,null],[18.54,65.4],[18.56,65.3],[18.58,66.8],[18.6,68.8],[18.62,69.3],[18.64,69.4],[18.66,69.6],[18.68,69.7],[18.7,70.0],[18.72,70.1],[18.74,70.0],[18.76,70.0],[18.78,70.1],[18.8,70.1],[18.82,70.0],[18.84,69.8],[18.86,69.9],[18.88,69.9],[18.9,69.9],[18.92,70.0],[18.94,70.0],[18.96,70.0],[18.98,70.0],[19.0,70.0],[19.02,70.0],[19.04,70.0],[19.06,70.0],[19.08,70.0],[19.1,70.0],[19.12,70.0],[19.14,70.0],[19.16,70.0],[19.18,70.0],[19.2,70.0],[19.22,70.0],[19.24,70.0],[19.26,70.0],[19.28,70.0],[19.3,70.0],[19.32,70.0],[19.34,70.0],[19.36,70.0],[19.38,70.0],[19.4,70.0],[19.42,70.1],[19.44,70.1],[19.46,70.0],[19.48,70.0],[19.5,69.9],[19.52,69.8],[19.54,69.7],[19.56,69.5],[19.58,69.3],[19.59,null],[19.61,null],[19.64,null],[19.66,null],[19.68,null],[19.7,null],[19.71,null],[19.73,null],[19.75,null],[19.77,66.2],[19.8,66.2],[19.82,66.1],[19.84,66.1],[19.86,66.0],[19.88,65.9],[19.89,65.9],[19.91,65.9],[19.93,65.9],[19.95,65.9],[19.98,66.0],[20.0,66.0],[20.02,66.0],[20.03,66.0],[20.05,66.0],[20.07,66.1],[20.09,66.0],[20.11,66.0],[20.13,65.9],[20.15,65.8],[20.17,65.7],[20.19,65.2],[20.21,63.1],[20.23,61.9],[20.25,62.5],[20.27,62.9],[20.29,63.1],[20.31,63.1],[20.33,63.1],[20.35,63.1],[20.37,63.1],[20.39,63.3],[20.41,64.4],[20.43,64.9],[20.45,65.0],[20.47,65.0],[20.49,65.0],[20.51,65.0],[20.53,65.0],[20.55,65.0],[20.57,65.0],[20.59,65.0],[20.61,65.0],[20.63,65.0],[20.65,64.9],[20.67,64.8],[20.69,65.1],[20.71,66.0],[20.73,66.1],[20.75,66.0],[20.77,66.0],[20.79,66.0],[20.81,66.0],[20.83,66.0],[20.85,66.0],[20.87,65.6],[20.89,65.0],[20.91,65.0],[20.93,65.0],[20.95,65.2],[20.97,65.4],[20.99,65.6],[21.01,65.8],[21.03,65.9],[21.05,65.9],[21.07,65.9],[21.09,65.9],[21.11,65.9],[21.13,66.0],[21.15,66.0],[21.17,66.1],[21.19,66.1],[21.21,66.0],[21.23,65.9],[21.25,65.7],[21.27,65.7],[21.29,65.7],[21.31,65.8],[21.33,66.0],[21.35,66.0],[21.37,66.0],[21.39,66.0],[21.41,65.9],[21.43,65.9],[21.45,66.0],[21.47,null],[21.49,null],[21.51,null],[21.53,null],[21.55,null],[21.57,null],[21.59,null],[21.61,66.0],[21.63,66.1],[21.65,66.3],[21.67,66.2],[21.69,null],[21.71,null],[21.73,null],[21.75,null],[21.77,null],[21.79,null],[21.81,null],[21.83,null],[21.85,null],[21.87,null],[21.89,null],[21.91,null],[21.93,null],[21.95,null],[21.97,null],[21.99,null],[22.01,null],[22.03,65.8],[22.05,65.7],[22.07,65.7],[22.09,65.7],[22.11,65.7],[22.13,66.0],[22.15,66.1],[22.17,66.0],[22.19,null],[22.21,null],[22.23,null],[22.25,null],[22.27,65.4],[22.29,65.6],[22.31,66.0],[22.33,66.6],[22.35,68.6],[22.37,69.3],[22.39,69.5],[22.41,69.7],[22.43,69.7],[22.45,70.0],[22.47,70.1],[22.49,69.9],[22.51,69.9],[22.53,70.0],[22.55,70.0],[22.57,69.9],[22.59,69.8],[22.61,69.9],[22.63,69.9],[22.65,69.9],[22.67,70.0],[22.69,70.0],[22.71,70.0],[22.73,70.0],[22.75,70.0],[22.77,70.0],[22.79,70.0],[22.81,70.0],[22.83,70.0],[22.85,70.0],[22.87,70.0],[22.89,70.0],[22.91,70.0],[22.93,70.0],[22.95,70.0],[22.97,70.0],[22.99,70.0],[23.01,70.0],[23.03,70.0],[23.05,70.0],[23.07,70.0],[23.09,70.0],[23.11,70.0],[23.13,70.0],[23.15,70.0],[23.17,70.1],[23.19,70.1],[23.21,70.0],[23.23,70.0],[23.25,69.9],[23.27,69.8],[23.29,69.7],[23.31,null],[23.33,null],[23.35,null],[23.37,null],[23.39,null],[23.41,null],[23.43,null],[23.45,null],[23.47,null],[23.49,null],[23.51,null],[23.53,66.0],[23.55,66.0],[23.57,66.0],[23.59,66.0],[23.61,66.0],[23.63,66.0],[23.65,66.0],[23.67,66.0],[23.69,66.0],[23.71,66.0],[23.73,66.0],[23.75,66.0],[23.77,66.0],[23.79,65.9],[23.81,65.9],[23.83,66.0],[23.85,66.0],[23.87,66.0],[23.89,66.0],[23.91,65.9],[23.93,65.8],[23.95,65.7],[23.97,65.5],[23.98,65.4],[24.0,65.7],[24.02,67.3],[24.05,68.3],[24.07,68.7],[24.09,69.3],[24.11,69.6],[24.12,69.9],[24.14,70.1],[24.16,70.2],[24.18,70.6],[24.2,70.8],[24.23,70.9],[24.25,71.0],[24.27,71.0],[24.29,71.0],[24.3,71.0],[24.32,71.0],[24.34,71.0],[24.36,71.0],[24.39,71.0],[24.41,71.0],[24.42,71.0],[24.44,71.0],[24.46,71.0],[24.48,71.0],[24.5,71.0],[24.52,71.0],[24.54,71.0],[24.56,71.0],[24.58,71.0],[24.6,71.0],[24.62,71.0],[24.64,70.9],[24.66,70.9],[24.68,71.0],[24.7,71.0],[24.72,70.9],[24.74,70.8],[24.76,null],[24.78,68.6],[24.8,68.3],[24.82,68.2],[24.84,68.2],[24.86,68.4],[24.88,69.1],[24.9,69.7],[24.92,69.9],[24.94,70.0],[24.96,70.1],[24.98,70.0]];
+const REF_PITCH = [[13.41,70.0],[13.43,69.8],[13.45,69.8],[13.47,69.8],[13.49,69.9],[13.51,70.1],[13.53,70.2],[13.55,70.1],[13.57,70.0],[13.59,69.9],[13.61,69.9],[13.63,70.0],[13.65,70.2],[13.67,70.3],[13.69,70.4],[13.71,70.1],[13.73,69.9],[13.75,69.9],[13.77,69.9],[13.79,69.9],[13.81,70.0],[13.83,70.1],[13.85,70.0],[13.87,69.9],[13.89,69.8],[13.91,69.8],[13.93,69.9],[13.95,70.0],[13.97,70.3],[13.99,70.5],[14.01,70.5],[14.03,70.4],[14.05,70.2],[14.07,70.0],[14.09,69.9],[14.11,70.0],[14.13,null],[14.15,null],[14.17,null],[14.19,72.3],[14.21,72.7],[14.23,72.8],[14.25,72.9],[14.27,73.0],[14.29,73.0],[14.31,73.1],[14.33,73.2],[14.35,73.3],[14.37,73.4],[14.39,73.5],[14.41,null],[14.43,null],[14.45,null],[14.47,null],[14.49,71.7],[14.51,72.2],[14.53,72.9],[14.55,73.1],[14.57,null],[14.59,null],[14.61,null],[14.63,73.4],[14.65,73.4],[14.67,73.2],[14.69,73.1],[14.71,73.1],[14.73,73.0],[14.75,73.0],[14.77,72.9],[14.79,72.9],[14.81,72.9],[14.83,72.9],[14.85,72.9],[14.87,72.8],[14.89,72.6],[14.91,72.1],[14.93,71.4],[14.95,71.1],[14.97,71.0],[14.99,71.0],[15.01,71.0],[15.03,71.0],[15.05,71.0],[15.07,70.9],[15.09,70.9],[15.11,70.9],[15.13,70.9],[15.15,70.9],[15.17,70.9],[15.19,70.9],[15.21,71.0],[15.23,71.1],[15.25,71.1],[15.27,71.1],[15.29,71.1],[15.31,70.8],[15.33,70.4],[15.35,70.0],[15.37,69.4],[15.39,69.0],[15.4,68.8],[15.42,68.7],[15.44,68.9],[15.46,69.0],[15.48,69.3],[15.5,69.8],[15.52,70.0],[15.54,70.1],[15.56,70.0],[15.58,69.9],[15.6,69.9],[15.62,69.9],[15.64,69.9],[15.66,70.0],[15.68,70.0],[15.7,70.0],[15.72,70.0],[15.74,70.0],[15.76,69.9],[15.78,69.5],[15.8,68.7],[15.82,68.3],[15.84,68.1],[15.86,68.1],[15.88,68.1],[15.9,68.3],[15.92,68.8],[15.94,69.1],[15.96,69.4],[15.98,69.8],[16.0,70.1],[16.02,null],[16.04,null],[16.06,66.2],[16.08,66.1],[16.1,66.0],[16.12,65.9],[16.14,65.8],[16.16,65.7],[16.18,65.8],[16.2,65.9],[16.22,65.9],[16.24,66.0],[16.26,66.1],[16.28,66.0],[16.3,65.9],[16.32,65.9],[16.34,65.8],[16.36,65.7],[16.38,65.8],[16.4,65.9],[16.42,66.1],[16.44,66.1],[16.46,66.0],[16.48,66.0],[16.5,65.9],[16.52,65.8],[16.54,65.9],[16.56,66.0],[16.58,66.1],[16.6,66.1],[16.62,66.0],[16.64,65.9],[16.66,65.9],[16.68,65.9],[16.7,66.0],[16.72,66.1],[16.74,66.1],[16.76,66.1],[16.78,66.1],[16.8,66.0],[16.82,65.9],[16.84,65.8],[16.86,65.8],[16.88,66.0],[16.9,66.1],[16.92,66.2],[16.94,66.2],[16.96,66.0],[16.98,65.9],[17.0,65.9],[17.02,66.0],[17.04,66.1],[17.06,66.2],[17.08,66.1],[17.1,66.0],[17.12,65.9],[17.14,65.9],[17.16,66.0],[17.18,66.0],[17.2,66.1],[17.22,66.1],[17.24,66.0],[17.26,66.0],[17.28,66.0],[17.3,66.0],[17.32,65.9],[17.34,66.0],[17.36,66.1],[17.38,66.1],[17.4,66.1],[17.42,66.1],[17.44,66.0],[17.46,65.9],[17.48,66.0],[17.5,66.0],[17.52,66.0],[17.54,null],[17.56,null],[17.58,null],[17.6,null],[17.62,null],[17.64,null],[17.66,65.9],[17.68,65.9],[17.7,65.9],[17.72,65.8],[17.74,65.8],[17.76,65.7],[17.78,65.7],[17.8,65.7],[17.82,66.0],[17.84,66.0],[17.86,66.1],[17.88,66.1],[17.9,66.0],[17.92,66.0],[17.94,66.0],[17.96,65.9],[17.98,65.8],[18.0,null],[18.02,null],[18.04,65.1],[18.06,65.0],[18.08,65.0],[18.1,65.0],[18.12,65.0],[18.14,65.0],[18.16,65.0],[18.18,65.2],[18.2,null],[18.22,null],[18.24,null],[18.26,null],[18.28,null],[18.3,null],[18.32,null],[18.34,null],[18.36,null],[18.38,null],[18.4,null],[18.42,null],[18.44,null],[18.46,null],[18.48,null],[18.5,null],[18.52,null],[18.54,null],[18.56,null],[18.58,66.8],[18.6,68.7],[18.62,69.3],[18.64,69.4],[18.66,69.6],[18.68,69.7],[18.7,70.0],[18.72,70.1],[18.74,70.0],[18.76,70.0],[18.78,70.1],[18.8,70.1],[18.82,70.0],[18.84,69.8],[18.86,69.9],[18.88,69.9],[18.9,69.9],[18.92,69.9],[18.94,70.0],[18.96,70.0],[18.98,70.0],[19.0,70.0],[19.02,70.0],[19.04,70.0],[19.06,70.0],[19.08,69.9],[19.1,69.9],[19.12,69.9],[19.14,69.9],[19.16,70.0],[19.18,70.0],[19.2,70.0],[19.22,70.0],[19.24,70.0],[19.26,70.0],[19.28,70.0],[19.3,70.0],[19.32,70.0],[19.34,70.0],[19.36,70.0],[19.38,70.0],[19.4,70.0],[19.42,70.0],[19.44,70.0],[19.46,70.0],[19.48,70.0],[19.5,69.9],[19.52,69.8],[19.54,69.6],[19.56,69.5],[19.58,69.3],[19.6,null],[19.62,null],[19.64,null],[19.66,null],[19.68,null],[19.7,null],[19.72,null],[19.74,null],[19.76,null],[19.78,66.1],[19.8,66.2],[19.81,66.1],[19.83,66.1],[19.85,66.0],[19.87,65.9],[19.89,65.9],[19.91,65.9],[19.93,65.9],[19.95,65.9],[19.97,65.9],[19.99,66.0],[20.01,66.0],[20.03,66.0],[20.05,66.0],[20.07,66.0],[20.09,66.0],[20.11,65.9],[20.13,65.9],[20.15,65.8],[20.17,65.6],[20.19,65.2],[20.21,63.1],[20.23,61.9],[20.25,62.5],[20.27,62.9],[20.29,63.1],[20.31,63.1],[20.33,63.1],[20.35,63.1],[20.37,63.1],[20.39,63.3],[20.41,64.4],[20.43,64.8],[20.45,65.0],[20.47,65.0],[20.49,65.0],[20.51,65.0],[20.53,65.0],[20.55,65.0],[20.57,65.0],[20.59,65.0],[20.61,65.0],[20.63,65.0],[20.65,64.9],[20.67,64.8],[20.69,65.1],[20.71,65.9],[20.73,66.1],[20.75,66.0],[20.77,66.0],[20.79,66.0],[20.81,65.9],[20.83,66.0],[20.85,66.0],[20.87,65.6],[20.89,65.0],[20.91,65.0],[20.93,65.0],[20.95,65.2],[20.97,65.4],[20.99,65.6],[21.01,65.8],[21.03,65.9],[21.05,65.9],[21.07,65.9],[21.09,65.9],[21.11,65.9],[21.13,66.0],[21.15,66.0],[21.17,66.1],[21.19,66.1],[21.21,66.0],[21.23,65.8],[21.25,65.7],[21.27,65.7],[21.29,65.7],[21.31,65.8],[21.33,65.9],[21.35,66.0],[21.37,66.0],[21.39,65.9],[21.41,65.9],[21.43,65.9],[21.45,66.0],[21.47,null],[21.49,null],[21.51,null],[21.53,null],[21.55,null],[21.57,null],[21.59,null],[21.61,null],[21.63,null],[21.65,null],[21.67,null],[21.69,null],[21.71,null],[21.73,null],[21.75,null],[21.77,null],[21.79,null],[21.81,null],[21.83,null],[21.85,null],[21.87,null],[21.89,null],[21.91,null],[21.93,null],[21.95,null],[21.97,null],[21.99,null],[22.01,null],[22.03,65.7],[22.05,65.7],[22.07,65.7],[22.09,65.7],[22.11,65.7],[22.13,66.0],[22.15,66.1],[22.17,66.0],[22.19,null],[22.21,null],[22.23,null],[22.25,null],[22.27,65.4],[22.29,65.6],[22.31,66.0],[22.33,66.6],[22.35,68.6],[22.37,69.3],[22.39,69.5],[22.41,69.7],[22.43,69.7],[22.45,70.0],[22.47,70.1],[22.49,69.9],[22.51,69.9],[22.53,70.0],[22.55,70.0],[22.57,69.9],[22.59,69.8],[22.61,69.9],[22.63,69.9],[22.65,69.9],[22.67,69.9],[22.69,70.0],[22.71,70.0],[22.73,70.0],[22.75,70.0],[22.77,70.0],[22.79,70.0],[22.81,70.0],[22.83,70.0],[22.85,69.9],[22.87,69.9],[22.89,69.9],[22.91,70.0],[22.93,70.0],[22.95,70.0],[22.97,70.0],[22.99,70.0],[23.01,70.0],[23.03,70.0],[23.05,70.0],[23.07,70.0],[23.09,69.9],[23.11,70.0],[23.13,70.0],[23.15,70.0],[23.17,70.1],[23.19,70.1],[23.21,70.0],[23.23,70.0],[23.25,69.9],[23.27,69.8],[23.29,69.7],[23.31,null],[23.33,null],[23.35,null],[23.37,null],[23.39,null],[23.41,null],[23.43,null],[23.45,null],[23.47,null],[23.49,null],[23.51,null],[23.53,65.9],[23.55,65.9],[23.57,65.9],[23.59,65.9],[23.61,65.9],[23.63,65.9],[23.65,65.9],[23.67,66.0],[23.69,66.0],[23.71,66.0],[23.73,66.0],[23.75,66.0],[23.77,65.9],[23.79,65.9],[23.81,65.9],[23.83,65.9],[23.85,66.0],[23.87,66.0],[23.89,65.9],[23.91,65.9],[23.93,65.8],[23.95,65.7],[23.97,65.4],[23.99,65.4],[24.01,65.7],[24.03,67.2],[24.05,68.3],[24.07,68.7],[24.09,69.3],[24.11,69.6],[24.13,69.9],[24.15,70.1],[24.17,70.2],[24.19,70.6],[24.2,70.8],[24.22,70.9],[24.24,71.0],[24.26,71.0],[24.28,71.0],[24.3,71.0],[24.32,71.0],[24.34,71.0],[24.36,71.0],[24.38,71.0],[24.4,71.0],[24.42,71.0],[24.44,71.0],[24.46,71.0],[24.48,71.0],[24.5,71.0],[24.52,71.0],[24.54,71.0],[24.56,71.0],[24.58,71.0],[24.6,71.0],[24.62,71.0],[24.64,70.9],[24.66,70.9],[24.68,70.9],[24.7,70.9],[24.72,70.9],[24.74,null],[24.76,null],[24.78,68.8],[24.8,68.5],[24.82,68.3],[24.84,68.3],[24.86,68.4],[24.88,69.1],[24.9,69.7],[24.92,69.9],[24.94,70.0],[24.96,70.1],[24.98,70.0]];
 
 const $ = (s) => document.querySelector(s);
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -518,7 +535,7 @@ function yin(buf, sr) {
   let run = 0; d[0] = 1;
   for (let tau = 1; tau <= maxLag; tau++) { run += d[tau]; d[tau] = run ? d[tau] * tau / run : 1; }
   for (let tau = minLag; tau < maxLag; tau++) {
-    if (d[tau] < 0.15) {
+    if (d[tau] < 0.2) {
       while (tau + 1 < maxLag && d[tau + 1] < d[tau]) tau++;
       const a = d[tau - 1], b = d[tau], c = d[tau + 1], den = a + c - 2 * b;
       const t = den ? tau + (a - c) / (2 * den) : tau;
@@ -535,7 +552,7 @@ function micFrame(t) {
   if (S.phase === 'cut' || S.phase === 'count') S.floorSamples.push(r);
   let midi = null;
   const thr = voiceThr();
-  if (r > thr * 0.8) { const p = yin(S.buf, S.ctx.sampleRate); if (p && p.conf > 0.8 && p.f > 75 && p.f < 1000) midi = 69 + 12 * Math.log2(p.f / 440); }
+  if (r > thr * 0.8) { const p = yin(S.buf, S.ctx.sampleRate); if (p && p.conf > 0.72 && p.f > 70 && p.f < 1000) midi = 69 + 12 * Math.log2(p.f / 440); }
   if (S.phase === 'sing') S.frames.push({ t, r, midi });
   return r;
 }
@@ -636,43 +653,146 @@ function scoreLyrics() {
   let sum = 0; S.pillEls.forEach((p) => { const st = wordState(p); sum += st === 'exact' ? 1 : st === 'fuzzy' ? 0.85 : 0; });
   return 10 * sum / S.pillEls.length;
 }
-function bins(frames, t0, t1, step) {
-  const out = [];
-  for (let t = t0; t < t1; t += step) {
-    const v = frames.filter((f) => f[0] >= t && f[0] < t + step && f[1] != null).map((f) => f[1]).sort((a, b) => a - b);
-    if (v.length) out.push(v[v.length >> 1]);
-  }
-  return out;
-}
+/* ---------- melody: scores the ups and downs, not the voice ----------
+   1. Both pitch tracks → 40 ms bins, octave slips folded back, smoothed.
+   2. Each is cut into notes (stable stretches of pitch).
+   3. Per line, two views of "did it go up and down at the same places":
+      a. Moves: the up / down / same step between notes, aligned like words.
+      b. Shape: both curves z-normalised (key AND range removed, so a small
+         voice or a low voice is fine), then compared with time warping.
+   4. The better-weighted mix of the two, scaled by how much of the line you sang. */
 const median = (a) => { const s = [...a].sort((x, y) => x - y); return s.length ? s[s.length >> 1] : 0; };
-const fold = (d) => Math.abs((((d % 12) + 18) % 12) - 6);   // octave-proof distance, 0..6 semitones
-function dtw(u, r, off) {
-  const n = u.length, m = r.length; let prev = new Float32Array(m + 1).fill(Infinity), cur = new Float32Array(m + 1);
-  let prevL = new Uint16Array(m + 1), curL = new Uint16Array(m + 1); prev[0] = 0;
-  for (let i = 1; i <= n; i++) {
-    cur[0] = Infinity;
-    for (let j = 1; j <= m; j++) {
-      const c = Math.min(4, fold(u[i - 1] - r[j - 1] + off));
-      let b = prev[j - 1], L = prevL[j - 1];
-      if (prev[j] < b) { b = prev[j]; L = prevL[j]; }
-      if (cur[j - 1] < b) { b = cur[j - 1]; L = curL[j - 1]; }
-      cur[j] = b + c; curL[j] = L + 1;
-    }
-    [prev, cur] = [cur, prev]; [prevL, curL] = [curL, prevL];
+function series(frames, t0, t1, step = 0.04) {
+  const out = []; let k = 0;
+  const F = frames.filter((f) => f[0] >= t0 && f[0] < t1).sort((a, b) => a[0] - b[0]);
+  for (let t = t0; t < t1; t += step) {
+    const v = []; while (k < F.length && F[k][0] < t + step) { if (F[k][1] != null) v.push(F[k][1]); k++; }
+    out.push({ t, m: v.length ? median(v) : null });
   }
-  return prev[m] / prevL[m];
+  // fold octave slips (pitch trackers often jump ±12) toward the recent median
+  const hist = [];
+  out.forEach((b) => {
+    if (b.m == null) return;
+    if (hist.length >= 3) { const md = median(hist.slice(-9)); if (Math.abs(b.m - md - 12) < 2) b.m -= 12; else if (Math.abs(b.m - md + 12) < 2) b.m += 12; }
+    hist.push(b.m);
+  });
+  // remove 1–2 bin spikes (tracker glitches), then 3-bin median smooth and bridge one-bin gaps
+  const despiked = out.map((b, i) => {
+    if (b.m == null) return b;
+    const w = out.slice(Math.max(0, i - 2), i + 3).filter((x) => x.m != null).map((x) => x.m);
+    const md = median(w); return w.length >= 3 && Math.abs(b.m - md) > 3 ? { t: b.t, m: md } : b;
+  });
+  out.splice(0, out.length, ...despiked);
+  return out.map((b, i) => {
+    const w = [out[i - 1], b, out[i + 1]].filter((x) => x && x.m != null).map((x) => x.m);
+    return { t: b.t, m: b.m == null ? (w.length === 2 ? (w[0] + w[1]) / 2 : null) : median(w) };
+  });
+}
+function notesOf(sr) {
+  const notes = []; let cur = null;
+  const close = () => { if (cur && cur.v.length >= 2) notes.push({ t: cur.t, dur: cur.v.length * 0.04, m: median(cur.v) }); cur = null; };
+  sr.forEach((b) => {
+    if (b.m == null) { close(); return; }
+    if (cur) {
+      const md = median(cur.v.slice(-4));
+      if (Math.abs(b.m - md) > 0.9) { cur.pend = (cur.pend || 0) + 1; if (cur.pend >= 2) { const keep = cur.v.splice(-1); close(); cur = { t: b.t - 0.04, v: [...keep, b.m] }; return; } }
+      else cur.pend = 0;
+      cur.v.push(b.m);
+    } else cur = { t: b.t, v: [b.m] };
+  });
+  close();
+  return notes;
+}
+const stepDir = (a, b) => (b.m - a.m > 0.6 ? 1 : a.m - b.m > 0.6 ? -1 : 0);
+function movesMatch(un, rn) {
+  const u = un.slice(1).map((n, i) => stepDir(un[i], n)), r = rn.slice(1).map((n, i) => stepDir(rn[i], n));
+  if (!r.length) return { score: un.length ? 1 : 0, hit: 0, of: 0 };
+  if (!u.length) return { score: 0, hit: 0, of: r.length };
+  const n = r.length, m = u.length, G = -0.25;
+  const dp = Array.from({ length: n + 1 }, (_, i) => Float32Array.from({ length: m + 1 }, (_, j) => (i + j) * G * 0.5));
+  const sc = (a, b) => (a === b ? 1 : a === 0 || b === 0 ? 0.35 : -0.4);
+  for (let i = 1; i <= n; i++) for (let j = 1; j <= m; j++)
+    dp[i][j] = Math.max(dp[i - 1][j - 1] + sc(r[i - 1], u[j - 1]), dp[i - 1][j] + G, dp[i][j - 1] + G * 0.5);
+  // count exact direction hits on the best path
+  let i = n, j = m, hit = 0;
+  while (i > 0 && j > 0) {
+    const d = dp[i - 1][j - 1] + sc(r[i - 1], u[j - 1]);
+    if (Math.abs(dp[i][j] - d) < 1e-5) { if (r[i - 1] === u[j - 1]) hit++; i--; j--; }
+    else if (Math.abs(dp[i][j] - (dp[i - 1][j] + G)) < 1e-5) i--; else j--;
+  }
+  return { score: clamp(dp[n][m] / n), hit, of: n };
+}
+function zstats(v) { const mu = v.reduce((a, b) => a + b, 0) / v.length; return { mu, sd: Math.sqrt(v.reduce((a, b) => a + (b - mu) ** 2, 0) / v.length) }; }
+/* One line, at one time offset d (user time = song time + d). */
+function lineAt(rs, us, u0, d, steps) {
+  const B = 0.04, at = (t) => { const i = Math.round((t + d - u0) / B); return i >= 0 && i < us.length ? us[i].m : null; };
+  const rV = rs.filter((b) => b.m != null);
+  const t0 = rs[0].t, t1 = rs[rs.length - 1].t;
+  const uWin = []; for (let t = t0; t <= t1; t += B) { const v = at(t); if (v != null) uWin.push(v); }
+  const sung = clamp(uWin.length / (0.45 * rV.length));
+  if (uWin.length < 4) return { total: 0, shape: 0, moves: 0, hit: 0, of: steps.length, sung };
+  const U = zstats(uWin), R = zstats(rV.map((b) => b.m)), usd = Math.max(U.sd, 0.35), rsd = Math.max(R.sd, 0.35);
+  // shape: z-scored curves (key and range removed), ±120 ms of slack per point
+  let cs = 0, cn = 0;
+  rV.forEach((b) => {
+    const rz = (b.m - R.mu) / rsd; let best = Infinity;
+    for (let k = -2; k <= 2; k++) { const v = at(b.t + k * B); if (v != null) best = Math.min(best, Math.abs((v - U.mu) / usd - rz) + Math.abs(k) * 0.1); }
+    if (best < Infinity) { cs += Math.min(2.5, best); cn++; }
+  });
+  const flat = U.sd < 0.45 ? 0.3 : 1;                       // a monotone gets no shape credit
+  const shape = cn ? clamp((1.0 - cs / cn) / (1.0 - 0.35)) * flat : 0;
+  // moves: at every note change in the original, did you go the same way?
+  const thr = Math.max(0.4, 0.3 * U.sd);
+  const side = (a, b) => { const v = []; for (let t = a; t <= b; t += B) { const x = at(t); if (x != null) v.push(x); } return v.length >= 2 ? median(v) : null; };
+  let ms = 0, hit = 0; const marks = [];
+  steps.forEach((st) => {
+    let best = 0;
+    for (const k of [-0.06, 0, 0.06]) {
+      const a = side(st.tau + k - 0.24, st.tau + k - 0.04), b = side(st.tau + k + 0.04, st.tau + k + 0.24);
+      if (a == null || b == null) continue;
+      const diff = b - a; let c;
+      if (st.dir === 0) c = Math.abs(diff) < Math.max(0.7, 0.6 * U.sd) ? 1 : 0.3;
+      else c = Math.sign(diff) === st.dir && Math.abs(diff) > thr ? 1 : Math.abs(diff) <= thr ? 0.25 : 0;
+      best = Math.max(best, c);
+    }
+    ms += best; if (best === 1) hit++; marks.push({ tau: st.tau, dir: st.dir, c: best });
+  });
+  const moves = steps.length ? clamp((ms / steps.length - 0.4) / 0.55) : shape;   // 50/50 guessing ≈ 0
+  const raw = Math.sqrt(moves * shape);   // both must agree: the right ups/downs AND the right shape
+  return { total: raw * Math.sqrt(sung), shape, moves, hit, of: steps.length, sung, marks, U, R };
+}
+function analyzeMelody(userFrames) {
+  // octave slips: fold every note toward the singer's own typical pitch (real melodies here span ±7)
+  const um = median(userFrames.filter((f) => f[1] != null && f[0] >= SONG.go - 1).map((f) => f[1]));
+  if (um) userFrames = userFrames.map(([t, m]) => { if (m == null) return [t, m]; while (m > um + 8.5) m -= 12; while (m < um - 8.5) m += 12; return [t, m]; });
+  // being early or late is Timing's job. Find ONE offset for the whole attempt
+  // (−0.8…+2.4 s, since a late singer is late on every line), then let each line adjust ±0.3 s.
+  const grid = []; for (let d = -0.8; d <= 2.4001; d += 0.04) grid.push(+d.toFixed(2));
+  const per = SONG.hidden.map((ln) => {
+    const s = ln.w[0][1], e = ln.end, u0 = s - 1.0;
+    const rs = series(REF_PITCH, s - 0.1, e + 0.1), us = series(userFrames, u0, e + 2.7);
+    const rN = notesOf(rs);
+    const steps = rN.slice(1).map((n, i) => ({ tau: n.t, dir: stepDir(rN[i], n) }));
+    return { rs, us, u0, rN, res: grid.map((d) => { const r = lineAt(rs, us, u0, d, steps); r.d = d; return r; }) };
+  });
+  let bestD = 0, bestSum = -1;
+  grid.forEach((D) => {
+    const sum = per.reduce((a, P) => a + Math.max(...P.res.filter((r) => Math.abs(r.d - D) <= 0.17).map((r) => r.total)), 0) * (1 - 0.03 * Math.abs(D));
+    if (sum > bestSum) { bestSum = sum; bestD = D; }
+  });
+  const lines = per.map((P) => {
+    const best = P.res.filter((r) => Math.abs(r.d - bestD) <= 0.17).reduce((a, r) => (r.total > a.total ? r : a));
+    return { ...best, rs: P.rs, us: P.us, u0: P.u0, rN: P.rN };
+  });
+  const avg = lines.reduce((a, l) => a + l.total, 0) / lines.length;
+  const score = 10 * Math.pow(clamp((avg - 0.28) / 0.5), 0.8);   // forgiving: a right-shaped melody maxes out
+  return { score, lines, offset: bestD, hit: lines.reduce((a, l) => a + l.hit, 0), of: lines.reduce((a, l) => a + l.of, 0) };
 }
 function scorePitch() {
-  const userF = S.frames.map((f) => [f.t, f.midi]);
-  const u = bins(userF, SONG.go - 0.3, SONG.go + SONG.singSeconds, 0.05);
-  const r = bins(REF_PITCH, SONG.go, SONG.clipEnd, 0.05);
-  if (u.length < 8) return { score: 0, why: "We didn't hear a sung melody." };
-  const um = median(u), rm = median(r);
-  const un = u.map((x) => x - um), rn = r.map((x) => x - rm);
-  let best = Infinity; for (let o = -2; o <= 2; o += 0.5) best = Math.min(best, dtw(un, rn, o));
-  const coverage = clamp((u.length * 0.05) / (0.5 * r.length * 0.05));
-  const score = 10 * clamp((3.0 - best) / (3.0 - 0.5)) * Math.sqrt(coverage);
-  return { score, err: best };
+  const m = analyzeMelody(S.frames.map((f) => [f.t, f.midi]));
+  S.melody = m;
+  if (!S.frames.some((f) => f.midi != null)) m.score = 0;
+  return m;
 }
 function scoreTiming() {
   const F = S.frames; if (!F.length) return 0;
@@ -772,7 +892,7 @@ function reset() {
   buildLyrics(); $('#typeIn').value = '';
   $('#sheet').classList.remove('open', 'min'); $('#lyrics').scrollTop = 0;
   document.querySelectorAll('.row').forEach((r) => { r.classList.remove('in', 'na'); r.querySelector('i').style.width = '0'; r.querySelector('b').textContent = '0.0'; });
-  $('#total').classList.remove('in');
+  $('#total').classList.remove('in'); $('#mel').hidden = true; $('#mel').classList.remove('in'); S.melody = null;
   $('#bar').querySelectorAll('.tick').forEach((t) => t.remove());
 }
 let lastCount = -1, raf = 0;
@@ -899,6 +1019,7 @@ function showResults() {
       countUp(row.querySelector('b'), rows[k], 1300);
     }, 350 + i * 380);
   });
+  if (r.mode === 'sing' && S.melody) setTimeout(() => showMelody(S.melody), 350 + 3 * 380);
   setTimeout(() => {
     $('#total').classList.add('in');
     $('#grade').textContent = r.grade;
@@ -912,7 +1033,7 @@ function showResults() {
   }, 350 + 3 * 380 + 600);
   const hits = S.pillEls.filter((p) => wordState(p) !== 'miss').length;
   $('#sheetNote').textContent = (r.mode === 'sing'
-    ? `${hits} of ${S.pillEls.length} words. Pitch compares your melody's shape, not the key, so any octave works.`
+    ? `${hits} of ${S.pillEls.length} words. Pitch only checks the ups and downs of your melody, so any voice, key or octave works.`
     : `${hits} of ${S.pillEls.length} words. Pitch and timing need Sing mode.`) + (daily.official ? '' : ' Replays don’t change today’s score or streak.');
   $('#shareBtn').onclick = share; $('#againBtn').onclick = again;
   sheet.querySelector('.grab').onclick = () => sheet.classList.toggle('min');
@@ -927,6 +1048,59 @@ function stopAudio() {
 }
 function again() { stopAudio(); $('#sheet').classList.remove('open'); setTimeout(start, 350); }
 function quit() { stopRec(); stopAudio(); cancelAnimationFrame(raf); $('#sheet').classList.remove('open'); setPhase('home'); show('home'); }
+
+/* ================= melody check (results) ================= */
+function showMelody(m) {
+  const box = $('#melRows'); box.innerHTML = '';
+  $('#melSum').textContent = `${m.hit} of ${m.of} ups & downs`;
+  m.lines.forEach((L, li) => {
+    const row = document.createElement('div'); row.className = 'mel-row';
+    row.innerHTML = `<div class="ln">Line ${li + 1}</div><canvas></canvas><div class="ct">${L.hit}/${L.of}</div>`;
+    box.append(row);
+    requestAnimationFrame(() => drawMelody(row.querySelector('canvas'), L));
+  });
+  const weakest = m.lines.map((L, i) => [L.of ? L.hit / L.of : 1, i]).sort((a, b) => a[0] - b[0])[0];
+  const flat = m.lines.every((L) => !L.U || L.U.sd < 0.5);
+  $('#melTip').textContent = !S.frames.some((f) => f.midi != null) ? 'No melody heard. Try singing a little louder.'
+    : flat ? 'Sounded more spoken than sung. Let your voice rise and fall with the song.'
+    : weakest[0] >= 0.6 ? 'Your melody follows the song. Key and voice don’t matter, only the shape.'
+    : `Line ${weakest[1] + 1} drifted most. Listen again for where it goes up and down.`;
+  const el = $('#mel'); el.hidden = false; requestAnimationFrame(() => el.classList.add('in'));
+}
+function drawMelody(cv, L) {
+  const dpr = devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight; if (!W) return;
+  cv.width = W * dpr; cv.height = H * dpr; const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const rs = L.rs, t0 = rs[0].t, t1 = rs[rs.length - 1].t;
+  const rv = rs.filter((b) => b.m != null).map((b) => b.m); if (!rv.length) return;
+  const lo = Math.min(...rv) - 1, hi = Math.max(...rv) + 1;
+  const X = (t) => 6 + (t - t0) / (t1 - t0) * (W - 12), Y = (m) => H - 5 - (m - lo) / (hi - lo) * (H - 10);
+  // your line, mapped into the original's key and range (z-score), shifted to where you sang it
+  const user = []; const d = L.d || 0;
+  if (L.U && L.R) for (const b of L.us) {
+    if (b.m == null) { user.push(null); continue; }
+    const t = b.t - d; if (t < t0 || t > t1) continue;
+    user.push([t, L.R.mu + (b.m - L.U.mu) / Math.max(L.U.sd, 0.35) * Math.max(L.R.sd, 0.35)]);
+  }
+  const path = (pts, k) => { g.beginPath(); let pen = false; const n = Math.floor(pts.length * k);
+    for (let i = 0; i < n; i++) { const p = pts[i]; if (!p) { pen = false; continue; } const x = X(p[0]), y = Y(clamp(p[1], lo, hi)); pen ? g.lineTo(x, y) : g.moveTo(x, y); pen = true; } g.stroke(); };
+  const ref = rs.map((b) => (b.m == null ? null : [b.t, b.m]));
+  const t00 = performance.now();
+  const frame = (now) => {
+    const k = clamp((now - t00) / 900); const e = 1 - Math.pow(1 - k, 3);
+    g.clearRect(0, 0, W, H); g.lineCap = 'round'; g.lineJoin = 'round';
+    g.lineWidth = 4; g.strokeStyle = 'rgba(255,255,255,.5)'; path(ref, 1);
+    g.lineWidth = 2.5; g.strokeStyle = '#1ed760'; g.shadowColor = 'rgba(30,215,96,.7)'; g.shadowBlur = 8; path(user, e); g.shadowBlur = 0;
+    (L.marks || []).forEach((mk) => {
+      if (X(mk.tau) > 6 + (W - 12) * e) return;
+      const near = rs.reduce((a, b) => (b.m != null && Math.abs(b.t - mk.tau) < Math.abs(a.t - mk.tau) ? b : a), rs.find((b) => b.m != null));
+      const x = X(mk.tau), y = Y(near.m);
+      g.beginPath(); g.arc(x, y, 3.6, 0, 7);
+      if (mk.c === 1) { g.fillStyle = '#1ed760'; g.fill(); } else { g.lineWidth = 1.5; g.strokeStyle = 'rgba(255,255,255,.7)'; g.stroke(); }
+    });
+    if (k < 1) requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+}
 
 /* ================= pitch meter ================= */
 function drawPitch(t) {
@@ -1052,7 +1226,7 @@ function initHome() {
 initHome();
 
 /* test hooks (used by the automated checks; harmless in normal play) */
-window.FTL = { S, SONG, say: (txt) => { S.committed += ' ' + txt; onTranscript(S.committed); }, tokens, align, scorePitch, scoreTiming };
+window.FTL = { S, SONG, analyzeMelody, REF: REF_PITCH, say: (txt) => { S.committed += ' ' + txt; onTranscript(S.committed); }, tokens, align, scorePitch, scoreTiming };
 </script>
 </body>
 </html>
