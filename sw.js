@@ -34,6 +34,9 @@ self.addEventListener('fetch', (e) => {
 
   if (e.request.method !== 'GET') return;
 
+  // Finish the Lyric lives in its own folder and is not part of the Daily Dump shell.
+  if (url.pathname.includes('/finish-the-lyric/')) return;
+
   // Google Fonts: stale-while-revalidate.
   if (/fonts\.(googleapis|gstatic)\.com$/.test(url.hostname)) {
     e.respondWith(swr(e, 'dd-fonts'));
