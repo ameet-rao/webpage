@@ -1,5 +1,5 @@
 /* Daily Dump service worker: instant offline open + Android share target. */
-const VERSION = 'dd-v3';
+const VERSION = 'dd-v4';
 const SHELL = ['./', './index.html', './manifest.json', './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
@@ -36,6 +36,7 @@ self.addEventListener('fetch', (e) => {
 
   // Finish the Lyric lives in its own folder and is not part of the Daily Dump shell.
   if (url.pathname.includes('/finish-the-lyric/')) return;
+  if (url.pathname.includes('/abyss/')) return;
 
   // Google Fonts: stale-while-revalidate.
   if (/fonts\.(googleapis|gstatic)\.com$/.test(url.hostname)) {
