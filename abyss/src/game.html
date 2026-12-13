@@ -763,6 +763,10 @@ const bearingOf = (s) => { const i = BEARINGS.findIndex((b) => s <= b[0]); retur
 const SEASON = DATA.dives.length;
 const BONUS_BASE = 100;
 
+// Inside the Claude artifact viewer, file saves go through its downloads capability.
+let dlHost = null;
+try { if (window.claude && typeof window.claude.use === "function") window.claude.use("downloads").then((d) => { dlHost = d; }, () => {}); } catch { /* not in the viewer */ }
+
 // ---- persistence (localStorage, in-memory fallback)
 const KEY = "abyss.v2";
 let lmem = null;
@@ -2175,8 +2179,10 @@ function openSettings() {
   $("#s-assist", dlg).onchange = (e) => saveSettings({ assist: parseFloat(e.target.value) });
   const sw = (id, key) => { $(id, dlg).onclick = (e) => { const on = e.currentTarget.getAttribute("aria-checked") !== "true"; e.currentTarget.setAttribute("aria-checked", String(on)); saveSettings({ [key]: on }); if (app.dataset.screen === "archive") openArchive(archMonth); }; };
   sw("#s-hc", "contrast"); sw("#s-ahead", "ahead");
-  $("#s-export", dlg).onclick = () => {
-    const blob = new Blob([JSON.stringify({ settings, data: load() }, null, 2)], { type: "application/json" });
+  $("#s-export", dlg).onclick = async () => {
+    const text = JSON.stringify({ settings, data: load() }, null, 2);
+    if (dlHost) { try { await dlHost.save({ filename: "abyss-data.json", data: text }); } catch { /* declined */ } return; }
+    const blob = new Blob([text], { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob); a.download = "abyss-data.json"; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
