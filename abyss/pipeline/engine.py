@@ -98,7 +98,7 @@ def build_prompt(spec, cands):
         rec = merged.get(key)
         sl = c.get("sitelinks")
         if rec is None:
-            rec = merged[key] = {"label": lab, "aliases": set(), "sitelinks": sl, "fam": c.get("fam")}
+            rec = merged[key] = {"label": lab, "aliases": set(), "sitelinks": sl, "fam": c.get("fam"), "tail": bool(c.get("tail"))}
             order.append(key)
         else:
             if sl is not None and (rec["sitelinks"] is None or sl > rec["sitelinks"]):
@@ -125,6 +125,26 @@ def build_prompt(spec, cands):
             order.append(key)
         merged[key]["aliases"].update(al)
         merged[key].setdefault("core_pos", pos)
+    # character banks: a bare common word or first name that isn't in the core list ("Tom", "Customer",
+    # "Database") is an unnamed extra, not a character anyone would name
+    if spec.get("chars"):
+        core_keys = {normalize(a if isinstance(a, str) else a[0]) for a in spec.get("core", [])}
+        for k in list(order):
+            if " " not in k and k not in core_keys and not merged[k].get("added") and zipf(merged[k]["label"]) >= 3.3:
+                order.remove(k)
+    # a long-tail source (fandom wiki) often titles a page by another name of an answer we already have
+    # ("Rubeus Hagrid" for "Hagrid", "Tom Riddle" for "Lord Voldemort"): fold those into the existing answer
+    known = {}
+    for k in order:
+        r = merged[k]
+        if not r.get("tail"):
+            for a in r["aliases"]:
+                known.setdefault(normalize(a), k)
+    for k in list(order):
+        r = merged[k]
+        if r.get("tail") and k in known and known[k] != k:
+            merged[known[k]]["aliases"].add(r["label"])
+            order.remove(k)
     recs = [merged[k] for k in order]
 
     # ---- 2. aliases
@@ -194,8 +214,8 @@ def build_prompt(spec, cands):
             w = 0.75 if mode == "sl" else 0.5
             fam = []
             for i, r in enumerate(recs):
-                if sls[i] is None:
-                    fam.append(zr[i] * 0.9)
+                if sls[i] is None:  # no encyclopedia entry: text frequency, or a tail source's own signal (wiki page size)
+                    fam.append(r["fam"] if r.get("tail") and r.get("fam") is not None else zr[i] * 0.9)
                 else:
                     fam.append(w * sr[i] + (1 - w) * zr[i])
         else:

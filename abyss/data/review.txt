@@ -662,29 +662,29 @@
   r: Flareon, Umbreon, Unown, Sandshrew, Kabuto, Cubone, Zapdos, Cyndaquil, Greninja, Ninetales, Espeon, Dratini, Chikorita, Entei, Dragonair, Togepi, Kadabra, Paras, Rayquaza, Haunter, Onix, Oddish, Blaziken, Ivysaur, Porygon, Gardevoir, Mime Jr., Weedle, Krabby, Arcanine, Seel, Butterfree, Pinsir, Kyog
   d(last): mage, Squawkabilly White Plumage, Ogerpon Hearthflame Mask, Ogerpon Cornerstone Mask, Ogerpon Teal Mask, Ogerpon Wellspring Mask, Terapagos Stellar Form, Terapagos Normal Form, Terapagos Terastal Form
 
-[p-hp] Name a Harry Potter character  n=239 aliases=258  p:8 c:0 s:36 r:80 d:114 g:1
+[p-hp] Name a Harry Potter character  n=945 aliases=591  p:8 c:0 s:36 r:159 d:741 g:1
   p: Harry Potter, Hermione Granger, Ron Weasley, Albus Dumbledore, Lord Voldemort, Severus Snape, Rubeus Hagrid, Draco Malfoy
   c: 
   s: Sirius Black, Neville Longbottom, Luna Lovegood, Ginny Weasley, Dobby, Minerva McGonagall, Fred Weasley, George Weasley, Bellatrix Lestrange, Remus Lupin, Dolores Umbridge, Cedric Diggory, Lucius Malfoy, Hedwig, Molly Weasley, Arthur Weasley, Peter Pettigrew, Cho Chang, Lily Potter, James Potter, Dudley Dursley, Vernon Dursley, Petunia Dursley, Nearly Headless Nick, Gilderoy Lockhart, Argus Filch,
   g: Peeves
-  r: Horace Slughorn, Sybill Trelawney, Dean Thomas, Lee Jordan, Katie Bell, Lavender Brown, Oliver Wood, Cornelius Fudge, Pomona Sprout, Hannah Abbott, Angelina Johnson, Salazar Slytherin, Pansy Parkinson, Susan Bones, Sorting Hat, Ernie Macmillan, Frank Bryce, Vincent Crabbe, Michael Corner, Rita Skeet
-  d(last): rn, Piers Polkiss, Fridwulfa, Gillyweed, Marcus Belby, Delphini Riddle, Porpentina Goldstein, Gregorovitch, Kennilworthy Whisp, Thorfinn Rowle, Mosag, Eloise Midgen, Bilius Weasley, Blast-ended Skrewt
+  r: Horace Slughorn, Sybill Trelawney, Dean Thomas, Lee Jordan, Katie Bell, Oliver Wood, Lavender Brown, Hannah Abbott, Susan Bones, Angelina Johnson, Michael Corner, Sorting Hat, Terry Boot, Bloody Baron, Fat Lady, Frank Bryce, Cornelius Fudge, Edgar Bones, Lily Luna Potter, Ernie Macmillan, Mrs. Norri
+  d(last): orge Sipel, Gemma Farley, Jugson Podmore, Mona Lisa, Dre Head, Caspar Crouch, Magenta Tripe, Warren G. Harding, Malodora Grymm, Mnemosyne Saddleback, Morag Campbell, Ronan, Olin Oakwood, Eupraxia Mole
 
-[p-simpsons] Name a Simpsons character  n=161 aliases=238  p:8 c:0 s:35 r:55 d:62 g:1
+[p-simpsons] Name a Simpsons character  n=631 aliases=456  p:8 c:0 s:35 r:160 d:427 g:1
   p: Homer Simpson, Bart Simpson, Marge Simpson, Lisa Simpson, Maggie Simpson, Mr. Burns, Ned Flanders, Milhouse Van Houten
   c: 
   s: Apu Nahasapeemapetilon, Moe Szyslak, Krusty the Clown, Principal Skinner, Barney Gumble, Chief Wiggum, Ralph Wiggum, Waylon Smithers, Sideshow Bob, Nelson Muntz, Grampa Simpson, Patty Bouvier, Selma Bouvier, Comic Book Guy, Dr. Hibbert, Edna Krabappel, Groundskeeper Willie, Otto Mann, Santa's Little Helper, Snowball II, Lenny Leonard, Carl Carlson, Martin Prince, Kent Brockman, Mayor Quimby, Dr. N
   g: Hans Moleman
-  r: Superintendent Chalmers, Jimbo Jones, Rod Flanders, Todd Flanders, Mona Simpson, Frank Grimes, Herbert Powell, Crazy Cat Lady, Radioactive Man, Elizabeth Hoover, Hugo Simpson, Marvin Monroe, Yes Guy, Bleeding Gums Murphy, Maude Flanders, Database, Reverend Lovejoy, Bumblebee Man, Baby Gerald, Alliso
-  d(last): Naegle, Lyle Lanley, Leon Kompowsky, Wiseguy, Mimsy Bancroft, Arnie Gumble, Chester J. Lampwick, Gina Vendetti, Sanjay Nahasapeemapetilon, Booberella, Sophie Krustofsky, Lois Pennycandy, Mary Spuckler
+  r: Superintendent Chalmers, Jimbo Jones, Rod Flanders, Todd Flanders, Mona Simpson, Frank Grimes, Crazy Cat Lady, Yes Guy, Scott Christian, Radioactive Man, Comic Book Gay, Herbert Powell, Lewis Clark, Laura Powers, Bill Simpson, Mary Bailey, Baby Gerald, Elizabeth Hoover, Larry Burns, Ruth Powers, All
+  d(last): o, Gloria's Younger Son, Mrs. Nahasapeemapetilon, Emilie Mercer, Zza-Zza Simpson, Colonel Klink, Lee Carvallo, Springfield Investorettes, Mr. T, Springfield Nuclear Power Plant Wife, Vittorio DiMaggio
 
-[p-starwars] Name a Star Wars character  n=146 aliases=209  p:8 c:0 s:34 r:50 d:53 g:1
+[p-starwars] Name a Star Wars character  n=497 aliases=435  p:8 c:0 s:35 r:160 d:293 g:1
   p: Luke Skywalker, Darth Vader, Han Solo, Princess Leia, Yoda, Chewbacca, Obi-Wan Kenobi, R2-D2
   c: 
   s: C-3PO, Anakin Skywalker, Palpatine, Kylo Ren, Rey, Boba Fett, Jabba the Hutt, Darth Maul, Padmé Amidala, Lando Calrissian, Finn, BB-8, Grogu, The Mandalorian, Mace Windu, Count Dooku, Qui-Gon Jinn, Ahsoka Tano, Jar Jar Binks, Poe Dameron, General Grievous, Wedge Antilles, Jango Fett, Greedo, Captain Rex, Cassian Andor, Ewok, Wicket W. Warrick, Grand Moff Tarkin, Mara Jade, Darth Bane, Owen Lars, I
   g: Admiral Ackbar
-  r: Commander Cody, Grand Admiral Thrawn, Anakin Solo, Ezra Bridger, Bail Organa, Supreme Leader Snoke, Jaina Solo, Maz Kanata, Bib Fortuna, Watto, General Hux, Rose Tico, Revan, Cad Bane, Plo Koon, IG-11, HK-47, Jyn Erso, Sabine Wren, Qi'ra, Shmi Skywalker, Phasma, Quinlan Vos, Mon Mothma, Starkiller, 
-  d(last): of, Naga Sadow, Biggs Darklighter, Jolee Bindo, Lumiya, Lobot, Durge, Cal Kestis, Greef Karga, Darth Krayt, General Dodonna, Eeth Koth, Rosh Penin, Lowbacca, Gardulla the Hutt, Cin Drallig, Rune Haako
+  r: Ki-Adi-Mundi, Ezra Bridger, IG-11, HK-47, Cad Bane, Qi'ra, Bib Fortuna, Sabine Wren, Jaina Solo, Ben Skywalker, Grand Admiral Thrawn, Bail Organa, Quinlan Vos, Maz Kanata, Rose Tico, Tobias Beckett, Supreme Leader Snoke, Darth Sion, Cade Skywalker, Watto, General Hux, Plo Koon, Grand Inquisitor, Bos
+  d(last):  Konur, Jori Daragon, Daric LaRone, Kitrep Soh, Jeela Brebtin, Snopel, Tiaan Jerjerrod, Etain Tur-Mukan, Suljo Warde, Carnor Jax, Atton Rand, Daegen Lok, Noa Briqualon, Lor San Tekka, Xecr Nist, Almec
 
 [p-mario] Name a character from the Super Mario games  n=106 aliases=6  p:7 c:0 s:24 r:36 d:38 g:1
   p: Mario, Luigi, Princess Peach, Bowser, Yoshi, Toad, Wario
@@ -718,13 +718,13 @@
   r: Belote, Mau-Mau, Hanafuda, Oh, hell, Pitch, Bezique, Piquet, Écarté, Faro, Mus, Truco, Sheepshead, Schafkopf, Jass, Klaverjas, Tichu, Big Two, Dou dizhu, Golf, Nertz, Rummy 500, Contract bridge, Seven-card stud, Omaha hold 'em, Mao, Bastra, Tonk, Bourré, Black Lady, Magic: The Gathering, Take 5, Bla
   d(last): alli, Catan Card Game, Watten, Yaniv, Daifugō, Karnöffel, Buraco, Sedma, Uta-garuta, Yablon, Ligretto, Spellfire, Oicho-Kabu, Madiao, Tablanet, Aluette, Chinchón, Russian Schnapsen, Lorum, Zole, Pasur
 
-[p-spongebob] Name a SpongeBob SquarePants character  n=157 aliases=73  p:8 c:0 s:35 r:53 d:60 g:1
+[p-spongebob] Name a SpongeBob SquarePants character  n=417 aliases=56  p:8 c:0 s:35 r:142 d:231 g:1
   p: SpongeBob SquarePants, Patrick Star, Squidward Tentacles, Mr. Krabs, Sandy Cheeks, Plankton, Gary the Snail, Mrs. Puff
   c: 
-  s: Pearl Krabs, Karen, Larry the Lobster, Mermaid Man, Barnacle Boy, Flying Dutchman, King Neptune, Squilliam Fancyson, Bubble Bass, Man Ray, Patchy the Pirate, Potty the Parrot, Old Man Jenkins, Dirty Bubble, Fred, Kevin C. Cucumber, Painty the Pirate, Mystery, Mama Krabs, Tom, E.M.I.L.P., Sam Star, Mr. Puff, Scooter, Ma Cheeks, Pa Cheeks, Sandals, Friend, Frank, Mrs. Tentacles, Jeff Tentacles, Cust
+  s: Pearl Krabs, Karen, Larry the Lobster, Mermaid Man, Barnacle Boy, Flying Dutchman, King Neptune, Squilliam Fancyson, Bubble Bass, Man Ray, Patchy the Pirate, Potty the Parrot, Old Man Jenkins, Dirty Bubble, Fred, Kevin C. Cucumber, Painty the Pirate, Mystery, Mama Krabs, E.M.I.L.P., Sam Star, Mr. Puff, Ma Cheeks, Pa Cheeks, Angry Jack, Old Man Walker, Chip I, Patrick Not-Star, Dark Knight, Billy B
   g: DoodleBob
-  r: Charlie, Angry Jack, Margaret SquarePants, Roger, Old Man Walker, Harold SquarePants, Chip I, Patrick Not-Star, Carl, Gordon Plankton, Dark Knight, Captain Blue SquarePants, Chip Plankton II, Billy Bob Star, Harold, Stanley S. SquarePants, Sandy's cousin, Bubble Buddy, Mama Bass, Don the Whale, Rex,
-  d(last): nts, Basia, Howard Blandy, Sluggo Star, Mrs. Wormsley, Cavey, Maw Tucket, X-29488, SpongeBuck SquarePants, Troutenhiemer, Norma Rechid, Girly Teengirl, SpongeBox, Squilvia, Squidette, SpongeGar, Squog
+  r: Herb Star, Mrs. Tentacles, Jeff Tentacles, Earl Cheeks, Very Old Man Jenkins Sr., Grandma Tentacles, Randy Cheeks, Perch Perkins, Old Man Jenkins' grandson, Grandpa Jenkins, Great Grandpa Jenkins, Nat Peterson, Princess Tulsa, Rosie Cheeks, Granny Cheeks, Primitive Sponge, Gordon Plankton, Chip Plan
+  d(last): ne Puff, Chomp-Bot, Fentin Finkle, Cuttlefish, Jeff Tentacles Jr., The Tickler, Prisoner D, Krabzilla, Bikini Bottom Sanitation Police, Drifter, RoboKrabs, Dirty Dan, Bikini Bottom Barnacles, Sandroid
 
 [p-shakespeare] Name a play by Shakespeare  n=39 aliases=10  p:5 c:1 s:7 r:11 d:14 g:1
   p: Romeo and Juliet, Hamlet, Macbeth, A Midsummer Night's Dream, Othello
@@ -782,13 +782,13 @@
   r: Wither Skeleton, Zombified Piglin, Phantom, Drowned, Magma Cube, Silverfish, Cave Spider, Guardian, Elder Guardian, Shulker, Endermite, Evoker, Vindicator, Ravager, Vex, Husk, Stray, Llama, Wandering Trader, Trader Llama, Parrot, Panda, Polar bear, Turtle, Dolphin, Rabbit, Ocelot, Mooshroom, Goat, F
   d(last): , Cod, Salmon, Pufferfish, Tropical Fish, Donkey, Mule, Skeleton Horse, Zombie Horse, Snow Golem, Zombie Villager, Chicken Jockey, Spider Jockey, Illusioner, Giant, Creaking, Happy Ghast, Copper Golem
 
-[p-anime] Name an anime series  n=162 aliases=80  p:8 c:0 s:35 r:55 d:63 g:1
+[p-anime] Name an anime series  n=556 aliases=561  p:8 c:0 s:35 r:160 d:352 g:1
   p: Naruto, One Piece, Dragon Ball Z, Pokémon, Attack on Titan, Death Note, Demon Slayer: Kimetsu no Yaiba, My Hero Academia
   c: 
-  s: Jujutsu Kaisen, Sailor Moon, Dragon Ball, Fullmetal Alchemist: Brotherhood, Hunter × Hunter, Bleach, One-Punch Man, Cowboy Bebop, Neon Genesis Evangelion, Spy × Family, Tokyo Ghoul, Chainsaw Man, Fullmetal Alchemist, Naruto Shippuden, Dragon Ball Super, Sword Art Online, Haikyu!!, Yu-Gi-Oh!, Digimon Adventure, JoJo's Bizarre Adventure, Fairy Tail, Black Clover, Code Geass, Steins;Gate, Gintama, Yo
+  s: Jujutsu Kaisen, Sailor Moon, Dragon Ball, Fullmetal Alchemist: Brotherhood, Hunter × Hunter, Bleach, One-Punch Man, Cowboy Bebop, Neon Genesis Evangelion, Spy × Family, Tokyo Ghoul, Chainsaw Man, Fullmetal Alchemist, Naruto: Shippūden, Dragon Ball Super, Sword Art Online, Haikyu!!, Yu-Gi-Oh!, Digimon Adventure, JoJo's Bizarre Adventure, Fairy Tail, Black Clover, Code Geass, Steins;Gate, Gintama, Y
   g: Mob Psycho 100
   r: Frieren: Beyond Journey's End, The Promised Neverland, Vinland Saga, Made in Abyss, Re:Zero − Starting Life in Another World, Konosuba, Mushoku Tensei, That Time I Got Reincarnated as a Slime, Dr. Stone, Fire Force, Soul Eater, Hellsing, Trigun, Samurai Champloo, Berserk, Parasyte, Erased, Assassina
-  d(last): Puella Magi Madoka Magica, Yu-Gi-Oh! 5D's, Bakugan Battle Brawlers, Powerpuff Girls Z, The Wonderful Adventures of Nils, Digimon Adventure 02, Moomin, Anohana, Calimero, Digimon Tamers, Ojamajo Doremi
+  d(last): rrior Baldios, Idolmaster: Xenoglossia, Ojarumaru, Genji Monogatari Sennenki, Astroganger, Ani*Kuri15, Otogi Manga Calendar, Glasslip, Pui Pui Molcar, Appare-Ranman!, Mayonaka Punch, Digimon Beatbreak
 
 [p-bond] Name a James Bond film  n=26 aliases=7  p:4 c:1 s:4 r:9 d:7 g:1
   p: Goldfinger, Casino Royale, Skyfall, Dr. No
@@ -1318,13 +1318,13 @@
   r: Imhotep, Nun, Bat, Heh, Kek, Aker, Serapis, Anat, Satis, Amunet, Hu, Ash, Sia, Sokar, Iah, Shai, Amenhotep, son of Hapu, Shed, Ha, Tutu, Babi, Ihy, Hapy (Son of Horus), Bata, Nefertem, Ba-Pef, Heqet, Rem, Amun-Ra, Meretseger, Onuris, Harpocrates, Maahes, Meskhenet, Sopdu, Renenutet, Sopdet, Imsety, 
   d(last): t, Petsuchos, Tayt, Hedetet, Iunit, Shesmetet, Nebethetepet, Khor-akhti, Ta-Bitjet, Weneg, Hemsut, Khensit, Hauron, Petbe, Nehmetawy, Kherty, Hauhet, Akhty, Kauket, Her-sema-tawy, Harsomtus, Hedjhotep
 
-[h-renaissance] Name a Renaissance artist  n=109 aliases=814  p:7 c:1 s:25 r:37 d:38 g:1
+[h-renaissance] Name a Renaissance artist  n=170 aliases=1235  p:7 c:1 s:35 r:58 d:68 g:1
   p: Leonardo da Vinci, Michelangelo, Raphael, Donatello, Titian, Albrecht Dürer, Jan van Eyck
   c: Sandro Botticelli
   s: Pieter Bruegel the Elder, El Greco, Hans Holbein the Younger, Filippo Brunelleschi, Giotto, Tintoretto, Paolo Veronese, Giovanni Bellini, Masaccio, Fra Angelico, Andrea Mantegna, Giorgione, Piero della Francesca, Lorenzo Ghiberti, Benvenuto Cellini, Sofonisba Anguissola, Correggio, Parmigianino, Bronzino, Andrea del Verrocchio, Domenico Ghirlandaio, Pietro Perugino, Filippo Lippi, Paolo Uccello, G
   g: Hieronymus Bosch
-  r: Lucas Cranach the Elder, Giorgio Vasari, Donato Bramante, Andrea del Sarto, Giulio Romano, Domenico Fontana, Lorenzo Lotto, Jean Fouquet, Fra Bartolomeo, Lavinia Fontana, Pontormo, Filippino Lippi, Jacopo Bellini, Lorenzo Costa, Pinturicchio, Pisanello, Giambologna, Karel van Mander the Elder, Il So
-  d(last): lo Chiabrera, Pellegrini Tiballdi, Cigoli, Bramantino, Pirro Ligorio, Justus Sustermans, Antonio Rossellino, Bernardo Buontalenti, Taddeo Zuccari, Gian Paolo Lomazzo, Joachim Wtewael, Pedro Berruguete
+  r: Jacopo Bellini, Lorenzo Costa, Pontormo, Filippino Lippi, Karel van Mander the Elder, Pisanello, Pinturicchio, Rosso Fiorentino, Giambologna, Il Sodoma, Baldassare Peruzzi, Michelozzo, Giacomo Barozzi da Vignola, Antonis Mor, Federico Barocci, Sebastiano del Piombo, Andrea del Castagno, Benozzo Gozz
+  d(last): o del Fiore, Luigi Tansillo, Bartolomeo Bimbi, Marco Palmezzano, Antonio Badile, Pier Jacopo Alari Bonacolsi, Matteo Perez d'Aleccio, Eugenio Caxés, Girolamo del Pacchia, Fernando Yáñez de la Almedina
 
 [h-firstlady] Name a US First Lady  n=53 aliases=242  p:6 c:0 s:12 r:17 d:17 g:1
   p: Hillary Clinton, Michelle Obama, Laura Bush, Lady Bird Johnson, Melania Trump, Jacqueline Kennedy Onassis

@@ -18,7 +18,7 @@ def items(where, min_sl=0, tag="", keep=None):
             continue
         if keep and not keep(r):
             continue
-        out.append({"label": r["label"], "aliases": r["aliases"], "sitelinks": r["sitelinks"]})
+        out.append({"label": r["label"], "aliases": r["aliases"], "sitelinks": r["sitelinks"], "qid": r["qid"]})
     return out
 
 
@@ -46,7 +46,7 @@ def taxon(qid, min_sl=1, genus_z=2.7, species=True, genus=True, tag=""):
                 continue  # a bare scientific name: not something people call it
         if re.search(r"\b(subsp|var|sp)\.", lab) or re.search(r"\d", lab):
             continue
-        out.append({"label": lab, "aliases": aliases, "sitelinks": r["sitelinks"]})
+        out.append({"label": lab, "aliases": aliases, "sitelinks": r["sitelinks"], "qid": r["qid"]})
     return out
 
 

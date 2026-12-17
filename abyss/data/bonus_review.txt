@@ -1,0 +1,1415 @@
+[b-92-p4] Name a movie featuring Natalie Portman (like Star Wars)  n=56 aliases=29  p:7 c:0 s:10 r:19 d:19 g:1
+  p: Heat, Thor, Star Wars: Episode I – The Phantom Menace, V for Vendetta, Black Swan, Star Wars: Episode II – Attack of the Clones, Star Wars: Episode III – Revenge of the Sith
+  c: 
+  s: Léon: The Professional, Avengers: Endgame, Cold Mountain, Thor: The Dark World, Mars Attacks!, Everyone Says I Love You, Thor: Love and Thunder, Planetarium, Annihilation, Fountain of Youth
+  g: Domino One
+  r: Jackie, Brothers, May December, New York, I Love You, Where the Heart Is, Zoolander, The Other Boleyn Girl, My Blueberry Nights, Beautiful Girls, The Darjeeling Limited, Song to Song, Paris, je t'aime, Knight of Cups, Anywhere but Here, Your Highness, Closer, Jane Got a Gun, Arco, Mr. Magorium's Won
+  d(last): erything, The Twits, No Strings Attached, Vox Lux, Garden State, Dolphin Reef, Hesher, The Gallerist, Love and Other Impossible Pursuits, The Heyday of the Insensitive Bastards, In Search of Ted Demme
+
+[b-101-p1] Name a US president  n=47 aliases=204  p:5 c:1 s:9 r:16 d:15 g:1
+  p: Donald Trump, George Washington, George W. Bush, Barack Obama, Abraham Lincoln
+  c: Millard Fillmore
+  s: Bill Clinton, John F. Kennedy, George H. W. Bush, Thomas Jefferson, Jimmy Carter, Joe Biden, John Adams, Ronald Reagan, James Madison
+  g: Warren G. Harding
+  r: Andrew Jackson, Franklin D. Roosevelt, Richard Nixon, Andrew Johnson, Harry S. Truman, Theodore Roosevelt, James Monroe, Gerald Ford, John Tyler, Dwight D. Eisenhower, Franklin Delano Roosevelt, William Henry Harrison, John Quincy Adams, Herbert Hoover, Lyndon B. Johnson, Woodrow Wilson
+  d(last): illiam Howard Taft, James K. Polk, Chester A. Arthur, Ulysses S. Grant, Calvin Coolidge, Grover Cleveland, Zachary Taylor, Martin Van Buren, James Abram Garfield, Rutherford B. Hayes, William McKinley
+
+[b-101-p2] Name a men's Grand Slam singles champion  n=156 aliases=287  p:8 c:0 s:36 r:52 d:59 g:1
+  p: Andy Murray, Roger Federer, Rafael Nadal, Boris Becker, Novak Djokovic, Björn Borg, Arthur Ashe, Andre Agassi
+  c: 
+  s: Jimmy Connors, John McEnroe, Jim Courier, Pete Sampras, Stan Wawrinka, Michael Chang, Andy Roddick, Juan Martín del Potro, Fred Perry, Rod Laver, Thomas Muster, Stan Smith, Jannik Sinner, Carlos Moyá, Roy Emerson, Ivan Lendl, Carlos Alcaraz, Marat Safin, Albert Costa, Don Budge, Juan Carlos Ferrero, Pat Cash, Yannick Noah, Daniil Medvedev, Stefan Edberg, Bill Tilden, Lleyton Hewitt, Alexander Zver
+  g: Adriano Panatta
+  r: Dominic Thiem, Yevgeny Kafelnikov, Manuel Santana, Ilie Năstase, Ashley Cooper, Brian Teacher, Pancho Gonzales, Gustavo Kuerten, Michael Stich, Ken Rosewall, Roscoe Tanner, Jack Kramer, Laurence Doherty, Gastón Gaudio, Bobby Riggs, Neale Fraser, Petr Korda, Reginald Doherty, Arthur Gore, Budge Patty
+  d(last): lin, William Larned, Holcombe Ward, John Hawkes, Frank Hadow, Robert Wrenn, John Doeg, Robert Lindley Murray, Frederick Hovey, József Asbóth, Rice Gemmell, Bill Bowrey, Dinny Pails, Algernon Kingscote
+
+[b-101-p3] Name a band from the United Kingdom  n=169 aliases=78  p:10 c:0 s:35 r:56 d:67 g:1
+  p: The Who, One Direction, Cream, The Rolling Stones, The Beatles, Pink Floyd, Elbow, Deep Purple, Led Zeppelin, Queen
+  c: 
+  s: Iron Maiden, The Police, Take That, Oasis, The Cure, Joy Division, Spice Girls, The Clash, The Animals, Black Sabbath, Coldplay, Sex Pistols, Massive Attack, Arctic Monkeys, Radiohead, Bring Me the Horizon, Duran Duran, Dire Straits, Bastille, The Prodigy, Simply Red, King Crimson, Simple Minds, Genesis, Depeche Mode, Travis, Culture Club, Fleetwood Mac, The Kinks, The Smiths, Bee Gees, The Shadow
+  g: Barclay James Harvest
+  r: Kaiser Chiefs, Five, Gorillaz, Katrina and the Waves, S Club, The Jam, Wham!, All Saints, Clean Bandit, Mumford & Sons, Eurythmics, The xx, The Verve, Dead or Alive, Glass Animals, Jamiroquai, The Specials, The Zombies, Belle and Sebastian, Stone Roses, Frankie Goes to Hollywood, Procol Harum, Steps
+  d(last): les, Giles & Fripp, Jethro Tull, The Honeydrippers, The Dogs D'Amour, Half Man Half Biscuit, Skids, Thunderclap Newman, Portishead, Alexis Korner's Blues Incorporated, The Mindbenders, The Boo Radleys
+
+[b-101-p4] Name a ride-hailing or ride-sharing service  n=54 aliases=42  p:5 c:0 s:11 r:18 d:19 g:1
+  p: Uber, Juno, Bolt, Curb, Lyft
+  c: 
+  s: Flywheel, Grab Holdings, Beat, 99, Waymo, Alto, Grab, Via, Ola, Little Cab, Didi
+  g: Sidecar
+  r: Cruise, Yandex Taxi, Ridesharing company, GoTo, Easy Taxi, Eva, Gojek, Green SM, Taxi Maxim, Cabify, GO Sharing, Gett, Yango Group, Zoox, Yandex Go, Careem, Kakao T, Snapp!
+  d(last): Uklon, Chauffeur Prive, Blablacar, Fasten, Hailo, Taxify, Gokada, MuvMi, Swvl, Wingz, Mytaxi, Bykea, Haxi, FreeNow, inDrive, Pickme, SafeBoda, Heetch, Karhoo
+
+[b-101-p5] Name a country in Africa  n=55 aliases=193  p:5 c:2 s:12 r:19 d:16 g:1
+  p: South Africa, Egypt, Nigeria, Kenya, Morocco
+  c: Burkina Faso, Djibouti
+  s: Guinea, Chad, Sudan, Ghana, South Sudan, Libya, Ivory Coast, Uganda, Congo, Ethiopia, Zimbabwe, Niger
+  g: Mauritania
+  r: Central African Republic, Republic of the Congo, Somalia, Democratic Republic of the Congo, Algeria, Tunisia, Tanzania, Mali, Cameroon, Rwanda, Sierra Leone, Liberia, Zambia, Madagascar, Senegal, Angola, Malawi, Mozambique, Namibia
+  d(last): Cape Verde, Botswana, Mauritius, Equatorial Guinea, Eritrea, Benin, Gambia, Togo, Burundi, Gabon, Seychelles, Lesotho, Guinea-Bissau, São Tomé and Príncipe, Comoros, Eswatini
+
+[b-101-p6] Name a wind instrument  n=386 aliases=545  p:8 c:0 s:36 r:130 d:211 g:1
+  p: Horn, Pipe organ, Trumpet, Whistle, Brass instrument, Flute, Reed organ, Recorder
+  c: 
+  s: Barrel organ, Tin whistle, Water organ, Post horn, Saxophone, Pan flute, A♭ clarinet, Accordion, Pipe, English horn, Harmonica, Serpent, Trombone, Piccolo, Tuba, Western concert flute, Blowing horn, Bagpipes, Alto flute, Oboe, Dog whistle, Bass clarinet, Hunting horn, Alto saxophone, Tenor horn, Xiao, Bugle, Bassoon, Natural horn, Transverse flute, Bagpipe, Woodwind instrument, Irish flute, Ocarin
+  g: Harmonium
+  r: Baritone horn, Cor anglais, Fife, Seven trumpets, Theatre organ, Bass flute, Didgeridoo, Soprano saxophone, Bass trumpet, Kazoo, Vuvuzela, Wagner tuba, Three-hole pipe, Willow flute, Natural trumpet, Euphonium, Pocket trumpet, Alto clarinet, Slide whistle, Concertina, Shofar, Baritone saxophone, Nat
+  d(last): Cornemuse du Centre, Sipsi, Tromboon, Sodina, Kabinetorgels, Reclam de xeremies, Gaita cabreiresa, Loure, Ney-anbān, Dvoyanka, Gaita gastoreña, Miskal, Okraulo, Cromorne, Pilili, Larchemi, Dolio, Blul
+
+[b-101-p7] Name a US national park  n=64 aliases=39  p:3 c:0 s:16 r:22 d:22 g:1
+  p: Yellowstone, Grand Canyon, Yosemite
+  c: 
+  s: Zion, Grand Teton, Glacier, Rocky Mountain, Great Smoky Mountains, Acadia, Arches, Everglades, Joshua Tree, Bryce Canyon, Death Valley, Olympic, Sequoia, Denali, Mount Rainier, Shenandoah
+  g: National Park of American Samoa
+  r: Badlands, Big Bend, Canyonlands, Crater Lake, Hawaii Volcanoes, Redwood, Mammoth Cave, Carlsbad Caverns, Capitol Reef, Kings Canyon, Glacier Bay, Haleakala, Hot Springs, Saguaro, Petrified Forest, Mesa Verde, Theodore Roosevelt, Voyageurs, Wind Cave, White Sands, Gateway Arch, New River Gorge
+  d(last):  Black Canyon of the Gunnison, Great Basin, Guadalupe Mountains, North Cascades, Kenai Fjords, Katmai, Kobuk Valley, Lake Clark, Wrangell-St. Elias, Gates of the Arctic, American Samoa, Virgin Islands
+
+[b-102-p1] Name a moon in our solar system  n=183 aliases=212  p:8 c:1 s:35 r:61 d:77 g:1
+  p: Moon, Titan, Europa, Io, Ganymede, Callisto, Phobos, Deimos
+  c: Charon
+  s: Triton, Enceladus, Mimas, Miranda, Oberon, Titania, Rhea, Iapetus, Dione, Tethys, Hyperion, Phoebe, Ariel, Umbriel, Proteus, Nereid, Amalthea, Pan, Atlas, Prometheus, Pandora, Janus, Epimetheus, Nix, Hydra, Kerberos, Styx, Puck, Dysnomia, Himalia, Metis, Thebe, Adrastea, Calypso, Telesto
+  g: Hippocamp
+  r: Cupid, Larissa, Juliet, Helene, Ophelia, Leda, Dia, Belinda, Cordelia, Bianca, Rosalind, Portia, Kale, Galatea, Cressida, Desdemona, Francisco, Margaret, Naiad, Thalassa, Sao, Despina, Sinope, Carme, Ferdinand, Daphnis, Elara, Pasiphae, Kore, Mab, Carpo, Ananke, Caliban, Prospero, Black Knight satel
+  d(last): rqeq, Greip, Siarnaq, Mundilfari, Suttungr, Bestla, Thrymr, Fornjot, Hiiaka, Jarnsaxa, Bergelmir, Weywot, Valetudo, Vanth, Gridr, Eggther, Gunnlod, Geirrod, Angrboda, Skrymir, Alvaldi, Thiazzi, Namaka
+
+[b-102-p2] Name a string instrument  n=441 aliases=472  p:8 c:0 s:36 r:149 d:247 g:1
+  p: Guitar, Piano, Electric guitar, Double bass, Bass guitar, Violin, Classical guitar, Acoustic guitar
+  c: 
+  s: Viola, Harp, Cello, Gibson Les Paul, 12-string guitar, Jew's harp, Banjo, Tar, Portuguese guitar, Bowed string instrument, Chapman Stick, Steel guitar, Gibson Flying V, Ukulele, Lute, Acoustic bass guitar, Electric violin, Electric bass guitar, Mandolin, Steel-string acoustic guitar, Celtic harp, Harpsichord, Gibson SG, Gibson Explorer, Plucked string instrument, Fiddle, Pedal steel guitar, Fender
+  g: Hardanger fiddle
+  r: Sitar, Koto, Violin family, Lap steel guitar, Jazz guitar, Fender Mustang, Viol, Fender Stratocaster, Baroque guitar, Gibson ES-335, English guitar, Virginal, Russian guitar, Pipa, Tres, Fender Telecaster, Flamenco guitar, Bandura, Zither, Stradivarius, Multi-neck guitar, Resonator guitar, Balalaika
+  d(last): r, Ichigenkin, Kouxian, Clavicymbalum, Nocaster, Kopuz, Bungkau, Tsymbaly, Indonesian rebab, Gibson Blueshawk, Kalindula, Mandolute, Simbing, Bordonua, Mukkuri, Tritare, Tamur, Pikasso guitar, Tidinet
+
+[b-102-p3] Name an insect  n=836 aliases=486  p:8 c:0 s:36 r:159 d:632 g:1
+  p: Cricket, Bee, Fly, Ant, Butterfly, Mosquito, Beetle, Moth
+  c: 
+  s: Common blue, Flea, Large blue, Wasp, Bed bug, Monarch butterfly, Firefly, Fire ant, Holly blue, Large copper, Meadow brown, Small Heath, Dragonfly, Hornet, Cockroach, Large wall brown, Hercules beetle, Small blue, Termite, Locust, Scarce copper, Stag beetle, Army ant, Dung beetle, Purple-shot copper, Grasshopper, Small skipper, Large skipper, Short-tailed blue, Aphid, Weevil, Silver-studded blue, 
+  g: Botfly
+  r: Speckled Wood, Mayfly, Silverfish, Red Helen, Common Mormon, American lady, Housefly, Clouded apollo, Small tortoiseshell, Owl butterfly, Scarce large blue, Adonis blue, Olive skipper, Green-veined white, Scarce Swallowtail, Cardinal beetle, Chequered Skipper, Damselfly, Poplar admiral, Canary Islan
+  d(last): harodus tripolinus, Spialia colotes, Red-headed pine sawfly, Blue-green mealybugs, Brassy ringlet, Spruce sawflies, Birch leafminer, Grass bagworm, Axayacatl, Cantharoid beetles, Toktokkies, Wēkiu bug
+
+[b-102-p5] Name a Roman emperor  n=112 aliases=396  p:9 c:1 s:26 r:37 d:38 g:1
+  p: Augustus, Nero, Caligula, Marcus Aurelius, Constantine the Great, Hadrian, Trajan, Tiberius, Julius Caesar
+  c: Commodus
+  s: Claudius, Vespasian, Titus, Domitian, Diocletian, Caracalla, Septimius Severus, Antoninus Pius, Nerva, Galba, Otho, Vitellius, Elagabalus, Severus Alexander, Aurelian, Valerian, Gallienus, Julian, Theodosius I, Romulus Augustulus, Justinian I, Constantius II, Valentinian I, Valens, Philip the Arab, Decius
+  g: Numerian
+  r: Maximinus Thrax, Gordian III, Probus, Geta, Tacitus, Maurice, Constantine II, Justinian, Theodosius II, Honorius, Florian, Severus, Gordian I, Magnus Maximus, Constantine, Marcus, Licinius, Gordian II, Jovian, Lucius Verus, Pertinax, Macrinus, Didius Julianus, Valerian II, Constantius Chlorus, Flavi
+  d(last): anio, Desiderius, Regalianus, Ingenuus, Pacatian, Victorinus Junior, Macrianus Major, Silbannacus, Jotapianus, Sabinian, Sponsianus, Bonosus, Uranius, Sabinus Iulianus, Sebastianus, Flavius Severianus
+
+[b-102-p6] Name a cat breed  n=137 aliases=134  p:9 c:0 s:33 r:46 d:48 g:1
+  p: Persian cat, Siamese, Maine coon, Sphynx, Bengal cat, Ragdoll, British Shorthair, Scottish Fold, Persian
+  c: 
+  s: Russian Blue, Abyssinian, Norwegian Forest Cat, Siberian, Birman cat, Burmese, American Shorthair, Exotic Shorthair, Devon Rex, Cornish Rex, Himalayan, Savannah, Manx, Tonkinese, Oriental Shorthair, Bombay, Egyptian Mau, Turkish Angora, Munchkin, Ocicat, Somali, Balinese, Chartreux, Japanese Bobtail, Selkirk Rex, American Curl, Toyger, Bengal, Turkish Van, German Rex, Asian, Thai, Dragon Li
+  g: Khao Manee
+  r: York Chocolate, Australian Mist, Havana Brown, Pixie-bob, Foreign White, Domestic short-haired cat, European Shorthair, Aegean cat, Domestic long-haired cat, Birman, Snowshoe, Traditional Persian, Oregon Rex, California Spangled, Arabian Mau, Korat, Serengeti cat, Javanese, Rex mutation, Safari, Ame
+  d(last): ental Bicolour, Ashera, Owyhee Bob, FoldEx cat, Squitten, Suphalak, Toybob, Antipodean, Lambkin, Kohana, Kinkalow, Kanaani cat, Jianzhou cat, Dwelf, Genetta, Pantherina, Deutsche Langhaarkatze, Kohona
+
+[b-102-p7] Name a video game franchise  n=315 aliases=191  p:11 c:0 s:33 r:106 d:164 g:1
+  p: Call of Duty, Need for Speed, FIFA, Final Fantasy, Civilization, Resident Evil, League of Legends, Grand Theft Auto, Super Mario, The Legend of Zelda, Pokémon
+  c: 
+  s: Minecraft, Silent Hill, Half-Life, Pac-Man, Metal Gear, Total War, Animal Crossing, Mass Effect, The Sims, Street Fighter, Counter-Strike, Portal, Kingdom Hearts, Football Manager, World of Warcraft, Battlefield, Fortnite, Command & Conquer, Tetris, Far Cry, Mega Man, Assassin's Creed, Centipede, Space Invaders, Star Fox, Age of Empires, Super Smash Bros., Halo, Sonic the Hedgehog, Serious Sam, Mo
+  g: Zork
+  r: America's Army, Monkey Island, BioShock, Dragon Quest, The Witcher, Mario Party, Hitman, Doom, F-Zero, Fire Emblem, Story of Seasons, Tekken, The King of Fighters, Dead or Alive, Dance Dance Revolution, Guitar Hero, Elden Ring, Kirby, Fatal Frame, Ace Combat, Donkey Kong, Uncharted, Dynasty Warriors
+  d(last): ry, Okami, Tokimeki Memorial, Langrisser, Overwatch, Bayonetta, Shenmue, Dota, MechWarrior, Gex, Bloons, FlatOut, Tapper, Senran Kagura, Sengoku Basara, Earthworm Jim, TimeSplitters, Lufia, Burgertime
+
+[b-103-p1] Name an app or service for video calls or messaging  n=168 aliases=117  p:9 c:0 s:35 r:56 d:67 g:1
+  p: Signal, Skype, WhatsApp, Telegram, Tango, Snapchat, Facebook Messenger, Google Talk, Zoom
+  c: 
+  s: Microsoft Teams, Google Meet, Discord, Line, Zoom Communications, MSN Messenger, WeChat, Session Initiation Protocol, AIM, Advanced Video Coding, Google Duo, Viber, Messenger, ISDN, Google Hangouts, Google Messages, Nokia Lumia, MPEG-2, Yahoo Messenger, MPEG-4, UMTS, ICQ, High Efficiency Video Coding, FaceTime, Asterisk, Whereby, Google Voice, WebM, Avaya, Empathy, Tencent QQ, Nokia Lumia 800, Nok
+  g: Chatroulette
+  r: Nokia Lumia 710, Nokia Lumia 820, Trillian, Skype for Business, Nokia Lumia 900, Mumble, TeamSpeak, Nokia Lumia 620, Nokia Lumia 930, KakaoTalk, Unified communications, Amazon Chime, Nokia Lumia 510, IP Multimedia Subsystem, Video codec, Jitsi, Wire, Microsoft Lumia 950, Nokia Lumia 830, H.263, VP9,
+  d(last):  GoToMeeting, Houseparty, Linphone, Zoombombing, Jitsi Meet, Ken Sakamura, DingTalk, Swapnote, Lync, Lifesize, BlueJeans, Arattai, Camfecting, Forfone, Olvid, Telectroscope, Wengo, RingCentral, Labtec
+
+[b-103-p2] Name a figure from Norse mythology  n=78 aliases=79  p:4 c:1 s:19 r:27 d:26 g:1
+  p: Odin, Thor, Loki, Frigg
+  c: Freyja
+  s: Baldur, Freyr, Tyr, Heimdall, Hel, Njord, Bragi, Idun, Sif, Skaði, Víðarr, Váli, Ullr, Forseti, Höðr, Ægir, Rán, Sól, Máni
+  g: Kvasir
+  r: Mímir, Hœnir, Gerðr, Nanna, Jörð, Eir, Fulla, Sága, Vár, Vé, Vili, Móði, Magni, Modi, Óðr, Fenrir, Ymir, Freya, Sleipnir, Ríg, Syn, Vör, Kári, Gná, Surtr, Lóðurr, Vidar
+  d(last): mod, Skadi, Gefjon, Dellingr, Gaut, Hlín, Snotra, Lofn, Sjöfn, Narfi, Njörun, Annar, Fjörgyn, Ilmr, Glenr, Fjörgynn, Nepr, Almáttki áss, Ingunar-Freyr, Sister-wife of Njörðr, Hodr, Jormungandr, Hoenir
+
+[b-103-p3] Name a chemical element  n=120 aliases=182  p:9 c:2 s:28 r:40 d:40 g:1
+  p: Gold, Iron, Silver, Copper, Carbon, Oxygen, Lead, Hydrogen, Helium
+  c: Tungsten, Oganesson
+  s: Tin, Mercury, Aluminium, Nitrogen, Sodium, Silicon, Calcium, Lithium, Sulfur, Zinc, Uranium, Neon, Aluminum, Potassium, Platinum, Magnesium, Nickel, Chlorine, Titanium, Phosphorus, Beryllium, Cobalt, Iodine, Arsenic, Boron, Chromium, Argon, Manganese
+  g: Astatine
+  r: Fluorine, Selenium, Krypton, Radium, Radon, Plutonium, Barium, Cadmium, Xenon, Gallium, Vanadium, Palladium, Strontium, Bromine, Iridium, Bismuth, Antimony, Molybdenum, Germanium, Polonium, Thorium, Caesium, Rubidium, Niobium, Tantalum, Rhodium, Cesium, Scandium, Zirconium, Indium, Tellurium, Yttriu
+  d(last): , Dubnium, Fermium, Holmium, Berkelium, Bohrium, Meitnerium, Lawrencium, Thulium, Mendelevium, Nobelium, Darmstadtium, Roentgenium, Copernicium, Nihonium, Moscovium, Livermorium, Flerovium, Tennessine
+
+[b-103-p4] Name a cocktail  n=183 aliases=64  p:11 c:0 s:34 r:59 d:77 g:2
+  p: Aviation, White Russian, Sex on the Beach, Manhattan, Irish coffee, Bloody Mary, Black Russian, B-52, Martini, Margarita, Mojito
+  c: 
+  s: Zombie, White Lady, French 75, Alexander, Hurricane, Angel Face, Rum and Coke, Old Fashioned, Tom Collins, Horse's Neck, French Connection, Lemon Drop, Cosmopolitan, Long Island iced tea, Golden Dream, Screwdriver, Queen Mary, Penicillin, Whiskey Sour, Rose, Between the Sheets, Tequila Sunrise, Casino, Paradise, Caesar, Paper Plane, Gin and tonic, Moscow mule, Yellow Bird, Rusty Nail, John Collins
+  g: Sidecar, Vesper
+  r: Sea Breeze, Cuba libre, Mai Tai, Godfather, Mimosa, Derby, Russian Spring Punch, VE.N.TO, Brooklyn, Bee's Knees, Last Word, South Side, Sangria, Old Cuban, Dark 'N' Stormy, Espresso martini, Champagne Cocktail, Martinez, Illegal, New York Sour, Piña Colada, Porto flip, Remember the Maine, Bellini, M
+  d(last): ke, Corpse Reviver, Balalaïka (cocktail), Cardinale, Lucien Gaudin Cocktail, Aperol Spritz, Slavonian cocktail, Batanga, Ponche de los libertadores, Trumptini, Menyul, Gatorwine, Pickleback, Diki-Diki
+
+[b-103-p5] Name a famous inventor  n=205 aliases=533  p:8 c:0 s:36 r:69 d:90 g:2
+  p: Steve Jobs, Bill Gates, Henry Ford, Benjamin Franklin, Thomas Edison, Alfred Nobel, Alexander Graham Bell, James Watt
+  c: 
+  s: Wright brothers, Arthur C. Clarke, Elon Musk, Nikola Tesla, Samuel Morse, Tim Berners-Lee, Johannes Gutenberg, Hero of Alexandria, Howard Hughes, Ada Lovelace, Frances Arnold, Rudolf Diesel, Luis Walter Alvarez, Louis Braille, Daniel Gabriel Fahrenheit, Steve Wozniak, Leonhard Euler, Robert Fulton, Samuel Colt, Linus Torvalds, Charles Lindbergh, George Stephenson, Charles Babbage, Carl Bosch, Les 
+  g: Mary Anderson, Lonnie Johnson
+  r: Ferdinand Porsche, John Logie Baird, L. L. Zamenhof, George Eastman, Lee de Forest, Werner von Siemens, John Bardeen, Cai Lun, Jack Kilby, Isaac Singer, Louis Daguerre, Nicolas Appert, James Naismith, George Westinghouse, Shuji Nakamura, Charles Goodyear, Nicolaus Otto, Douglas Engelbart, John Pembe
+  d(last): Wolfgang von Kempelen, Émile Reynaud, Raymond Vahan Damadian, Josip Belušić, Charles Cros, Émile Baudot, Christopher Polhem, Karl von Terzaghi, Cornelis Drebbel, Alexander Mozhaysky, J. Presper Eckert
+
+[b-103-p7] Name a type of tree  n=466 aliases=659  p:8 c:0 s:36 r:158 d:262 g:2
+  p: Rose, Oak, Fig, Pine, Willow, Maple, Mango, Ash
+  c: 
+  s: Jasmine, Cherry, Rosemary, Citrus, Birch, Viola, Bamboo, Fir, Clover, Tulip, Chestnut, Spruce, Elm, Juniper, Beech, Eucalyptus, Alder, Hazel, Magnolia, Sweet chestnut, Chrysanthemum, Acacia, Narcissus, Walnut, Apple tree, Dragon blood tree, Chives, Rubber tree, Bulb, Teak, Joshua tree, Larch, Ebony, Lilium, Salvia, Geranium
+  g: Bristlecone pine, Wollemi pine
+  r: Cork oak, Salix alba, Gladiolus, Crocus, Peony, Aster, Succulent plant, Olive, Pinus sylvestris, Populus alba, Picea abies, Abies alba, Sweet pea, Juniperus communis, Clematis, Olea europaea, Begonia, Juglans regia, Primula, Redwood, Petunia, Quercus robur, Papaver, Bald cypress, Spearmint, Quercus 
+  d(last): um kilimandscharicum, Paeonia rockii, Parodia leninghausii, Quercus × cerrioides, Tigridia pavonia, Trollius asiaticus, Tulbaghia violacea, Viburnum plicatum, Zephyranthes carinata, Zephyranthes rosea
+
+[b-104-p2] Name a country in Asia  n=49 aliases=201  p:6 c:1 s:10 r:16 d:15 g:1
+  p: China, India, Russia, Japan, South Korea, Thailand
+  c: Bhutan
+  s: Israel, Iran, North Korea, Turkey, Pakistan, Jordan, Georgia, Iraq, Syria, Singapore
+  g: Timor-Leste
+  r: Vietnam, Philippines, Malaysia, Indonesia, Afghanistan, Taiwan, Lebanon, Palestine, Bangladesh, Saudi Arabia, Yemen, Nepal, Myanmar, Qatar, Cambodia, Sri Lanka
+  d(last): Kuwait, United Arab Emirates, Bahrain, Kazakhstan, Armenia, Azerbaijan, Oman, Maldives, Mongolia, Laos, Uzbekistan, Brunei, Kyrgyzstan, Tajikistan, Turkmenistan
+
+[b-104-p3] Name a currency  n=248 aliases=353  p:10 c:0 s:33 r:84 d:120 g:1
+  p: United States dollar, Bitcoin, Euro, Australian dollar, Canadian dollar, Pound sterling, Yen, Won, Japanese yen, US dollar
+  c: 
+  s: South Korean won, New Zealand dollar, Singapore dollar, Brazilian real, Swiss franc, Indian rupee, Rand, British pound, South African rand, North Korean won, Turkish lira, Deutsche Mark, Hong Kong dollar, Ethereum, Egyptian pound, Chilean peso, Eastern Caribbean dollar, Thai baht, Baht, Armenian dram, Chinese yuan, Bulgarian lev, Pakistani rupee, Vietnamese dong, New Taiwan dollar, Russian ruble, 
+  g: Rai stone
+  r: French franc, Argentine convertible peso, Philippine peso, Bangladeshi taka, Kenyan shilling, Lebanese pound, Peruvian sol, Danish krone, Lao kip, Gibraltar pound, Italian lira, Nepalese rupee, Afghani, Rupiah, Indonesian rupiah, Norwegian krone, Serbian dinar, Renminbi, Belarusian ruble, Cuban peso
+  d(last): do, Sammarinese lira, Brazilian cruzado, Tajikistani ruble, Ukrainian karbovanets, Latvian rublis, Guinean syli, Lithuanian talonas, Brazilian cruzado novo, Equatorial Guinean ekwele, Mongolian tugrik
+
+[b-104-p4] Name a web browser  n=144 aliases=153  p:9 c:1 s:33 r:48 d:52 g:1
+  p: Google Chrome, Safari, Mozilla Firefox, Microsoft Edge, Internet Explorer, Opera, Brave, Netscape Navigator, Chrome
+  c: Lynx
+  s: Vivaldi, DuckDuckGo, Tor Browser, Arc, Samsung Browser, Chromium, Opera GX, Opera Mini, UC Browser, Mosaic, Pale Moon, Waterfox, Maxthon, SeaMonkey, Konqueror, Puffin, Dolphin Browser, Yandex Browser, Silk, Epiphany, Midori, Firefox, Min, Edge, Orion, Samsung Internet, Flock, Epic Privacy Browser, Links, Opera Mobile, Windows Internet Explorer 8, Firefox for Android, Windows Internet Explorer 9
+  g: WorldWideWeb
+  r: Internet Explorer 10, Huggle, Camino, Windows Internet Explorer 7, Internet Explorer 11, Ecosia, Dillo, Microsoft Internet Explorer 6, Internet Explorer Mobile, Qwant, Firefox Focus, Avant Browser, Nintendo DS Browser, GNU IceCat, W3C Amaya, Internet Explorer 5, K-Meleon, Galeon, Internet Explorer 1
+  d(last): browser, Emacs Web Wowser, Firefox Lite, Basilisk, AT&T Pogo, MacWWW, Ghostzilla, PirateBrowser, Oregano, CoolNovo, IEs4Linux, Comodo IceDragon, PhantomJS, Rekonq, Slimjet, Browsh, Oracle PowerBrowser
+
+[b-104-p5] Name a desert  n=177 aliases=208  p:8 c:1 s:36 r:58 d:73 g:1
+  p: Sahara, Gobi Desert, Mojave Desert, Kalahari Desert, Atacama Desert, Sonoran Desert, Arabian Desert, Gobi
+  c: Antarctic Desert
+  s: Namib, Thar Desert, Death Valley, Great Victoria Desert, Chihuahuan Desert, Taklamakan, Great Basin Desert, Negev, Syrian Desert, Rub' al Khali, Karakum Desert, Kyzyl Kum, Great Sandy Desert, Simpson Desert, Painted Desert, Libyan Desert, Nubian Desert, Colorado Desert, Black Rock Desert, Patagonian Desert, Dasht-e Lut, Dasht-e Kavir, Eastern Desert, Sinai Peninsula, Gibson Desert, Little Sandy De
+  g: Tabernas
+  r: Monte Desert, Ténéré desert, Ordos Desert, Lop Desert, Yuma Desert, Ryn Desert, Grand Erg Occidental, Kaʻū Desert, Mojave, Antelope Valley, Indus Valley desert, Thal, Sturt Stony Desert, Danakil Desert, Arabah, Kalahari, Salvador Dalí Desert, Tanami Desert, Coastal desert of Peru, Sakhir, Mu Us Dese
+  d(last):  Mexican matorral, Moçâmedes Desert, Jiddat al-Harasis, Amaṭlîch, Nitrian Desert, Tirari-Sturt stony desert, Kachho, Erg Tiffernine, Goravan State Nature Reservation, Al Khatim Desert, Calansho Desert
+
+[b-104-p6] Name a musical instrument  n=1162 aliases=1206  p:8 c:2 s:34 r:160 d:957 g:1
+  p: Piano, Guitar, Violin, Drums, Flute, Trumpet, Saxophone, Cello
+  c: Kazoo, Theremin
+  s: Clarinet, Bass guitar, Harp, Ukulele, Trombone, Tuba, Oboe, Banjo, Harmonica, Accordion, Viola, Double bass, French horn, Xylophone, Triangle, Tambourine, Bagpipes, Recorder, Organ, Keyboard, Bassoon, Sitar, Mandolin, Harpsichord, Cymbal, Glockenspiel, Marimba, Bongo drum, Didgeridoo, Synthesizer, Electric guitar, Piccolo, Cowbell, Steelpan
+  g: Waterphone
+  r: Lute, Lyre, Bugle, Cornet, Timpani, Snare drum, Bass drum, Djembe, Castanets, Maracas, Pipe organ, Mechanical music box, Hang, Gong, Jew's harp, Tin whistle, Pan flute, Anvil, Hi-hat, Singing Bowl, Baritone voice, Post horn, Wooden fish, Serpent, Talking drum, Portuguese guitar, Wood block, Pocket c
+  d(last): et, Hosaphone, Kaba gaida, Kalaleng, Loophonium, Nguru, Rosem, Steerhorn, Truba, Tumpong, Volynka, Zubivka, Carimba, Chanzy, Kulibit, Lokanga, Paqin, Piwancha, Soku, Viola de arame, Wheelharp, Zhengni
+
+[b-104-p7] Name a Disney animated movie  n=65 aliases=43  p:6 c:0 s:15 r:22 d:21 g:1
+  p: Frozen, The Lion King, Moana, Aladdin, Beauty and the Beast, Snow White and the Seven Dwarfs
+  c: 
+  s: The Little Mermaid, Cinderella, Tangled, Zootopia, Encanto, Mulan, Lilo & Stitch, Pinocchio, Bambi, Dumbo, Peter Pan, Sleeping Beauty, Alice in Wonderland, The Jungle Book, Frozen II
+  g: The Adventures of Ichabod and Mr. Toad
+  r: Big Hero 6, Wreck-It Ralph, Hercules, Tarzan, Pocahontas, Moana 2, One Hundred and One Dalmatians, Lady and the Tramp, The Princess and the Frog, Fantasia, Robin Hood, The Hunchback of Notre Dame, The Emperor's New Groove, Ralph Breaks the Internet, Bolt, Wish, Raya and the Last Dragon, Zootopia 2, 
+  d(last): nge World, Dinosaur, Fantasia 2000, The Black Cauldron, The Rescuers Down Under, Winnie the Pooh, The Three Caballeros, Saludos Amigos, Make Mine Music, Fun and Fancy Free, Melody Time, 101 Dalmatians
+
+[b-105-p1] Name a movie featuring Tom Hanks  n=72 aliases=15  p:7 c:0 s:15 r:23 d:26 g:1
+  p: Philadelphia, Toy Story, Catch Me If You Can, Toy Story 2, Saving Private Ryan, Cast Away, Forrest Gump
+  c: 
+  s: Toy Story 3, Toy Story 4, Cars, Finch, The Terminal, The Post, Apollo 13, The Da Vinci Code, You've Got Mail, Captain Phillips, Angels & Demons, News of the World, Saving Mr. Banks, A League of Their Own, Pinocchio
+  g: Toy Story of Terror
+  r: Cloud Atlas, The Polar Express, Greyhound, Extremely Loud and Incredibly Close, Sleepless in Seattle, Charlie Wilson's War, Elvis, The Circle, A Beautiful Day in the Neighborhood, Asteroid City, The Money Pit, Road to Perdition, Here, A Man Called Otto, That Thing You Do!, Bachelor Party, Larry Crow
+  d(last): s, Dragnet, Concert for George, Splash, The Celluloid Closet, Punchline, Prohibition, Ithaca, Freaky Tales, Mazes and Monsters, The Pixar Story, Bridge of Spies, California Typewriter, The Ladykillers
+
+[b-105-p2] Name a constellation  n=88 aliases=254  p:10 c:0 s:18 r:29 d:30 g:1
+  p: Cancer, Leo, Orion, Gemini, Taurus, Lynx, Ursa Major, Ursa Minor, Scorpius, Cassiopeia
+  c: 
+  s: Virgo, Andromeda, Aquarius, Hercules, Sagittarius, Libra, Pisces, Crux, Corvus, Pegasus, Hydra, Lyra, Draco, Cygnus, Lupus, Perseus, Aquila, Canis Major
+  g: Scutum
+  r: Corona Borealis, Phoenix, Leo Minor, Ara, Crater, Centaurus, Sculptor, Carina, Auriga, Canis Minor, Ophiuchus, Capricornus, Boötes, Lepus, Cetus, Indus, Vela, Norma, Dorado, Cepheus, Apus, Corona Australis, Eridanus, Caelum, Aries, Delphinus, Columba, Triangulum, Fornax
+  d(last): Reticulum, Puppis, Musca, Grus, Canes Venatici, Pavo, Pyxis, Piscis Austrinus, Pictor, Volans, Chamaeleon, Sextans, Horologium, Triangulum Australe, Tucana, Octans, Microscopium, Telescopium, Circinus
+
+[b-105-p4] Name a movie featuring Keanu Reeves  n=82 aliases=19  p:7 c:0 s:20 r:27 d:27 g:1
+  p: Speed, Toy Story 4, The Matrix, Siberia, The Lake House, The Day the Earth Stood Still, John Wick
+  c: 
+  s: Point Break, The Matrix Revolutions, John Wick: Chapter 2, The Matrix Reloaded, John Wick: Chapter 4, Sweet November, Much Ado About Nothing, My Own Private Idaho, Something's Gotta Give, Sonic the Hedgehog 3, Knock Knock, Bram Stoker's Dracula, Little Buddha, The Matrix Resurrections, The SpongeBob Movie: Sponge on the Run, Street Kings, The Gift, Chain Reaction, John Wick: Chapter 3 – Parabellum
+  g: The Watcher in the Woods
+  r: Ballerina, Constantine, Dangerous Liaisons, A Walk in the Clouds, The Neon Demon, Bill & Ted's Excellent Adventure, The Whole Truth, To the Bone, 47 Ronin, Johnny Mnemonic, Man of Tai Chi, Feeling Minnesota, The Devil's Advocate, Destination Wedding, Henry's Crime, The Watcher, The Replacements, Bil
+  d(last): at You, Boy, Generation Um..., Between Two Ferns: The Movie, Parenthood, Thumbsucker, Brotherhood of Justice, Act of Vengeance, Babes in Toyland, Providence, Shiver, The Matrix Revisited, The Shmatrix
+
+[b-105-p5] Name a marine mammal  n=136 aliases=221  p:8 c:1 s:31 r:46 d:49 g:1
+  p: Blue whale, Orca, Humpback whale, Bottlenose dolphin, Sperm whale, Beluga whale, Gray whale, Dolphin
+  c: Narwhal
+  s: Minke whale, Fin whale, Right whale, Bowhead whale, Pilot whale, Harbour porpoise, Amazon river dolphin, Short-beaked Common Dolphin, Spinner dolphin, Risso's Dolphin, Dusky dolphin, Hector's dolphin, Irrawaddy dolphin, False killer whale, Cuvier's Beaked Whale, Sei whale, Bryde's Whale, Baiji, Dall's porpoise, Polar bear, Whale, White-beaked dolphin, Elephant seal, Southern right whale, Sea lion,
+  g: Vaquita
+  r: Ganges river dolphin, Chinese white dolphin, Manatee, Hooded seal, Atlantic white-sided dolphin, Fraser's dolphin, Ringed seal, Common bottlenose dolphin, True's beaked whale, Atlantic spotted dolphin, Long-beaked common dolphin, Right whale dolphin, Rough-toothed dolphin, Pacific white-sided dolphi
+  d(last):  beaked whale, Attockicetus, Akishima whale, Tamanend's bottlenose dolphin, Arktocara, Ancalecetus, Australodelphis, Isthminia, Diaphorocetus, Balaenoptera bertae, Placoziphius, Sulakocetus, Albicetus
+
+[b-105-p6] Name a figure from Greek mythology (god, goddess or Titan)  n=374 aliases=236  p:9 c:1 s:34 r:125 d:203 g:2
+  p: Zeus, Poseidon, Hades, Athena, Aphrodite, Apollo, Artemis, Hermes, Hera
+  c: Persephone
+  s: Ares, Dionysus, Demeter, Hephaestus, Hestia, Eros, Nike, Gaia, Cronus, Rhea, Prometheus, Atlas, Pan, Hecate, Helios, Selene, Eos, Nemesis, Uranus, Hypnos, Thanatos, Nyx, Iris, Hebe, Tyche, Morpheus, Heracles, Asclepius, Themis, Leto, Oceanus, Tartarus, Chaos, Eris
+  g: Janus, Thetis
+  r: Mnemosyne, Aeolus, Triton, Amphitrite, Charon, Hymen, Orion, Phoebe, Daphne, Hyperion, Echo, Psyche, Styx, Calypso, Circe, Aether, Doris, Titan Phoebe, Maia, Erebus, Proteus, Scylla, Pontus, Atë, Echidna, Metis, Dike, Tethys, Typhon, Chronos, Asia, Pallas, Bia, Phobos, Harmonia, Callisto, Theia, Gan
+  d(last): phne, Polyxo, Acaste, Anaideia, Kakia, Phthonus, Keltos, Penthus, Melaena, Sangarius, Anchiale, Alpos, Hippolytos, Kourotrophos, Meliboea, Cleocharia, Teledice, Hagno, Bolbe, Epiphron, Gelos, Cynosura
+
+[b-106-p3] Name a country in Europe  n=49 aliases=161  p:6 c:2 s:9 r:17 d:14 g:1
+  p: France, Russia, Germany, Italy, Spain, United Kingdom
+  c: Liechtenstein, Andorra
+  s: Ireland, Turkey, Georgia, Sweden, Ukraine, Greece, Netherlands, Poland, Switzerland
+  g: Kosovo
+  r: Norway, Belgium, Portugal, Austria, Denmark, Finland, Hungary, Bulgaria, Czech Republic, Iceland, Romania, Vatican City, Croatia, Serbia, Cyprus, Monaco, Luxembourg
+  d(last): Kazakhstan, Malta, Lithuania, Estonia, Belarus, Latvia, Slovenia, Slovakia, North Macedonia, Albania, San Marino, Moldova, Montenegro, Bosnia and Herzegovina
+
+[b-106-p4] Name a European city that isn't a national capital  n=580 aliases=958  p:9 c:0 s:35 r:160 d:375 g:1
+  p: Barcelona, Manchester, Edinburgh, Liverpool, Milan, Munich, Florence, Venice, Hamburg
+  c: 
+  s: Nice, Geneva, Istanbul, Glasgow, Copenhagen, Lyon, Saint Petersburg, Naples, Frankfurt, Birmingham, Zurich, Cardiff, Belfast, Cambridge, Cologne, Valencia, Bordeaux, Marseille, Dresden, Turin, Strasbourg, Bristol, Hanover, Stuttgart, Toulouse, Seville, Genoa, Leipzig, York, Rotterdam, Antwerp, Leeds, Bologna, Dortmund, Palermo
+  g: Kiruna
+  r: Basel, Bergen, Porto, Aberdeen, Pisa, Bremen, Kraków, Nuremberg, Salzburg, Lille, Orléans, Heidelberg, Kazan, Gothenburg, Nancy, Sheffield, Verona, Bilbao, Lviv, Nottingham, Ljubljana, Tours, Potsdam, Perm, Split, Lausanne, Grenoble, Ghent, Volgograd, Rouen, Utrecht, Sevastopol, Montpellier, Southam
+  d(last): eysk, Pervouralsk, Nefteyugansk, İnegöl, Nazilli, Lüleburgaz, Midyat, Kallithea, Viranşehir, Polatlı, Siverek, Patnos, Ereğli, Körfez, Nizip, Ünye, Samandağ, Edremit, Menemen, Ödemiş district, Kadirli
+
+[b-106-p5] Name a movie directed by Steven Spielberg  n=42 aliases=7  p:5 c:0 s:9 r:13 d:14 g:1
+  p: 1941, Munich, Catch Me If You Can, Jaws, E.T. the Extra-Terrestrial
+  c: 
+  s: Saving Private Ryan, Jurassic Park, Schindler's List, Lincoln, The Adventures of Tintin, Raiders of the Lost Ark, Duel, The Terminal, Indiana Jones and the Temple of Doom
+  g: Something Evil
+  r: A.I. Artificial Intelligence, Indiana Jones and the Kingdom of the Crystal Skull, Indiana Jones and the Last Crusade, Minority Report, War of the Worlds, Empire of the Sun, War Horse, The Lost World: Jurassic Park, Ready Player One, Bridge of Spies, The Post, Close Encounters of the Third Kind, The 
+  d(last): West Side Story, Hook, Always, Amistad, Disclosure Day, The BFG, Night Gallery, Twilight Zone: The Movie, The Fabelmans, Savage, The Sugarland Express, Amblin', Firelight, Slipstream
+
+[b-106-p6] Name a famous scientist  n=98 aliases=245  p:8 c:0 s:23 r:33 d:33 g:1
+  p: Albert Einstein, Isaac Newton, Charles Darwin, Thomas Edison, John Locke, Alfred Nobel, Stephen Hawking, Marie Curie
+  c: 
+  s: Nikola Tesla, Alan Turing, Louis Pasteur, Alexander Graham Bell, Max Planck, James Clerk Maxwell, Galileo Galilei, Ernest Rutherford, Michael Faraday, Johannes Kepler, Nicolaus Copernicus, Alexander Fleming, Carl Sagan, Niels Bohr, Max Born, J. J. Thomson, Leonhard Euler, Enrico Fermi, Richard Feynman, Cecilia Payne, Werner Heisenberg, J. Robert Oppenheimer, Ada Lovelace
+  g: Ignaz Semmelweis
+  r: Rachel Carson, Dmitri Mendeleev, Gregor Mendel, Robert Boyle, Jane Goodall, James Watson, John Dalton, Edward Jenner, Paul Dirac, Rosalind Franklin, Robert Oppenheimer, Alessandro Volta, Antoine Lavoisier, Edwin Hubble, Heinrich Hertz, Tycho Brahe, Peter Higgs, Georg Ohm, Robert Hooke, Katherine Joh
+  d(last): édéric Joliot-Curie, Ivar Giæver, Erwin Schrodinger, Aziz Sancar, Nasir al-Din al-Tusi, Mae Jemison, Jocelyn Bell Burnell, Andrea M. Ghez, Andre Geim, Sheldon Glashow, Chien-Shiung Wu, Wilhelm Rontgen
+
+[b-107-p1] Name a jazz musician  n=143 aliases=346  p:9 c:0 s:33 r:49 d:51 g:1
+  p: Miles Davis, Louis Armstrong, Charlie Parker, Billie Holiday, Nat King Cole, Ella Fitzgerald, Les Paul, Nina Simone, John Coltrane
+  c: 
+  s: Glenn Miller, Duke Ellington, Bill Evans, Oscar Peterson, Benny Goodman, Norah Jones, Dizzy Gillespie, Paco de Lucía, Django Reinhardt, Sarah Vaughan, Wayne Shorter, Herbie Hancock, Chet Baker, Art Tatum, Buddy Rich, Sun Ra, Dexter Gordon, Thelonious Monk, Sonny Rollins, Chick Corea, Count Basie, Dave Brubeck, King Oliver, Stan Getz, Keith Jarrett, Ornette Coleman, Charles Mingus, Fats Waller, Cab
+  g: Rahsaan Roland Kirk
+  r: Lester Young, Lionel Hampton, Wynton Marsalis, Benny Carter, Ray Brown, Jelly Roll Morton, Bud Powell, Wes Montgomery, Al Jarreau, Hugh Masekela, Art Blakey, Ahmad Jamal, Gil Scott-Heron, Pat Metheny, Kenny Clarke, Jaco Pastorius, Ethel Waters, Paul Desmond, Woody Herman, Freddie Hubbard, Sidney Bec
+  d(last): romi Uehara, Kenny Burrell, Jamie Cullum, Miroslav Vitouš, Chuck Mangione, Michael Brecker, Wynton Kelly, Brad Mehldau, Till Brönner, Bill Frisell, Toshiko Akiyoshi, Lennie Tristano, Kamasi Washington
+
+[b-107-p2] Name a city in Canada  n=40 aliases=67  p:4 c:0 s:9 r:13 d:13 g:1
+  p: London, Toronto, St. John's, Vancouver
+  c: 
+  s: Montreal, Ottawa, Victoria, Quebec City, Calgary, Red Deer, Edmonton, Hamilton, Winnipeg
+  g: Moose Jaw
+  r: Medicine Hat, Thunder Bay, Kingston, Saskatoon, Saint John, Windsor, Mississauga, Whitehorse, Yellowknife, Halifax, Fredericton, Regina, Charlottetown
+  d(last): Iqaluit, Moncton, Kelowna, Gatineau, Kitchener, Flag of Winnipeg, Sherbrooke, Banff, Sudbury, Downtown Eastside, Hopedale, Newfoundland and Labrador, Hochelaga-Maisonneuve, Trois-Rivieres
+
+[b-107-p3] Name a reptile  n=1101 aliases=1179  p:8 c:0 s:35 r:160 d:897 g:1
+  p: Snake, Asian water monitor, Grass snake, Turtle, Smooth snake, Painted turtle, European pond turtle, Crocodile
+  c: 
+  s: Common slow worm, Python, Big-headed turtle, Desert monitor, Flying snake, Royal python, Indian python, Monitor lizard, Chinese water dragon, Central American river turtle, Spotted turtle, Box turtle, King cobra, Wood turtle, Cobra, Green tree python, Sand lizard, Corn snake, Indian cobra, Central African rock python, Common box turtle, European cat snake, Alligator, European green lizard, Nile mo
+  g: Green sea turtle
+  r: Chinese alligator, Pacific Diver, Milk snake, Cuban crocodile, Rock monitor, Brown tree snake, Philippine crocodile, Forest cobra, Carpet python, Four-lined snake, Dwarf crocodile, Olive ridley sea turtle, Common snapping turtle, Green whip snake, Chameleon, Savannah monitor, Eastern brown snake, Ca
+  d(last): pe ameiva, Hydrophis anomalus, Amtosaurus, Rubeosaurus, Lukousaurus, Centralian blue-tongued skink, Spinops, Agrosaurus, Hakaria, Brazilian galliwasp, Metlapilcoatlus nummifer, Elapotinus, Yurgovuchia
+
+[b-107-p4] Name a code editor or IDE  n=97 aliases=70  p:9 c:0 s:21 r:32 d:34 g:1
+  p: Visual Basic, Eclipse, Atom, Text editor, Visual Studio, Nova, Light Table, Visual Studio Code, IntelliJ IDEA
+  c: 
+  s: Integrated development environment, Delphi, Android Studio, MATLAB, Helix, Notepad++, Emacs, Sublime Text, Turbo Pascal, IDLE, Microsoft Visual C++, Lazarus, Code::Blocks, Dev-C++, Joe, NetBeans, Pico, Xcode, Source-code editor, Gedit, Kate
+  g: Ed
+  r: Coda, MIT App Inventor, Brackets, Nano, C++Builder, Editor war, PyCharm, Geany, Komodo, Qt Creator, RStudio, Apache Cordova, Emacs Lisp, Google AI Studio, PowerBuilder, JDeveloper, Cursor, Google Antigravity, Arduino IDE, Vim, PhpStorm, GNOME Builder, Zend Studio, JBuilder, PureBasic, TextMate, Toad
+  d(last): yter, Spyder, Borland C++, Uniface, ISPF, Google Colab, WebStorm, Wing IDE, Turbo Delphi, LabWindows/CVI, GoLand, VisualAge, CSPro, Greenfoot, QuickC, RapidQ, XEDIT, Neovim, RubyMine, BBEdit, DataGrip
+
+[b-107-p5] Name an island country  n=50 aliases=187  p:8 c:2 s:9 r:16 d:14 g:1
+  p: Australia, Japan, Ireland, United Kingdom, New Zealand, Philippines, Iceland, Madagascar
+  c: Nauru, Tuvalu
+  s: Singapore, Indonesia, Cuba, Marshall Islands, Taiwan, Jamaica, Solomon Islands, Haiti, Cyprus
+  g: Timor-Leste
+  r: Sri Lanka, Fiji, Dominican Republic, Bahrain, Malta, Bahamas, Barbados, St Lucia, Saint Lucia, Samoa, Maldives, Papua New Guinea, Cape Verde, Trinidad and Tobago, Mauritius, Tonga
+  d(last): s, Vanuatu, Palau, Micronesia, St Vincent and the Grenadines, Saint Vincent and the Grenadines, Kiribati, Saint Kitts and Nevis, St Kitts and Nevis, São Tomé and Príncipe, Comoros, Antigua and Barbuda
+
+[b-107-p7] Name a board game  n=341 aliases=203  p:8 c:0 s:36 r:115 d:181 g:1
+  p: Monopoly, Chess, Scrabble, Checkers, Clue, Candy Land, Risk, The Game of Life
+  c: 
+  s: Sorry!, Trouble, Battleship, Connect Four, Chutes and Ladders, Snakes and ladders, Backgammon, Catan, Ticket to Ride, Operation, Guess Who?, Mouse Trap, Trivial Pursuit, Pictionary, Stratego, Othello, Go, Mancala, Parcheesi, Ludo, Chinese checkers, Yahtzee, Jenga, Pandemic, Carcassonne, Twister, Hungry Hungry Hippos, Mastermind, Boggle, Taboo, Codenames, Splendor, Azul, Dominion, Diplomacy, Axis &
+  g: Twilight Struggle
+  r: Cranium, Balderdash, Scattergories, Mahjong, Shogi, Xiangqi, Agricola, Terraforming Mars, Gloomhaven, Wingspan, Dixit, Small World, Puerto Rico, Power Grid, 7 Wonders, Root, Scythe, Twilight Imperium, Arkham Horror, Betrayal at House on the Hill, Kingdomino, Patchwork, Blokus, Rummikub, Hive, Pente,
+  d(last): Layli Goobalay, Ashta Chamma, Shengguan Tu, Banqi, Kamisado, Ubongo, BattleLore, Um Reifenbreite, Goita, Djambi, Teeko, Bauernroulette, Ashtapada, Tenjiku shogi, Dream11, Lost Ruins of Arnak, Tzolk'in
+
+[b-108-p1] Name a herb or spice  n=225 aliases=305  p:9 c:1 s:34 r:75 d:105 g:1
+  p: Black pepper, Cinnamon, Basil, Oregano, Paprika, Cumin, Turmeric, Ginger, Salt
+  c: Saffron
+  s: Garlic, Nutmeg, Rosemary, Thyme, Parsley, Mint, Vanilla, Chili pepper, Cayenne pepper, Clove, Dill, Sage, Coriander, Cardamom, Bay leaf, Chives, Tarragon, Fennel, Allspice, Star anise, Anise, Marjoram, Mustard, Fenugreek, Lemongrass, Sumac, Caraway, Juniper berry, Wasabi, Horseradish, Lavender, Sweet Basil, Five-spice, Cayenne
+  g: Grains of paradise
+  r: Mustard, brown, Long pepper, Mustard, white, Lemon balm, Curry leaf, Peppermint, Curry powder, Holy basil, California bay laurel, Angelica, Lemon Basil, Thymus, Chicory, Green cardamom, Celery, Poppy seed, Chili powder, Lemon thyme, Winter savory, Nigella sativa, Safflower, Borage, Mustard seed, Jal
+  d(last):  Wattleseed, Jakhya, Cinnamomum burmannii, Canella winterana, Golpar, Pangium edule, Ceratonia siliqua, Ricinodendron heudelotii, Paracress, Schinus terebinthifolius, Kkaennip, Voatsiperifery, Zedoary
+
+[b-108-p2] Name a famous explorer  n=209 aliases=616  p:8 c:0 s:36 r:70 d:94 g:1
+  p: Christopher Columbus, James Cook, Neil Armstrong, Marco Polo, James Cameron, Edmund Hillary, Alexander von Humboldt, Jacques Cartier
+  c: 
+  s: Ferdinand Magellan, Richard Burton, Zheng He, Yuri Gagarin, David Livingstone, Robert Falcon Scott, Alfred Russel Wallace, Vasco da Gama, Roald Amundsen, Henry Morton Stanley, Amelia Earhart, Lewis and Clark, Abel Tasman, Hernán Cortés, Henry Hudson, Richard Francis Burton, Erik the Red, Sir Francis Drake, Ibn Battuta, Leif Erikson, Jacques Cousteau, Francisco Pizarro, George Vancouver, John Cabot
+  g: Pytheas
+  r: Fridtjof Nansen, Tenzing Norgay, Thor Heyerdahl, Bear Grylls, Robert Peary, Pedro Álvares Cabral, Vasco Núñez de Balboa, Xuanzang, Georg Forster, John Franklin, Bartolomeu Dias, Matthew Flinders, Reinhold Messner, Mungo Park, Otto Schmidt, George Mallory, Willem Barentsz, William Dampier, Juan Sebas
+  d(last): lchner, Andrew Comyn Irvine, Frederick de Houtman, Himilco, Scylax of Caryanda, Friedrich Hermann Otto Finsch, Semyon Chelyuskin, Alvise Cadamosto, Carsten Borchgrevink, Alexine Tinne, Paul du Chaillu
+
+[b-108-p4] Name a river in Europe  n=1526 aliases=914  p:9 c:0 s:36 r:158 d:1322 g:1
+  p: Po, Rhine, Main, Danube, Seine, Inn, Volga, Oder, Thames
+  c: 
+  s: Spree, Loire, Bug, Rhône, Ural, Southern Bug, Elbe, Tiber, Meuse, Vistula, Arno, Dnieper, Ebro, Ems, Rubicon, Sava, Douro, Moselle, San, Tagus, Kura, Ruhr, Somme, Aras River, Havel, Marne, Syr Darya, Don, Garonne, Lech, Dniester, Scheldt, Mur, Pripyat, Soča, Dordogne
+  g: Humber
+  r: Tisza, Minho, Adige, Weser, Ticino, Guadalquivir, Amstel, Aare, Waal, Saar, Neckar, Lys, Vltava, Adda, Terek, Isar, Drina, Oise, Yenisei, Una, Daugava, Desna, Lahn, Ill, Cher, Irtysh, Narva, Acheron, Olt, Donets, Jiu, Saale, Váh, Shannon, Neman, Vardar, Reuss, Segura, Aisne, Morava, Lot, Eider, Tarn
+  d(last): chá Orlice, Topino, Topolnitsa, Touques, Trebižat, Tumcha, Tungnaá, Usora, Velino, Velyka Vys, Vsetínská Bečva, Warche, Wesenitz, Zadorra, Zilim, Ötztaler Ache, Čikola, Ślęza, Šalčia, Žeimena, Želivka
+
+[b-108-p5] Name an astronaut or cosmonaut  n=671 aliases=1359  p:10 c:0 s:34 r:160 d:466 g:1
+  p: Michael Collins, Sally Ride, John Glenn, John Young, Neil Armstrong, Ed White, Alan Bean, David Scott, Buzz Aldrin, Yuri Gagarin
+  c: 
+  s: Charles Duke, Alan Shepard, Christina Koch, Pete Conrad, Edgar Mitchell, Liu Yang, Mark Kelly, Scott Carpenter, Bill Nelson, Bill Anders, Jim Lovell, Gordon Cooper, Laurel Clark, James Irwin, William Shatner, Rick Husband, Dennis Tito, Thomas P. Stafford, Eileen Collins, Richard F. Gordon, David M. Brown, Anna Lee Fisher, Kathryn D. Sullivan, Michael P. Anderson, Sunita Williams, Scott Kelly, Mark
+  g: Bruce McCandless
+  r: Mae Jemison, Christa McAuliffe, Harrison Schmitt, Frank Borman, Valentina Tereshkova, Yi So-Yeon, Catherine Coleman, Kalpana Chawla, Ronald Evans, Rakesh Sharma, Barbara Morgan, Sandra Magnus, Julie Payette, Gene Cernan, Eugene Cernan, Tracy Caldwell Dyson, Charles Bolden, Ronald McNair, Roger Bruce
+  d(last): nokhin, Gregory T. Linteris, Faiz Khaleed, Mariam Fardous, Wang Haoze, Maidarzhavyn Ganzorig, Ali AlQarni, Andrey Fedyayev, Eberhard Köllner, Sirisha Bandla, Alexey Zubritsky, Jiang Xinlin, Li Guangsu
+
+[b-108-p7] Name a video game console  n=97 aliases=99  p:8 c:0 s:22 r:33 d:33 g:1
+  p: PlayStation, Xbox, Nintendo Switch, Wii, PlayStation 2, PlayStation 4, PlayStation 5, PlayStation 3
+  c: 
+  s: Xbox 360, Nintendo Entertainment System, Super Nintendo Entertainment System, Nintendo 64, Game Boy, Xbox One, Nintendo DS, Sega Genesis, GameCube, Atari 2600, Wii U, Nintendo 3DS, Xbox Series X, Nintendo Switch 2, Game Boy Advance, Game Boy Color, Sega Dreamcast, PlayStation Portable, PlayStation Vita, Sega Saturn, Steam Deck, Xbox Series S
+  g: Pippin
+  r: Sega Master System, Sega Game Gear, Nintendo DSi, New Nintendo 3DS, Nintendo 2DS, Nintendo Switch Lite, Nintendo Switch OLED, Virtual Boy, Atari Jaguar, Atari Lynx, Atari 7800, Atari 5200, Neo Geo, TurboGrafx-16, 3DO Interactive Multiplayer, Sega CD, Sega 32X, Magnavox Odyssey, Intellivision, Coleco
+  d(last): Classic, Sega Nomad, Game Boy Micro, Game Boy Pocket, Pokémon Mini, Tiger Game.com, Microvision, Casio Loopy, Apple Bandai Pippin, Master System, Game Gear, N-Gage, Dreamcast, NES, 3DO, SNES, Gizmondo
+
+[b-109-p1] Name a movie featuring Leonardo DiCaprio  n=38 aliases=12  p:3 c:0 s:9 r:13 d:12 g:1
+  p: Catch Me If You Can, Titanic, Inception
+  c: 
+  s: The Departed, Once Upon a Time in Hollywood, The Beach, One Battle After Another, The Great Gatsby, Celebrity, Blood Diamond, Don't Look Up, Gangs of New York
+  g: Before the Flood
+  r: Shutter Island, Django Unchained, Body of Lies, This Boy's Life, Killers of the Flower Moon, The Man in the Iron Mask, J. Edgar, Revolutionary Road, What's Eating Gilbert Grape, Romeo + Juliet, Total Eclipse, Marvin's Room, The Basketball Diaries
+  d(last): The 11th Hour, Ice on Fire, One Hundred and One Nights, Poison Ivy, The Quick and the Dead, Critters 3, Meat the Truth, The Wolf of Wall Street, Don's Plum, Hubble, The Aviator, The Revenant
+
+[b-109-p2] Name a lake  n=1522 aliases=1960  p:7 c:1 s:36 r:159 d:1318 g:1
+  p: Lake Superior, Lake Michigan, Lake Victoria, Lake Tahoe, Lake Huron, Lake Erie, Lake Ontario
+  c: Loch Ness
+  s: Lake Baikal, Lake Titicaca, Great Salt Lake, Lake Geneva, Lake Como, Caspian Sea, Lake Tanganyika, Lake Malawi, Crater Lake, Lake Mead, Lake Powell, Lake Placid, Lake Louise, Lake Okeechobee, Lake Champlain, Lake Winnipeg, Great Bear Lake, Great Slave Lake, Lake Garda, Lake Lucerne, Lake Constance, Lake Bled, Lake Chad, Lake Nasser, Lake Ladoga, Lake Balaton, Lake Maggiore, Loch Lomond, Windermere
+  g: Lake Peipus
+  r: Lake Kivu, Lake Turkana, Lake Volta, Lake Ohrid, Lake Van, Issyk-Kul, Lake Inle, Tonle Sap, Lake Hillier, Lake Natron, Lake Retba, Lake Pontchartrain, Lake George, Lake Winnipesaukee, Mono Lake, Yellowstone Lake, Lake Saint Clair, Lake Simcoe, Lake Athabasca, Lake of the Woods, Lake Vostok, Lake Tek
+  d(last):  Himayat Sagar, Lake Endla, Lake Kazuni, Lovatnet, Ladik Lake, Pekwachnamaykoskwaskwaypinwanik Lake, Lake Umayo, Włocławek Reservoir, Galadusys, Kalibek, Kyzylkak, Valgjärv, Lake Anosy, Chengcing Lake
+
+[b-109-p3] Name a famous mathematician  n=236 aliases=554  p:8 c:0 s:36 r:79 d:112 g:1
+  p: Isaac Newton, René Descartes, Alan Turing, Euclid, Bertrand Russell, Archimedes, Pythagoras, Johannes Kepler
+  c: 
+  s: Blaise Pascal, Carl Friedrich Gauss, Max Born, Gottfried Wilhelm Leibniz, Joseph Fourier, David Hilbert, Nicolaus Copernicus, Ludwig Wittgenstein, John von Neumann, Ada Lovelace, John Dalton, Giordano Bruno, Auguste Comte, Fibonacci, John Forbes Nash, Leonhard Euler, Pierre-Simon Laplace, Georg Cantor, John Conway, Omar Khayyám, Alfred North Whitehead, Joseph-Louis Lagrange, André-Marie Ampère, Ge
+  g: Mary Somerville
+  r: William Rowan Hamilton, Ibn al-Haytham, Roger Penrose, Al-Khwarizmi, Eratosthenes, Muḥammad ibn Musa al-Khwarizmi, Kurt Gödel, Eugene Paul Wigner, Daniel Bernoulli, Hero of Alexandria, Jean Le Rond d'Alembert, Donald Knuth, Brahmagupta, Charles Sanders Peirce, Srinivasa Ramanujan, Augustin-Louis Cau
+  d(last): s, Mikhail Ostrogradsky, John Milnor, Srinivasa Iyengar, Emil Artin, Hermann Grassmann, Christian Goldbach, Atle Selberg, Pavel Florensky, Robert Recorde, Ernst Chladni, Jan Łukasiewicz, Gerd Faltings
+
+[b-109-p5] Name a US state  n=50 aliases=319  p:4 c:1 s:12 r:15 d:17 g:1
+  p: California, Florida, Texas, New York
+  c: Wyoming
+  s: Hawaii, Arizona, Ohio, Illinois, Alaska, Virginia, Pennsylvania, Georgia, New Jersey, Alabama, Colorado, Massachusetts
+  g: North Dakota
+  r: Maryland, Michigan, Nevada, Indiana, Utah, Oregon, Wisconsin, Tennessee, Washington, New Mexico, Minnesota, Louisiana, Missouri, Connecticut, Kentucky
+  d(last): Kansas, Iowa, Oklahoma, South Carolina, Arkansas, North Carolina, Idaho, West Virginia, Mississippi, Delaware, Vermont, Nebraska, Maine, Montana, New Hampshire, South Dakota, Rhode Island
+
+[b-109-p6] Name an NBA team  n=31 aliases=87  p:4 c:0 s:5 r:11 d:10 g:1
+  p: Chicago Bulls, Los Angeles Lakers, Golden State Warriors, Boston Celtics
+  c: 
+  s: San Antonio Spurs, Atlanta Hawks, New York Knicks, Sacramento Kings, Miami Heat
+  g: Charlotte Hornets
+  r: Brooklyn Nets, Toronto Raptors, Orlando Magic, Houston Rockets, Cleveland Cavaliers, Milwaukee Bucks, Utah Jazz, Phoenix Suns, Denver Nuggets, LA Clippers, Oklahoma City Thunder
+  d(last): Washington Wizards, Portland Trail Blazers, Dallas Mavericks, Los Angeles Clippers, Detroit Pistons, Indiana Pacers, Philadelphia 76ers, Memphis Grizzlies, New Orleans Pelicans, Minnesota Timberwolves
+
+[b-109-p7] Name a Pixar movie  n=31 aliases=11  p:5 c:0 s:4 r:11 d:10 g:1
+  p: Toy Story, Finding Nemo, Cars, Up, Inside Out
+  c: 
+  s: The Incredibles, Monsters, Inc., Coco, Ratatouille
+  g: Elio
+  r: WALL-E, Toy Story 2, Toy Story 3, Toy Story 4, Finding Dory, Incredibles 2, A Bug's Life, Brave, Cars 2, Cars 3, Inside Out 2
+  d(last): Monsters University, Soul, Luca, Turning Red, Lightyear, Elemental, The Good Dinosaur, Onward, Toy Story 5, Hoppers
+
+[b-110-p1] Name a city in the United States  n=385 aliases=1093  p:8 c:0 s:36 r:131 d:209 g:1
+  p: New York, New York City, Washington, Chicago, Boston, Los Angeles, Miami, Houston
+  c: 
+  s: Little Rock, San Francisco, Philadelphia, Dallas, Seattle, Atlanta, St. Louis, St. Paul, Jackson, Austin, Detroit, Salt Lake City, Denver, San Diego, Phoenix, New Orleans, Long Beach, Oklahoma City, Baltimore, Cleveland, Columbia, Las Vegas, San Jose, Mobile, Portland, Fort Worth, Pittsburgh, Lincoln, Jersey City, San Antonio, Columbus, Virginia Beach, Brooklyn, Kansas City, Charlotte, Nashville
+  g: Truth or Consequences
+  r: Cambridge, Madison, Sacramento, Richmond, Milwaukee, Birmingham, Montgomery, Indianapolis, Minneapolis, Buffalo, Orlando, Manchester, Memphis, Cincinnati, Green Bay, New Haven, Oakland, San Juan, Tampa, Colorado Springs, Albany, Gary, Providence, Fort Wayne, Hartford, Louisville, Berkeley, Honolulu,
+  d(last): Davie, New Braunfels, Edinburg, Flagstaff, Livonia, Lewisville, Vacaville, Longmont, Biloxi, Hesperia, Avondale, Pearland, Conroe, Riverview, Metairie, Deltona, Bayamón, Menifee, Caguas, Jurupa Valley
+
+[b-110-p3] Name a car brand  n=293 aliases=300  p:8 c:1 s:35 r:98 d:149 g:2
+  p: Toyota, Ford, Honda, BMW, Tesla, Chevrolet, Mercedes-Benz, Volkswagen
+  c: Lamborghini
+  s: Audi, Nissan, Hyundai, Kia, Jeep, Subaru, Mazda, Lexus, Porsche, Ferrari, Dodge, Volvo, Cadillac, GMC, Ram, Buick, Lincoln, Chrysler, Acura, Infiniti, Jaguar, Land Rover, Mini, Fiat, Alfa Romeo, Maserati, Bentley, Rolls-Royce, Aston Martin, McLaren, Bugatti, Peugeot, Renault, Citroën, Skoda
+  g: Tucker, Bristol
+  r: SEAT, Opel, Vauxhall, Mitsubishi, Suzuki, Genesis, Polestar, Rivian, Lucid, Pontiac, Saturn, Oldsmobile, Plymouth, Hummer, Saab, Lotus, Koenigsegg, Pagani, BYD, Geely, Tata, Mahindra, Maruti Suzuki, Dacia, Lada, Holden, Smart, Cupra, DS, Lancia, Abarth, MG, Rover, Triumph, Austin, Morris, Daewoo, Ss
+  d(last): zhets, Omoda, Jaecoo, Baojun, Trumpchi, Arcfox, Zhiguli, Busscar, Troller Veículos Especiais, Fangchengbao, FSR Tarpan, Landwind, HiPhi, Luxeed, Everus, Maextro, Kaiyi Auto, Panther Westwinds, Stelato
+
+[b-110-p5] Name a Formula One driver, past or present  n=811 aliases=1137  p:10 c:0 s:34 r:159 d:607 g:1
+  p: Lewis Hamilton, James Hunt, Jackie Stewart, Jim Clark, Fernando Alonso, Michael Schumacher, Graham Hill, George Russell, Max Verstappen, Ayrton Senna
+  c: 
+  s: Damon Hill, Sebastian Vettel, Mark Webber, Alan Jones, Rush, Sergio Pérez, Phil Hill, Felipe Massa, Nico Rosberg, Jenson Button, Mike Hawthorn, Lance Stroll, Charles Leclerc, Lando Norris, Alain Prost, Kimi Räikkönen, Daniel Ricciardo, Niki Lauda, Eddie Irvine, Jules Bianchi, Stirling Moss, Jacques Villeneuve, Pedro de la Rosa, Juan Pablo Montoya, Anthony Davidson, Jack Brabham, Juan Manuel Fangio
+  g: Luca Badoer
+  r: Robert Kubica, Bernie Ecclestone, Liam Lawson, Charles Pic, Carlos Sainz Jr., Scott Speed, Valtteri Bottas, Nelson Piquet, Kevin Magnussen, Romain Grosjean, Gerhard Berger, Kimi Antonelli, Johnny Herbert, Ronnie Peterson, Bruno Senna, Pastor Maldonado, Denny Hulme, Marcus Ericsson, Nico Hülkenberg, 
+  d(last): ini, Helm Glöckler, Jean Lucienbonnet, Karl Oppitzhauser, Luigi Taramazzo, Rob Slotemaker, Ted Whiteaway, Menato Boffa, Syd van der Vyver, Hervé Regout, Guido Daccò, Ockelbo-Lundgren, Operación Fangio
+
+[b-110-p6] Name a social network or online community  n=181 aliases=180  p:9 c:1 s:35 r:61 d:74 g:1
+  p: Instagram, TikTok, Facebook, Snapchat, YouTube, X, Reddit, Pinterest, Twitter
+  c: Myspace
+  s: LinkedIn, Discord, WhatsApp, Tumblr, Threads, Bluesky, Twitch, BeReal, Telegram, WeChat, Weibo, Douyin, Vine, Google+, Mastodon, Quora, Clubhouse, Periscope, Friendster, Bebo, Orkut, Xanga, LiveJournal, Hi5, Flickr, Vimeo, Truth Social, Parler, Gab, Nextdoor, Yik Yak, Kik, LINE, Viber, KakaoTalk
+  g: Metafilter
+  r: VK, Odnoklassniki, Xiaohongshu, Bilibili, Kuaishou, Lemon8, Letterboxd, Goodreads, Strava, Untappd, DeviantArt, Behance, Dribbble, Medium, Substack, Patreon, OnlyFans, Rumble, Kick, Habbo, Club Penguin, Neopets, Second Life, Path, Ello, Peach, Diaspora*, Minds, MeWe, Poparazzi, Dispo, Cara, Vero, Hi
+  d(last): tomo, Qzone, Gettr, Ekşi Sözlük, SixDegrees, Anobii, Pleroma, WhoSampled, Hyves, JDN Viadeo, Taimi, Flixster, Brainly, Ameba, Fark, Cloob, Dzen, Hily, Skyrock, Cohost, ShareChat, OpenFeint, UpScrolled
+
+[b-110-p7] Name an island or island group  n=509 aliases=1077  p:9 c:0 s:35 r:159 d:305 g:1
+  p: New Zealand, Great Britain, Cuba, Ireland, Christmas Island, Hawaii, Taiwan, Iceland, Greenland
+  c: 
+  s: Jamaica, Cyprus, North Island, Prince Edward Island, Easter Island, Sri Lanka, South Island, Java, Réunion, Malta, Puerto Rico, Manhattan, Isle of Man, Fiji, New Guinea, Long Island, Barbados, Zealand, Madagascar, Bermuda, Maldives, Sicily, Saint Lucia, Saint Martin, Tasmania, Key West, Saint Helena, Mauritius, New Britain, Taiwan Island, Rhodes, Guam, Bali Island, Victoria Island, Vancouver Islan
+  g: Tristan da Cunha
+  r: Crete, Banks Island, Nauru, Peter I Island, Bali, Seychelles, Borneo, Newfoundland, Aruba, Sumatra, Ascension Island, Sardinia, Timor, Staten Island, Trinidad, Ibiza, Alexander Island, Madeira, Tahiti, Bear Island, Isle of Wight, Hokkaido, Shetland, Jarvis Island, Corsica, Martinique, Snake Island, 
+  d(last): anghwa Island, Stóra Dímun, Yuzhny Island, Astypalaia, Abruka, Kythnos, Bananal Island, Tubuai, Agaléga, Skúvoy, Osmussaar, Annobón Island, Sikinos, Urup, Shikotan, Gulangyu, Svínoy, Niutao, Cominotto
+
+[b-111-p1] Name a Studio Ghibli movie  n=27 aliases=44  p:4 c:0 s:4 r:9 d:9 g:1
+  p: Spirited Away, Castle in the Sky, Howl's Moving Castle, My Neighbor Totoro
+  c: 
+  s: Princess Mononoke, Grave of the Fireflies, The Wind Rises, The Cat Returns
+  g: The Red Turtle
+  r: Kiki's Delivery Service, Ponyo, Porco Rosso, Only Yesterday, Whisper of the Heart, The Boy and the Heron, Arrietty, When Marnie Was There, Tales from Earthsea
+  d(last):  Tale of the Princess Kaguya, Ghost in the Shell 2: Innocence, Ocean Waves, Pom Poko, My Neighbors the Yamadas, Nausicaa of the Valley of the Wind, Earwig and the Witch, The Story of Yanagawa's Canals
+
+[b-111-p2] Name a movie featuring Meryl Streep  n=76 aliases=23  p:8 c:0 s:15 r:26 d:26 g:1
+  p: Evening, Doubt, The Hours, Manhattan, Little Women, Mamma Mia!, The Devil Wears Prada, Sophie's Choice
+  c: 
+  s: Adaptation, Death Becomes Her, The Post, The Deer Hunter, The Iron Lady, Don't Look Up, Into the Woods, Kramer vs. Kramer, Heartburn, Julie & Julia, Mary Poppins Returns, Julia, A Cry in the Dark, The River Wild, Marvin's Room
+  g: Mamma Mia 2
+  r: Mamma Mia! Here We Go Again, Florence Foster Jenkins, One True Thing, The French Lieutenant's Woman, It's Complicated, Lemony Snicket's A Series of Unfortunate Events, Fantastic Mr. Fox, Music of the Heart, Postcards from the Edge, The House of the Spirits, August: Osage County, She-Devil, Prime, Th
+  d(last): n Women and Others, The Seduction of Joe Tynan, The Manchurian Candidate, Roman Polanski: Wanted and Desired, The Deadliest Season, Everybody Rides the Carousel, Hurricane on the Bayou, Ocean Voyagers
+
+[b-111-p4] Name a pasta shape  n=253 aliases=185  p:8 c:1 s:34 r:86 d:123 g:1
+  p: Spaghetti, Penne, Macaroni, Fettuccine, Lasagna, Rigatoni, Linguine, Farfalle
+  c: Orecchiette
+  s: Fusilli, Ravioli, Tortellini, Rotini, Ziti, Orzo, Angel hair, Tagliatelle, Pappardelle, Gnocchi, Conchiglie, Shells, Cavatappi, Bucatini, Vermicelli, Capellini, Ditalini, Manicotti, Cannelloni, Rotelle, Gemelli, Campanelle, Radiatori, Cavatelli, Paccheri, Tortelloni, Agnolotti, Cappelletti, Mafaldine, Fregola, Stelline, Acini di pepe, Anelli, Trofie
+  g: Strozzapreti
+  r: Casarecce, Garganelli, Lumache, Mezze maniche, Pici, Bigoli, Tagliolini, Spaghettini, Bavette, Malloreddus, Corzetti, Sorprese, Calamarata, Elbow macaroni, Alphabet pasta, Ditali, Tubetti, Penne rigate, Ruote, Lasagnette, Fideo, Mostaccioli, Perciatelli, Scialatielli, Spring roll, Dim sum, Manti, Sa
+  d(last): molinara, Parmatieddi, Conchiglioni, Crouzets, Patacucci, Strascinati, Tripolini, Linguettine, Ankake spaghetti, Doubao, Caccavelle, Lasagnotte, Danjiao, Curzoli, Strichetti, Šurlice, Pasta al zozzona
+
+[b-111-p5] Name a play by William Shakespeare  n=42 aliases=49  p:5 c:1 s:8 r:13 d:14 g:1
+  p: Romeo and Juliet, Hamlet, Macbeth, A Midsummer Night's Dream, Othello
+  c: Titus Andronicus
+  s: King Lear, The Tempest, Julius Caesar, Much Ado About Nothing, The Merchant of Venice, Twelfth Night, The Taming of the Shrew, As You Like It
+  g: Cardenio
+  r: Richard III, Antony and Cleopatra, Henry V, The Comedy of Errors, The Winter's Tale, Henry IV Part 1, Henry IV Part 2, Richard II, Coriolanus, The Merry Wives of Windsor, Measure for Measure, All's Well That Ends Well, Troilus and Cressida
+  d(last):  Love's Labour's Lost, Timon of Athens, Pericles, Prince of Tyre, King John, Henry VI Part 1, Henry VI Part 2, Henry VI Part 3, Henry VIII, The Two Noble Kinsmen, Edward III, Sir Thomas More, Pericles
+
+[b-111-p6] Name a martial art  n=147 aliases=81  p:10 c:1 s:31 r:49 d:54 g:2
+  p: Boxing, Wrestling, Karate, Judo, Chinese martial arts, Kali, Sumo, Kung fu, Taekwondo, Jujutsu
+  c: Krav Maga
+  s: Tai chi, Kickboxing, Muay Thai, Wing Chun, Aikido, Tang Soo Do, Kendo, Historical European martial arts, Capoeira, Sambo, Brazilian jiu-jitsu, Tai chi chuan, Japanese martial arts, Wushu, Shaolin Kung Fu, Ninjutsu, Tricking, Jeet Kune Do, Hapkido, Arnis, Sanda, Northern Praying Mantis, Kyokushin, Full contact karate, Kenpo, Kun Khmer, Para judo, Kumite, Budō, Savate, Choy Li Fut
+  g: Pankration, Bartitsu
+  r: Systema, Shoot boxing, Iaido, Chin Na, Kyokushin kaikan, Kenjutsu, Stick fighting, German school of fencing, Kalaripayattu, Jōdō, Indian martial arts, Ki Aikido, Daitō-ryū Aiki-jūjutsu, Kyūdō, Thang-Ta, Korean martial arts, Marine Corps Martial Arts Program, Lethwei, Pencak silat, Vietnamese martial
+  d(last): , Shurikenjutsu, Hōzōin-ryū, Mizongyi, Nanquan, Hojōjutsu, Haidong Gumdo, Iaijutsu, Liuhebafa, Shōrei-ryū, Singlestick, Nanbudō, Chāquán, Abir-Qesheth Hebrew Warrior Arts, Angampora, Hokushin Ittō-ryū
+
+[b-112-p1] Name a cheese  n=745 aliases=407  p:5 c:0 s:39 r:159 d:540 g:2
+  p: Cheddar, Mozzarella, Brie, Parmesan, Swiss cheese
+  c: 
+  s: Gouda, Feta, Camembert, Gruyère, Provolone, Ricotta, Blue cheese, American cheese, Monterey Jack, Colby, Pepper Jack, Cream cheese, Cottage cheese, Goat cheese, Halloumi, Mascarpone, Stilton, Roquefort, Gorgonzola, Emmental, Manchego, Havarti, Muenster, Edam, Pecorino Romano, Paneer, Burrata, Asiago, Fontina, Jarlsberg, Wensleydale, Red Leicester, Double Gloucester, Raclette, Taleggio, Comte, Port
+  g: Casu marzu, Pule
+  r: Cotija, Oaxaca cheese, String cheese, Velveeta, Colby-Jack, Boursin, Babybel, Brunost, Caerphilly, Lancashire cheese, Cheshire cheese, Reblochon, Époisses, Pont-l'Évêque, Mimolette, Leerdammer, Danish Blue, Cambozola, Grana Padano, Scamorza, Stracchino, Robiola, Labneh, Quark, Tilsit, Kashkaval, Sir
+  d(last): i cheese, Künefe peyniri, Warankasi, Provatura, Chällerhocker, Schnittkäse Bela Badia PAT, Galotyri, Poshekhonye cheese, Bucheron, Cooleeney Farmhouse Cheese, Vezzena, Sbirro, Palmito cheese, Mutschli
+
+[b-112-p2] Name a famous painter  n=181 aliases=1169  p:9 c:0 s:35 r:62 d:74 g:1
+  p: Pablo Picasso, Vincent van Gogh, Leonardo da Vinci, Michelangelo, Raphael, Rembrandt, William Blake, Salvador Dalí, Claude Monet
+  c: 
+  s: Andy Warhol, Henri Matisse, Francisco Goya, Peter Paul Rubens, Frida Kahlo, Jackson Pollock, Diego Velázquez, Paul Gauguin, El Greco, Edgar Degas, Edvard Munch, Eugène Delacroix, Dario Fo, Jacques-Louis David, Johannes Vermeer, Paul Cézanne, Titian, Caravaggio, Édouard Manet, Yoko Ono, Joan Miró, Pierre-Auguste Renoir, Taras Shevchenko, Mikhail Lermontov, Marc Chagall, Sandro Botticelli, Kahlil Gi
+  g: Hilma af Klint
+  r: Marcel Duchamp, Diego Rivera, Henri de Toulouse-Lautrec, Camille Pissarro, Nicolas Poussin, Hieronymus Bosch, William Morris, Wassily Kandinsky, Giorgio Vasari, Samuel Finley Breese Morse, M. C. Escher, William Hogarth, Dante Gabriel Rossetti, Anthony van Dyck, Piet Mondrian, Jan van Eyck, William S
+  d(last): squiat, Viktor Vasnetsov, Suman Pokhrel, Cimabue, Veronese, Lucas Cranach the Elder, Jan Matejko, Rogier van der Weyden, Theo van Doesburg, Victor Vasarely, Odilon Redon, Käthe Kollwitz, Remedios Varo
+
+[b-112-p4] Name a dog breed  n=938 aliases=763  p:8 c:1 s:36 r:160 d:731 g:2
+  p: Golden Retriever, Labrador Retriever, German Shepherd, Poodle, Bulldog, Beagle, Chihuahua, Pug
+  c: Xoloitzcuintle
+  s: Dachshund, Siberian Husky, Rottweiler, Boxer, Great Dane, Yorkshire Terrier, French Bulldog, Shih Tzu, Border collie, Pomeranian, Pembroke Welsh Corgi, Dobermann, Dalmatian, Australian Shepherd, Cocker spaniel, Maltese, American Pit Bull Terrier, St. Bernard, Greyhound, Bernese Mountain Dog, Shiba Inu, Akita, Basset hound, Bloodhound, Jack Russell Terrier, Newfoundland dog, Chow Chow, Samoyed, Rou
+  g: Norwegian Lundehund, Lagotto Romagnolo
+  r: English Mastiff, Irish wolfhound, Alaskan Malamute, Papillon, Brittany, Australian Cattle Dog, Central Asian Shepherd Dog, Belgian Shepherd, Caucasian Shepherd Dog, English Pointer, New Guinea singing dog, Bull Terrier, Japanese Chin, Portuguese water dog, White Swiss Shepherd, American Bulldog, Gre
+  d(last): r, Gollie, Friesian Windhund, Deltari ilir, Cojack, Pashmi hound, Artésien-normand, Capheaton Terrier, Black Norrlandshund, Poligar Hound, Bangara Mastiff, Glenwherry Collie, Kanawar Dog, Huslia Husky
+
+[b-112-p5] Name a landlocked country  n=45 aliases=139  p:5 c:1 s:10 r:13 d:15 g:1
+  p: Switzerland, Afghanistan, Austria, Bolivia, Mongolia
+  c: Liechtenstein
+  s: Chad, Hungary, South Sudan, Czech Republic, Nepal, Uganda, Vatican City, Ethiopia, Zimbabwe, Serbia
+  g: Kosovo
+  r: Central African Republic, Luxembourg, Kazakhstan, Armenia, Mali, Rwanda, Azerbaijan, Belarus, Niger, Zambia, Slovakia, North Macedonia, Laos
+  d(last): Malawi, Botswana, Uzbekistan, Paraguay, San Marino, Moldova, Kyrgyzstan, Tajikistan, Bhutan, Turkmenistan, Burundi, Lesotho, Burkina Faso, Andorra, Eswatini
+
+[b-112-p6] Name a movie directed by Tim Burton  n=24 aliases=13  p:3 c:0 s:5 r:7 d:7 g:2
+  p: Batman, Dumbo, Beetlejuice
+  c: 
+  s: Charlie and the Chocolate Factory, Alice in Wonderland, Batman Returns, Corpse Bride, Big Fish
+  g: Hansel and Gretel, Stainboy
+  r: Sleepy Hollow, Sweeney Todd: The Demon Barber of Fleet Street, Ed Wood, Edward Scissorhands, Planet of the Apes, Big Eyes, Mars Attacks!
+  d(last): Dark Shadows, Vincent, Miss Peregrine's Home for Peculiar Children, Pee-wee's Big Adventure, Beetlejuice Beetlejuice, Luau, Frankenweenie
+
+[b-112-p7] Name a movie in the Marvel Cinematic Universe  n=38 aliases=58  p:4 c:0 s:8 r:13 d:12 g:1
+  p: Iron Man, The Avengers, Avengers: Endgame, Black Panther
+  c: 
+  s: Avengers: Infinity War, Captain America: Civil War, Guardians of the Galaxy, Thor, Spider-Man: No Way Home, Captain America: The Winter Soldier, Captain Marvel, Iron Man 2
+  g: The Fantastic Four: First Steps
+  r: Iron Man 3, Captain America: The First Avenger, Thor: Ragnarok, Doctor Strange, Spider-Man: Homecoming, Ant-Man, Avengers: Age of Ultron, Guardians of the Galaxy Vol. 2, Spider-Man: Far From Home, Deadpool & Wolverine, Black Widow, Thor: The Dark World, The Incredible Hulk
+  d(last): ans of the Galaxy Vol. 3, Shang-Chi and the Legend of the Ten Rings, Eternals, The Marvels, Ant-Man and the Wasp: Quantumania, Captain America: Brave New World, Thunderbolts, Spider-Man: Brand New Day
+
+[b-113-p2] Name a sea  n=146 aliases=306  p:8 c:1 s:34 r:50 d:52 g:1
+  p: Mediterranean Sea, Caribbean Sea, Red Sea, Black Sea, Dead Sea, Caspian Sea, North Sea, Baltic Sea
+  c: Sargasso Sea
+  s: South China Sea, Arabian Sea, Aegean Sea, Adriatic Sea, Sea of Japan, Bering Sea, Irish Sea, Coral Sea, Yellow Sea, Tasman Sea, Ionian Sea, Tyrrhenian Sea, Norwegian Sea, Barents Sea, East China Sea, Sea of Marmara, Sea of Azov, Andaman Sea, Java Sea, Ross Sea, Weddell Sea, Celtic Sea, Labrador Sea, Beaufort Sea, Greenland Sea, Philippine Sea, Sea of Okhotsk, Kara Sea, Laptev Sea, White Sea, Engli
+  g: Cosmonauts Sea
+  r: Gulf of Finland, Lincoln Sea, East Siberian Sea, Solomon Sea, Sea of Galilee, Aral Sea, Davis Sea, Timor Sea, Scotia Sea, Flores Sea, Cooperation Sea, Bali Sea, Banda Sea, Sulu Sea, Ligurian Sea, Sea of Crete, Argentine Sea, Bismarck Sea, Libyan Sea, Baffin Bay, Sea of Cortez, Archipelago Sea, Easte
+  d(last): Icarian Sea, Littorina Sea, Riiser-Larsen Sea, Natuna Sea, Väinameri, Erythraean Sea, Iroise Sea, Jiaozhou Bay, Yatsushiro Sea, Yoldia Sea, Eemian sea, Shantar Sea, Sea of Zanj, Olgastretet, Lopphavet
+
+[b-113-p3] Name a movie directed by Alfred Hitchcock  n=63 aliases=15  p:6 c:0 s:13 r:21 d:22 g:1
+  p: Rope, Champagne, The Birds, Rear Window, Psycho, Vertigo
+  c: 
+  s: Rebecca, The 39 Steps, North by Northwest, The Man Who Knew Too Much, Shadow of a Doubt, Topaz, Sabotage, Dial M for Murder, Blackmail, Notorious, Strangers on a Train, The Wrong Man, Family Plot
+  g: Aventure Malgache
+  r: To Catch a Thief, Suspicion, The Trouble with Harry, Spellbound, The Lady Vanishes, Foreign Correspondent, Frenzy, Torn Curtain, Marnie, Murder!, Mr. & Mrs. Smith, Young and Innocent, Secret Agent, I Confess, The Ring, Jamaica Inn, Lifeboat, The Pleasure Garden, The Lodger: A Story of the London Fog
+  d(last): our Wife, Downhill, The Fighting Generation, The Manxman, The White Shadow, Juno and the Paycock, Bon Voyage, Waltzes from Vienna, Elstree Calling, Lamb to the Slaughter, An Elastic Affair, The Lodger
+
+[b-113-p5] Name a classical composer  n=140 aliases=409  p:8 c:0 s:34 r:48 d:49 g:1
+  p: Richard Wagner, Ludwig van Beethoven, Johann Sebastian Bach, Frédéric Chopin, Franz Schubert, Wolfgang Amadeus Mozart, Giuseppe Verdi, Joseph Haydn
+  c: 
+  s: Johannes Brahms, Antonio Vivaldi, Igor Stravinsky, Gustav Mahler, Robert Schumann, Felix Mendelssohn, Claude Debussy, Miles Davis, Hector Berlioz, Giacomo Puccini, Franz Liszt, Antonín Dvořák, Pyotr Ilyich Tchaikovsky, Stevie Wonder, Maurice Ravel, Richard Strauss, Edvard Grieg, Dmitri Shostakovich, George Frideric Handel, Jean Sibelius, Hans Zimmer, Johann Strauss II, Béla Bartók, Jacques Offenba
+  g: Carlo Gesualdo
+  r: John Cale, Anton Bruckner, John Williams, George Gershwin, Sergei Rachmaninoff, Gioachino Rossini, Clara Schumann, Alexander Borodin, Alla Pugacheva, Anthony Burgess, John Cage, Arnold Schoenberg, Ennio Morricone, Claudio Monteverdi, Nikolai Rimsky-Korsakov, Quincy Jones, Stefania Turkevych-Lukiiano
+  d(last): Mikis Theodorakis, Giacomo Meyerbeer, Astor Piazzolla, Alexander Griboyedov, Anton Webern, Johann Pachelbel, Tomaso Albinoni, Henryk Gorecki, Krzysztof Penderecki, Zoltan Kodaly, Ignacy Jan Paderewski
+
+[b-113-p6] Name a song by The Beatles  n=243 aliases=89  p:8 c:1 s:35 r:82 d:116 g:1
+  p: Hey Jude, Let It Be, Yesterday, Here Comes the Sun, Come Together, Yellow Submarine, Help!, All You Need Is Love
+  c: Eleanor Rigby
+  s: I Want To Hold Your Hand, Twist And Shout, A Hard Day's Night, Something, Penny Lane, Strawberry Fields Forever, Love Me Do, Can't Buy Me Love, She Loves You, Lucy in the Sky with Diamonds, Blackbird, In My Life, Get Back, A Day in the Life, Ob-La-Di Ob-La-Da, Octopus's Garden, Paperback Writer, Ticket to Ride, With a Little Help from My Friends, Revolution, Helter Skelter, Now and Then, Girl, Ple
+  g: Revolution 9
+  r: Across the Universe, Norwegian Wood, We Can Work It Out, Tomorrow Never Knows, Free as a Bird, Julia, Hello, Goodbye, All My Loving, I Want You (She's So Heavy), Michelle, I Should Have Known Better, Nowhere Man, Got to Get You into My Life, Getting Better, Here, There and Everywhere, Love You To, W
+  d(last): es Fifth Christmas Record, Pantomime – Everywhere it's Christmas, I Need You/Dizzy Miss Lizzy, The Beatles Seventh Christmas Record, Maggie Mae, Roll Over Beethoven, Gnik Nus, Matchbox, Sie liebt dich
+
+[b-113-p7] Name a fruit  n=950 aliases=933  p:8 c:2 s:34 r:159 d:745 g:2
+  p: Apple, Banana, Orange, Strawberry, Grape, Watermelon, Pineapple, Mango
+  c: Dragon fruit, Durian
+  s: Blueberry, Peach, Pear, Cherry, Kiwi, Lemon, Raspberry, Plum, Coconut, Papaya, Pomegranate, Lime, Cantaloupe, Blackberry, Apricot, Grapefruit, Avocado, Fig, Tomato, Cranberry, Nectarine, Honeydew, Lychee, Passion fruit, Guava, Star fruit, Persimmon, Tangerine, Jackfruit, Date, Gooseberry, Rambutan, Mangosteen, Sweet orange
+  g: Miracle fruit, Marula
+  r: Wild cherry, Sugar-apple, Bird cherry, Water apple, Chinese date, Wild service tree fruit, Wood-apple, Sour cherry, Russian olive, African oil palm fruit, Black cherry, Rose hip, Wild strawberry, Japanese cherry, Spanish cherry, Vanilla, Blood orange, European plum, European crab apple, Sea coconut,
+  d(last): carpus lowii, Bondon, Ficus carrii, Pingan, Asam kelubi, Bemange, Boquila, Keluak, Lardizabala, Yantok, Manoao, Planchonella maclayana, Kajari melon, Kolkhoznitsa melon, Limelon, Tilap, Kinkoji unshiu
+
+[b-114-p1] Name a spacecraft, probe or space station  n=279 aliases=282  p:9 c:0 s:36 r:93 d:140 g:1
+  p: Voyager 1, Voyager 2, Cassini–Huygens, New Horizons, Juno, Pioneer 10, Pioneer 11, Galileo, Apollo 11
+  c: 
+  s: Rosetta, Parker Solar Probe, Mariner 4, Mariner 10, Viking 1, Viking 2, Magellan, MESSENGER, Dawn, Stardust, Deep Impact, Hayabusa, Hayabusa2, OSIRIS-REx, Luna 2, Luna 9, Venera 7, Venera 13, Mars Reconnaissance Orbiter, Mars Global Surveyor, Mars Odyssey, MAVEN, Mars Express, Venus Express, Ulysses, SOHO, Giotto, Vega 1, Vega 2, Lunar Prospector, LCROSS, Lunar Reconnaissance Orbiter, Chandrayaan-
+  g: Vanguard
+  r: Tianwen-1, Chang'e 4, Chang'e 5, Chang'e 6, JUICE, Europa Clipper, Psyche, Lucy, DART, BepiColombo, Solar Orbiter, InSight, Phoenix, Huygens, Philae, Akatsuki, Hope, Mars Pathfinder, Mars Climate Orbiter, Beagle 2, Surveyor 1, Ranger 7, Pioneer Venus, NEAR Shoemaker, Deep Space 1, Genesis, Internati
+  d(last): rbiter, Queqiao-1, Uranus Orbiter and Probe, Ingenuity, Venera 2MV-1 No.2, Venera 2MV-2 No.1, Mars 2MV-4 No.1, Jupiter Europa Orbiter, Spitzer, Telstar, Sojourner, Salyut, Tiangong, Lunokhod, EQUULEUS
+
+[b-114-p2] Name a British monarch  n=55 aliases=102  p:5 c:0 s:12 r:19 d:18 g:1
+  p: Elizabeth II, Henry VIII, Queen Victoria, Charles III, Elizabeth I
+  c: 
+  s: William the Conqueror, Richard III, George III, Henry V, Richard I, John, Mary I, James I, Charles I, George VI, Edward VIII, Edward I
+  g: Harold Harefoot
+  r: Anne, George V, Edward VII, Charles II, Henry VII, Edward VI, Lady Jane Grey, Henry II, William III, Mary II, James II, George IV, William IV, George I, George II, Edward III, Henry IV, Henry VI, Edward IV
+  d(last): I, Edward V, Stephen, Henry I, William II, Empress Matilda, William I, Alfred the Great, Edward the Confessor, Edmund Ironside, Harthacnut, Matilda, Harold II, Canute, Athelstan, Aethelred the Unready
+
+[b-114-p3] Name a programming language  n=382 aliases=350  p:8 c:1 s:35 r:129 d:207 g:2
+  p: Python, JavaScript, Java, C--, HTML, SQL, Ruby, PHP
+  c: COBOL
+  s: Swift, Go, Rust, Kotlin, TypeScript, Scratch, R, BASIC, Visual Basic, Perl, Lua, MATLAB, Assembly language, Fortran, Pascal, Lisp, Haskell, Scala, Objective-C, Dart, Julia, Bash, Elixir, Erlang, Clojure, F#, Prolog, Ada, Smalltalk, Logo, Delphi, Groovy, OCaml, Zig, Brainfuck
+  g: Whitespace, Piet
+  r: Cascading Style Sheets, D, J, V, Reason, Crystal, CSS, Visual Basic .NET, B, Elm, Forth, Visual Basic Script, Visual Basic for Applications, Make, TeX, ABC, Processing, PL/I, Maple, GNU Octave, G-code, ML, APL, ALGOL, AWK, PowerShell, Tcl, Common Lisp, Sed, ActionScript, Mathematica, Turbo Pascal, P
+  d(last): taFlex, Yorick, RPL, ColdFusion Markup Language, Incr Tcl, Coq, mIRC scripting language, Rapira, GPSS, XACML, TTCN, Cilk, Ratfor, IDEF1X, MBASIC, REALBasic, WMLScript, Nemerle, LotusScript, PureScript
+
+[b-114-p4] Name a dessert  n=333 aliases=296  p:8 c:0 s:36 r:113 d:175 g:1
+  p: Ice cream, Cake, Brownie, Cheesecake, Apple pie, Cookie, Pudding, Tiramisu
+  c: 
+  s: Crème brûlée, Chocolate cake, Cupcake, Doughnut, Pie, Sundae, Banana split, Pumpkin pie, Key lime pie, Pecan pie, Mousse, Panna cotta, Flan, Churro, Baklava, Cobbler, Trifle, Macaron, Eclair, Crêpe, Gelato, Sorbet, Frozen yogurt, Rice pudding, Bread pudding, Pavlova, Strawberry shortcake, Fudge, Profiterole, Cannoli, Baked Alaska, Black Forest cake, Charlotte, Fortune cookie, Soft serve, Mont Blan
+  g: Syllabub
+  r: Christmas pudding, Carrot cake, Floating island, Red velvet cake, Fried ice cream, Custard, Ice cream cake, Chocolate ice cream, Yorkshire pudding, Gelatin dessert, Oreo, Shaved ice, Chocolate chip cookie, Cracker, Pastry cream, Apple cake, Haggis, Bavarian cream, Mochi, Rum baba, Spotted dick, Gree
+  d(last): rola, Sholezard, Panpepato, Jeonbok-juk, Bülbülyuvası, Şambali, Manjar blanco, Serradura, Nauryz kozhe, Getuk, Hoşaf, Hertzoggie, Amlu, Espasol, Ekmek kadayıfı, Carac, Springerle, Apfelküchle, Plombir
+
+[b-114-p6] Name an NFL team  n=32 aliases=84  p:6 c:0 s:4 r:10 d:11 g:1
+  p: New York Giants, Chicago Bears, New England Patriots, Kansas City Chiefs, Green Bay Packers, Dallas Cowboys
+  c: 
+  s: Philadelphia Eagles, Washington Commanders, Detroit Lions, New Orleans Saints
+  g: Carolina Panthers
+  r: Seattle Seahawks, Buffalo Bills, Las Vegas Raiders, Pittsburgh Steelers, Los Angeles Rams, New York Jets, Atlanta Falcons, Minnesota Vikings, Denver Broncos, Cleveland Browns
+  d(last): tans, Cincinnati Bengals, Los Angeles Chargers, Miami Dolphins, Arizona Cardinals, San Francisco 49ers, Indianapolis Colts, Baltimore Ravens, Houston Texans, Jacksonville Jaguars, Tampa Bay Buccaneers
+
+[b-115-p2] Name a movie directed by Martin Scorsese  n=47 aliases=7  p:5 c:0 s:9 r:15 d:17 g:1
+  p: Silence, Casino, The Wolf of Wall Street, Taxi Driver, Goodfellas
+  c: 
+  s: The Departed, Gangs of New York, Shutter Island, Cape Fear, Street Scenes, Mean Streets, Hugo, New York, New York, Raging Bull
+  g: American Boy
+  r: The Color of Money, The Aviator, After Hours, The King of Comedy, The Age of Innocence, Killers of the Flower Moon, The Irishman, The Last Temptation of Christ, Bringing Out the Dead, New York Stories, Alice Doesn't Live Here Anymore, What Happens at Night, Shine a Light, No Direction Home, Who's Th
+  d(last): artin Scorsese Through American Movies, American Boy: A Profile of Steven Prince, Italianamerican, A Letter to Elia, Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese, An Afternoon with SCTV
+
+[b-115-p3] Name a character from the Harry Potter series  n=955 aliases=578  p:9 c:0 s:36 r:159 d:750 g:1
+  p: Harry Potter, Hermione Granger, Ron Weasley, Albus Dumbledore, Lord Voldemort, Severus Snape, Rubeus Hagrid, Draco Malfoy, Voldemort
+  c: 
+  s: Sirius Black, Neville Longbottom, Luna Lovegood, Ginny Weasley, Dobby, Minerva McGonagall, Fred Weasley, George Weasley, Bellatrix Lestrange, Remus Lupin, Dolores Umbridge, Cedric Diggory, Lucius Malfoy, Hedwig, Molly Weasley, Arthur Weasley, Peter Pettigrew, Cho Chang, Lily Potter, James Potter, Dudley Dursley, Vernon Dursley, Petunia Dursley, Nearly Headless Nick, Gilderoy Lockhart, Argus Filch,
+  g: Gwenog Jones
+  r: Horace Slughorn, Sybill Trelawney, Peeves, Dean Thomas, Lee Jordan, Katie Bell, Oliver Wood, Lavender Brown, Hannah Abbott, Susan Bones, Angelina Johnson, Michael Corner, Sorting Hat, Terry Boot, Bloody Baron, Fat Lady, Frank Bryce, Edgar Bones, Cornelius Fudge, Lily Luna Potter, Ernie Macmillan, Mr
+  d(last): orge Sipel, Gemma Farley, Jugson Podmore, Mona Lisa, Dre Head, Caspar Crouch, Magenta Tripe, Warren G. Harding, Malodora Grymm, Mnemosyne Saddleback, Morag Campbell, Ronan, Olin Oakwood, Eupraxia Mole
+
+[b-115-p4] Name a famous mountain or volcano  n=860 aliases=955  p:10 c:1 s:34 r:157 d:656 g:2
+  p: Mount Vesuvius, Mount Etna, Mount Fuji, Mount St. Helens, Mount Kilimanjaro, Mauna Loa, Kīlauea, Mount Everest, K2, Kilimanjaro
+  c: Krakatoa
+  s: Mount Pinatubo, Mauna Kea, Mount Rainier, Eyjafjallajökull, Popocatépetl, Mount Tambora, Stromboli, Mount Pelée, Mount Erebus, Mount Ararat, Teide, Cotopaxi, Hekla, Nevado del Ruiz, Mount Hood, Mount Shasta, Sakurajima, Mount Merapi, Taal Volcano, Mount Nyiragongo, Parícutin, Mayon, Mount Agung, Laki, Mount Ruapehu, Erta Ale, Mount Damavand, Mount Kenya, Table Mountain, Broad Peak, Mount Logan, Mo
+  g: Chimborazo, Vinson Massif
+  r: Mount Whitney, Mount Cameroon, Mount Stanley, Mount Rushmore, Mount Baker, Ben Nevis, Denali, Île Amsterdam, Mount Terror, Santa María, Matterhorn, Mount Apo, Île Saint-Paul, Inaccessible Island, Mount Adams, Mount Aso, Mount Cook, Mount Pico, Mount Hasan, Snowdon, Mount Cleveland, Yellowstone volca
+  d(last):  Hill, Amorong, Bibinoi Hill, Mentolat, Tupan Patera, Malinao Volcano, Ljósufjöll, Shishel, Prevo Peak, Tshibinda, Leroboleng, Mount Teon, Colachi, Dazhbog Patera, Sacabaya, Masubi, Fueguino, Platanar
+
+[b-115-p5] Name an animal that is native to Australia  n=409 aliases=373  p:4 c:1 s:40 r:138 d:225 g:1
+  p: Kangaroo, Koala, Wombat, Opossum
+  c: Quokka
+  s: Tasmanian devil, Wallaby, Sugar glider, Bandicoot, Numbat, Greater bilby, Thylacine, Quoll, Common brushtail possum, Tree-kangaroo, Wallaroo, Red kangaroo, Eastern grey kangaroo, Virginia opossum, Pademelon, Bettong, Potoroo, Cuscus, Antechinus, Honey possum, Monito del monte, Water opossum, Common opossum, Tiger snake, Emu, Box jellyfish, Western grey kangaroo, Saltwater crocodile, Bennett's tree
+  g: Bearded dragon
+  r: Desert rat-kangaroo, Rock-wallaby, Robinson's mouse opossum, Swamp wallaby, Brown four-eyed opossum, White-eared opossum, Bushy-tailed opossum, Gray four-eyed opossum, Linnaeus's mouse opossum, Gray and black four-eyed opossum, Bare-tailed woolly opossum, Big-eared opossum, Agile wallaby, Eastern ha
+  d(last): Pebas four-eyed opossum, Orange-headed Pilbara planigale, Cracking-clay Pilbara planigale, Barinya, Muribacinus, Maximucinus, Wabulacinus macknessi, Ngamalacinus, Wabulacinus, Arnhem Plateau planigale
+
+[b-115-p6] Name a language  n=199 aliases=707  p:11 c:1 s:34 r:66 d:85 g:2
+  p: English, French, German, Russian, Spanish, Japanese, Italian, Chinese, Arabic, Hindi, Mandarin Chinese
+  c: Esperanto
+  s: Latin, Dutch, Portuguese, Polish, Swedish, Turkish, Korean, Ukrainian, Hebrew, Persian, Czech, Irish, Danish, Finnish, Norwegian, Hungarian, Romanian, Bulgarian, Indonesian, Thai, Catalan, Sanskrit, Welsh, Urdu, Tamil, Armenian, Vietnamese, Croatian, Serbian, Georgian, Icelandic, Kurdish language, Albanian, Lithuanian
+  g: Klingon, Rapa Nui
+  r: Malay, Estonian, Slovak, Basque, Swahili, Latvian, Bangla, Afrikaans, Telugu, Punjabi, Macedonian, Scottish Gaelic, Yiddish, Bosnian, Kazakh, Azerbaijani, Burmese, Belarusian, Mongolian, Tibetan, Somali, Maltese, Māori, Cornish, Zulu, Breton, Nepali, Uzbek, Khmer, Lao, Tatar, Kyrgyz, Marathi, Malaya
+  d(last): k Pisin, Lingala, Northern Ndebele, Ojibwe, Limburgish, Bokmål, Marshallese, Herero, Chewa, Kirundi, Luba-Katanga, Ladino, Kanuri, Luganda, Bislama, Hiri Motu, Gikuyu, Iñupiaq, Ndonga, Nuosu, Kwanyama
+
+[b-115-p7] Name a vegetable  n=302 aliases=521  p:8 c:1 s:34 r:103 d:155 g:1
+  p: Carrot, Broccoli, Potato, Lettuce, Spinach, Onion, Tomato, Cucumber
+  c: Kohlrabi
+  s: Bell pepper, Celery, Corn, Pea, Cabbage, Cauliflower, Zucchini, Eggplant, Kale, Asparagus, Brussels sprout, Green bean, Sweet potato, Radish, Beetroot, Turnip, Squash, Pumpkin, Garlic, Leek, Artichoke, Okra, Parsnip, Bok choy, Swiss chard, Arugula, Rutabaga, Fennel, Watercress, Endive, Ginger, Mushroom, Chili pepper, Green beans
+  g: Romanesco
+  r: Lotus root, Common bean, Chinese ginger, Corn salad, Ti, Soybean, Shepherd's purse, Runner bean, Horse gram, Fat hen, Welsh onion, Hamburg parsley, Mustard, Bitter melon, Bamboo shoot, Dill, Water spinach, Papaya, Peas, Sea beans, Spring onion, Blue pea, Turmeric, Taro, Heart of palm, Indian pea, Wa
+  d(last): a Leone bologi, Ogonori, Landang, Brooklime, Paracress, Sculpit, Himbabao, Loroco, Ricebean, Tepary bean, Arracacha, Arrowleaf elephant ear, Lengkuas, Mashua, Scorzonera, Skirret, Ulluco, Aonori, Gusô
+
+[b-116-p1] Name a sandwich  n=283 aliases=270  p:8 c:0 s:36 r:96 d:142 g:1
+  p: BLT, Club sandwich, Grilled cheese, Peanut butter and jelly sandwich, Submarine sandwich, Reuben sandwich, Philly cheesesteak, Cuban sandwich
+  c: 
+  s: Panini, Ham sandwich, Egg sandwich, Tuna sandwich, Po' boy, Croque-monsieur, Monte Cristo sandwich, Sloppy joe, French dip, Bánh mì, Muffuletta, Gyro, Patty melt, Pulled pork sandwich, Chicken sandwich, Cucumber sandwich, Egg salad sandwich, Meatball sandwich, Italian beef, Lobster roll, Bacon sandwich, Chip butty, Fluffernutter, Hot Brown, Breakfast sandwich, Open sandwich, Tea sandwich, Hamburge
+  g: Francesinha
+  r: Sub, Breakfast roll, Cheese dog, Ham and cheese, Cheeseburger, Bacon, egg and cheese sandwich, Veggie burger, Fried-brain sandwich, Taco al pastor, Chicago-style hot dog, Chicken burger, Fish finger sandwich, Denver sandwich, Peanut butter, banana and bacon sandwich, Tomato sandwich, Taco rice, Sali
+  d(last): e-croûte, Boerewors roll, Bocadillo de chorizo, Montadito, Pebete, McAfrika, Patso, Cudighi, McVeggie, X caboquinho, Jaffle, Slugburger, Broodje gezond, Panchuker, Morcipan, Gilgeori toast, Smorrebrod
+
+[b-116-p2] Name a famous guitarist  n=94 aliases=214  p:9 c:0 s:21 r:32 d:31 g:1
+  p: George Harrison, Brian May, Prince, Chuck Berry, B.B. King, Jimmy Page, Neil Young, Jimi Hendrix, Eric Clapton
+  c: 
+  s: Keith Richards, Kurt Cobain, Angus Young, Les Paul, Slash, Carlos Santana, St. Vincent, Gary Moore, David Gilmour, James Hetfield, Robert Johnson, Lenny Kravitz, Paco de Lucía, Jeff Beck, John Mayer, Django Reinhardt, Stevie Ray Vaughan, Jack White, Chris Rea, Muddy Waters, Eddie Van Halen
+  g: Sister Rosetta Tharpe
+  r: Kirk Hammett, The Edge, David Crosby, Antônio Carlos Jobim, Malcolm Young, Pete Townshend, James Taylor, Eddie Vedder, Mark Knopfler, Peter Green, Ronnie Wood, Ritchie Blackmore, George Benson, Tony Iommi, Steve Vai, Joe Satriani, Buddy Guy, Gilberto Gil, John Frusciante, Andrés Segovia, Carl Perkin
+  d(last): Wray, Pat Metheny, Duane Allman, Johnny Marr, Derek Trucks, Nancy Wilson, Steve Howe, Ry Cooder, Nile Rodgers, Lita Ford, Dimebag Darrell, Duane Eddy, Mick Ronson, Joe Bonamassa, Orianthi, Tosin Abasi
+
+[b-116-p3] Name a video game character  n=237 aliases=334  p:13 c:0 s:31 r:81 d:111 g:1
+  p: Mario, Pac-Man, Link, Scorpion, Carl Johnson, Princess Peach, Mega Man, Gordon Freeman, Donkey Kong, Toad, Luigi, Bowser, Yoshi
+  c: 
+  s: Serena, Hollow Knight, Nemesis, Pikachu, Agent 47, Sonic the Hedgehog, Wart, Amy Rose, Daisy, Lara Croft, Princess Daisy, Arthur Morgan, Master Chief, Altair, Ken, Solid Snake, G-Man, Brock, Princess Zelda, Sub-Zero, Kirby, Misty, Shadow the Hedgehog, Steve, Leon S. Kennedy, Ada Wong, Wario, Jill Valentine, Hammer Bro, Dr. Eggman, Crash Bandicoot
+  g: Moogle
+  r: Falco, Creeper, Johnny Cage, Cuphead, Knuckles the Echidna, Shovel Knight, Trevor Philips, Captain Price, Big Boss, Boo, Miles "Tails" Prower, Kratos, Ryu, Niko Bellic, Liu Kang, Max Payne, Spyro, Bowser Jr., Geralt of Rivia, Ness, Chun-Li, Waluigi, Tails, Marx, Celeste, Samus Aran, M. Bison, Claude
+  d(last): , Aerith, Dark Samus, Clank, Lakitu, Mouser, Sakura Kasugano, Regice, Enderman, Chell, Poochy, Sackboy, Daxter, Olimar, B.J. Blazkowicz, Ezio Auditore, Kraid, Mugman, Kamek, Dovahkiin, Tatanga, Kracko
+
+[b-116-p4] Name a type of shoe or boot  n=151 aliases=154  p:11 c:0 s:34 r:50 d:55 g:1
+  p: Association football boots, Platform shoe, Athletic shoe, High heels, Oxford shoe, Mary jane, Platform shoes, Pump, Boots, Sneakers, Sandals
+  c: 
+  s: Work boots, Boat shoe, Slip-on shoe, Ballet shoe, Deck shoes, Derby shoe, Vans, Dress shoe, Snow boots, Flip-flop, Climbing shoes, Combat boots, Tap shoes, Ballet flat, Wellington boot, Flip-flops, Desert boots, Slipper, Chelsea boots, Monk shoe, Dress boot, Converse, Derby shoes, Sandal, Roller skates, Sneaker, Clog, Track spikes, Cycling shoe, Ski boots, Ballet shoes, Pointe shoe, Pumps, Bath sl
+  g: Chopines
+  r: Basketball shoe, Toe shoe, Mule, Slides, Crocs, Dr. Martens, Hiking boots, Ballet boot, Skate shoe, Moccasin, Cowboy boots, Golf shoe, Wellington boots, Tennis shoe, Tabi, Wedge, Stiletto, Adidas Stan Smith, Geta, Ugg boots, Bast shoe, Figure skates, Minimalist shoe, Ballet flats, Monk strap, Roller
+  d(last): dial, Timberlands, Namaksin, Galesh, Ahenema, Brogues, Birkenstocks, Espadrilles, Peshawari chappal, Tsarouchi, Soccus, Mojari, Huaraches, Winklepicker, Hnyat-phanat, Pampootie, Jandals, Winklepickers
+
+[b-116-p5] Name a type of snake  n=550 aliases=417  p:5 c:1 s:39 r:159 d:345 g:1
+  p: Cobra, Python, Rattlesnake, Anaconda, Boa constrictor
+  c: Inland taipan
+  s: King cobra, Black mamba, Garter snake, Corn snake, Viper, Copperhead, Cottonmouth, Coral snake, King snake, Milk snake, Grass snake, Adder, Mamba, Taipan, Sea snake, Burmese python, Ball Python, Reticulated python, Green mamba, Boomslang, Gaboon viper, Puff adder, Sidewinder, Bushmaster, Fer-de-lance, Eastern brown snake, Tiger snake, Hognose snake, Rat snake, Krait, Smooth snake, Pit viper, Russe
+  g: Mussurana
+  r: Queen snake, Brown snake, Indian python, Texas night snake, Cat snake, King brown, Northern water snake, Western ground snake, Green tree python, Flying snake, Smooth green snake, Bird snake, Chicken snake, Beauty rat snake, River jack, Indian tree viper, North eastern king snake, Northern tree snak
+  d(last): r, Red-tailed bamboo pitviper, Schultze's pitviper, Stejneger's bamboo pitviper, Tibetan bamboo pitviper, Wirot's pit viper, Rungwe tree viper, Longnosed worm snake, Wutu, Yarara, Brahminy blind snake
+
+[b-116-p6] Name a character from The Simpsons  n=636 aliases=468  p:8 c:0 s:36 r:160 d:431 g:1
+  p: Homer Simpson, Bart Simpson, Marge Simpson, Lisa Simpson, Maggie Simpson, Mr. Burns, Ned Flanders, Milhouse Van Houten
+  c: 
+  s: Apu Nahasapeemapetilon, Moe Szyslak, Krusty the Clown, Principal Skinner, Barney Gumble, Chief Wiggum, Ralph Wiggum, Waylon Smithers, Sideshow Bob, Nelson Muntz, Grampa Simpson, Patty Bouvier, Selma Bouvier, Comic Book Guy, Dr. Hibbert, Edna Krabappel, Groundskeeper Willie, Otto Mann, Santa's Little Helper, Snowball II, Lenny Leonard, Carl Carlson, Martin Prince, Kent Brockman, Mayor Quimby, Dr. N
+  g: Mr. Teeny
+  r: Superintendent Chalmers, Jimbo Jones, Rod Flanders, Todd Flanders, Mona Simpson, Frank Grimes, Crazy Cat Lady, Yes Guy, Sea Captain, Scott Christian, Radioactive Man, Comic Book Gay, Herbert Powell, Lewis Clark, Laura Powers, Bill Simpson, Mary Bailey, Elizabeth Hoover, Baby Gerald, Larry Burns, Rut
+  d(last): o, Gloria's Younger Son, Mrs. Nahasapeemapetilon, Emilie Mercer, Zza-Zza Simpson, Colonel Klink, Lee Carvallo, Springfield Investorettes, Mr. T, Springfield Nuclear Power Plant Wife, Vittorio DiMaggio
+
+[b-116-p7] Name an opera  n=75 aliases=42  p:8 c:0 s:17 r:25 d:24 g:1
+  p: Carmen, William Tell, The Magic Flute, Don Giovanni, Hansel and Gretel, Madama Butterfly, La Traviata, La Boheme
+  c: 
+  s: Aida, The Marriage of Figaro, Eugene Onegin, Tosca, Boris Godunov, Faust, The Barber of Seville, Satyagraha, Rigoletto, Tristan und Isolde, The Queen of Spades, Salome, Norma, The Flying Dutchman, Turandot, Der Ring des Nibelungen, The Merry Widow
+  g: Powder Her Face
+  r: Fidelio, Parsifal, Xerxes, Pagliacci, Otello, Prince Igor, The Bartered Bride, Das Rheingold, Rusalka, Elektra, Falstaff, Lucia di Lammermoor, Lulu, Dido and Aeneas, Manon, Peter Grimes, Die Fledermaus, Giulio Cesare, Nixon in China, Der Rosenkavalier, L'elisir d'amore, The Rake's Progress, La donna
+  d(last): Lohengrin, Rinaldo, Orfeo, Les Contes d'Hoffmann, Cosi fan tutte, Il Trovatore, Samson et Dalila, Tannhauser, Cavalleria Rusticana, Pelleas et Melisande, Die Walkure, Jenufa, Gotterdammerung, Akhnaten
+
+[b-117-p1] Name a wine grape variety  n=59 aliases=22  p:4 c:0 s:14 r:20 d:20 g:1
+  p: Chardonnay, Cabernet Sauvignon, Merlot, Riesling
+  c: 
+  s: Cabernet Franc, Syrah, Pinot Noir, Sauvignon Blanc, Grenache, Montepulciano, Zinfandel, Malbec, Tempranillo, Barbera, Sangiovese, Gamay, Pinot Grigio, Nebbiolo
+  g: Rkatsiteli
+  r: Carignan, Viognier, Chenin Blanc, Petit Verdot, Lambrusco, Semillon, Trebbiano, Corvina, Nero d'Avola, Melon de Bourgogne, Moscato, Pinotage, Muller-Thurgau, Vermentino, Silvaner, Primitivo, Saperavi, Verdejo, Dolcetto, Aglianico
+  d(last): uner Veltliner, Furmint, Tannat, Gewurztraminer, Fiano, Cinsault, Zweigelt, Garganega, Touriga Nacional, Assyrtiko, Mourvedre, Xinomavro, Arneis, Carmenere, Albarino, Torrontes, Blaufrankisch, Picpoul
+
+[b-117-p2] Name a mammal  n=1383 aliases=1563  p:11 c:0 s:34 r:159 d:1178 g:1
+  p: Dog, Cat, Horse, Bear, Red fox, Wolf, Tiger, Fox, Lion, Elephant, Giraffe
+  c: 
+  s: Bat, Brown bear, Grey wolf, House mouse, Monkey, Water buffalo, Rabbit, American black bear, Polar bear, Red deer, African wild dog, Asian black bear, African buffalo, Whale, Blue whale, Sun bear, Hare, Arctic fox, Sand cat, Dolphin, Asian elephant, Jungle cat, Guinea pig, Giant panda, Gorilla, Fishing cat, Leopard, Brown rat, African golden cat, Moose, Red Panda, African bush elephant, Beaver, In
+  g: Vaquita
+  r: Snow leopard, Asian golden cat, African elephant, Black rat, Jaguar, Kangaroo, Wild Goat, European hare, Elephant seal, Sperm whale, Zebra, Chinese mountain cat, Harbor seal, African forest elephant, Grey Seal, Bush dog, Homo, Sea lion, European Mole, Mammoth, Cougar, Mule, African wild ass, Wild bo
+  d(last): Gabon talapoin, Greater hedgehog tenrec, Horsfield's treeshrew, Lac Alaotra bamboo lemur, Namdapha flying squirrel, Coquerel's sifaka, Douc, Alexander's kusimanse, Togian babirusa, Bushbaby, Solenodon
+
+[b-117-p3] Name a primate  n=644 aliases=826  p:8 c:1 s:34 r:160 d:440 g:1
+  p: Gorilla, Chimpanzee, Orangutan, Baboon, Lemur, Gibbon, Bonobo, Mandrill
+  c: Aye-aye
+  s: Capuchin monkey, Spider monkey, Howler monkey, Macaque, Marmoset, Tamarin, Proboscis monkey, Ring-tailed lemur, Rhesus macaque, Japanese macaque, Squirrel monkey, Golden lion tamarin, Tarsier, Slow loris, Colobus, Langur, Gelada, Vervet monkey, Galago, Siamang, Uakari, Golden snub-nosed monkey, Mountain gorilla, Sifaka, Indri, Pygmy marmoset, Emperor tamarin, Barbary macaque, Night monkey, Drill, 
+  g: Human
+  r: Eastern gorilla, Blue monkey, Neanderthal, Red-faced spider monkey, Diana monkey, Allen's swamp monkey, Olive baboon, Common brown lemur, Yellow baboon, Greater bamboo lemur, Brown spider monkey, Golden bamboo lemur, Black-headed spider monkey, Bamboo lemur, Gray mouse lemur, Saki, Red lemur, Guinea
+  d(last): headed uakari, Ucayali bald-headed uakari, Dolichocebus, Turkanapithecus, ? Nycticebus linglom, Victoriapithecus, Bugtilemur, Nosmips, Solimoea, Insulacebus, Siamoadapis, Hesperolemur, Epipliopithecus
+
+[b-117-p4] Name a rock or mineral  n=869 aliases=426  p:8 c:0 s:36 r:159 d:665 g:1
+  p: Quartz, Diamond, Gold, Talc, Gypsum, Feldspar, Mica, Calcite
+  c: 
+  s: Graphite, Halite, Pyrite, Magnetite, Hematite, Galena, Fluorite, Olivine, Garnet, Topaz, Corundum, Beryl, Malachite, Azurite, Turquoise, Silver, Copper, Sulfur, Apatite, Orthoclase, Biotite, Muscovite, Hornblende, Augite, Tourmaline, Dolomite, Bauxite, Cinnabar, Chalcopyrite, Sphalerite, Cassiterite, Rutile, Zircon, Spinel, Kaolinite, Serpentine
+  g: Moissanite
+  r: Asbestos, Barite, Celestine, Aragonite, Rhodochrosite, Chrysocolla, Lapis lazuli, Opal, Jadeite, Nephrite, Kyanite, Staurolite, Epidote, Labradorite, Plagioclase, Pyroxene, Amphibole, Chlorite, Vermiculite, Borax, Trona, Ilmenite, Chromite, Wolframite, Scheelite, Molybdenite, Uraninite, Platinum, Bi
+  d(last):  Birnessite, Cafetite, Canfieldite, Cyrilovite, Eulytine, Ferroselite, Phosphosiderite, Phosphuranylite, Geikielite, Gratonite, Karelianite, Ramsdellite, Sengierite, Ussingite, Vanuralite, Lansfordite
+
+[b-117-p5] Name a cryptocurrency  n=129 aliases=127  p:8 c:0 s:31 r:43 d:46 g:1
+  p: Bitcoin, Ethereum, Dogecoin, Litecoin, Solana, Cardano, Tether, SHIBA INU
+  c: 
+  s: Monero, Ripple, Bitcoin Cash, USD Coin, Polkadot, Binance Coin, Tron, Avalanche, Chainlink, Polygon, Stellar, Dash, Zcash, Ethereum Classic, Tezos, Algorand, Cosmos, Uniswap, Filecoin, Dai, Worldcoin, $Trump, Pepe, Namecoin, Peercoin, Toncoin, Sui, Aave, IOTA, Nano, Bitcoin Gold
+  g: Bitconnect
+  r: Chia, Optimism, Theta, Internet Computer, Terra, NEAR Protocol, Diem, Hedera, Petro, EOS, Nxt, Firo, Verge, BNB, Sandbox, BTC-e, NEO, Bonk, Primecoin, Axie Infinity, Bitcoin SV, Decentraland, Binance USD, Gemini, BTCC, Zerocoin, Pump.fun, Maker, NEM, Gate.com, Gridcoin, Gram, Auroracoin, UpBit, Vert
+  d(last):  Coincheck, Burstcoin, Bitkub, Everscale, Nexo, Decred, Cryptopia, JPEX, EtherRock, FairCoin, Wirex Limited, KodakCoin, Bitso, WhopperCoin, Thodex, WhiteBIT, CoinJar, Dogwifhat, Arbitrum, Dogelon Mars
+
+[b-117-p6] Name a British prime minister  n=84 aliases=244  p:9 c:0 s:18 r:27 d:29 g:1
+  p: David Cameron, Gordon Brown, John Major, Tony Blair, Lord North, Boris Johnson, Winston Churchill, Margaret Thatcher, Keir Starmer
+  c: 
+  s: Lord Liverpool, David Lloyd George, Lord Melbourne, Lord John Russell, Theresa May, Lord Derby, Harold Wilson, Anthony Eden, Neville Chamberlain, William Pitt the Younger, Lord Aberdeen, Liz Truss, Robert Peel, Edward Heath, John Russell, 1st Earl Russell, Harold Macmillan, Duke of Wellington, Stanley Baldwin
+  g: Henry Pelham
+  r: Charles Grey, 2nd Earl Grey, Alec Douglas-Home, Andy Burnham, Arthur Balfour, William Pitt the Elder, Ramsay MacDonald, Arthur Wellesley, 1st Duke of Wellington, Benjamin Disraeli, George Hamilton-Gordon, 4th Earl of Aberdeen, James Callaghan, Earl Grey, George Canning, Robert Walpole, Lord Salisbur
+  d(last): ville, 1st Baron Grenville, William Cavendish-Bentinck, 3rd Duke of Portland, F. J. Robinson, 1st Viscount Goderich, Lord Rosebery, Andrew Bonar Law, Basil Feilding, 6th Earl of Denbigh, Lord Goderich
+
+[b-117-p7] Name a horse breed  n=617 aliases=465  p:9 c:1 s:34 r:159 d:413 g:1
+  p: Arabian horse, Thoroughbred, Mustang, Clydesdale horse, Shetland pony, American Quarter Horse, Appaloosa, Friesian horse, Arabian
+  c: Akhal-Teke
+  s: Shire horse, Morgan horse, Andalusian horse, Percheron, American Paint Horse, Tennessee Walking Horse, Lipizzan, Icelandic horse, Belgian horse, Hanoverian horse, Standardbred, Welsh pony, Connemara pony, Haflinger, Falabella, Paso Fino, Trakehner, Missouri Fox Trotter, Fjord horse, Exmoor pony, Marwari horse, Brumby, Morgan, Russian Don, New Forest pony, Cleveland Bay, Fell pony, American Cream D
+  g: Lusitano
+  r: Quarter Horse, Heck horse, Irish Sport Horse, Canadian horse, Banker horse, Barb horse, Paint Horse, Highland pony, Anglo-Arabian, Suffolk Punch, North Swedish Horse, Hackney horse, Mongolian horse, Australian Stock Horse, American Walking Pony, Dutch Draft, Soviet Heavy Draft, Belgian Draught, Pony
+  d(last): te y Galope, Galshar, Javakhuri Harness Horse, Carrossier noir du Cotentin, Zhongdian, Wenshan, Sachsen-Anhaltiner Warmblut, Basseri horse, Xilingol horse, Bachmat, Jianchang, Merak-Saktenpata, Muniqi
+
+[b-118-p2] Name a famous battle  n=325 aliases=517  p:9 c:0 s:35 r:110 d:170 g:1
+  p: Battle of Britain, Battle of France, Attack on Pearl Harbor, Battle of Marathon, Battle of Hastings, Battle of Waterloo, Battle of Berlin, Fall of Constantinople, Battle of Gettysburg
+  c: 
+  s: Battle of Tours, Battle of Moscow, Battle of Stalingrad, Battle of Midway, Battle of Vienna, Battle of Trafalgar, Normandy landings, D-Day, Battle of Badr, Battle of Leipzig, Battle of the Somme, Battle of Edge Hill, Battle of Verdun, Battle of the Bulge, Battle of Thermopylae, Battle of Kosovo, Battle of Kursk, Black January, Battle of Orleans, Battle of the Trench, Battle of White Mountain, Batt
+  g: Battle of Talas
+  r: First Battle of the Marne, Battle of Agincourt, Fall of Kabul, Marco Polo Bridge incident, Siege of Jerusalem, Battle of the Alamo, Battle of Jutland, Battle of Actium, Liberation of Paris, Battle of Sedan, Battle of Dunkirk, Battle of Dien Bien Phu, Battle of Poltava, Battle of Borodino, Battle of 
+  d(last): ons Graupius, Battle of Dyrrhachium, Battle of Sievierodonetsk, Battle of Pliska, Battle of Nagashino, First Battle of Abukir, Demyansk Pocket, Battle of Lesnaya, Battle of Bir Hakeim, Battle of Nedao
+
+[b-118-p3] Name a job or occupation  n=411 aliases=1029  p:10 c:0 s:35 r:140 d:225 g:1
+  p: Teacher, Judge, Writer, Actor, Author, Lawyer, Model, Artist, Nurse, Doctor
+  c: 
+  s: Professor, Singer, Cook, Journalist, Soldier, Engineer, Coach, Public relations, Poet, Emperor, Physician, Scientist, Politician, Knight, Director, Consumer, Chief executive officer, Farmer, Aircraft pilot, Architect, Prophet, Musician, Expert, Intellectual, Association football player, Photographer, Refugee, Witch, Athlete, User, Police officer, Composer, Fisher, Historian, Teaching
+  g: Knocker-upper
+  r: Secretary, Entrepreneur, Pilot, Celebrity, Painter, Fan, Surgeon, Domestic worker, Extra, Baker, Comedian, Merchant, Serial killer, Ninja, Political prisoner, Detective, Cavalry, Economist, Philosopher, Security guard, Pastor, Missionary, Sea captain, Guru, General secretary, Drag queen, Tour guide,
+  d(last): a, Locksmith, Professional dominatrix, Doorkeeper, Freight forwarder, Zamindar, Egyptologist, Bullfighter, Slacklining, Castellan, Wheelwright, Roofer, Cenobitic monasticism, Privatdozent, Lamplighter
+
+[b-118-p4] Name a famous bridge  n=179 aliases=247  p:8 c:0 s:36 r:61 d:73 g:1
+  p: London Bridge, Tower Bridge, Golden Gate Bridge, Brooklyn Bridge, Charles Bridge, Forth Bridge, Sydney Harbour Bridge, George Washington Bridge
+  c: 
+  s: Crimean Bridge, Westminster Bridge, Bridge of Sighs, Manhattan Bridge, Pont du Gard, Bosphorus Bridge, Waterloo Bridge, Rialto Bridge, Millau Viaduct, Francis Scott Key Bridge, Vasco da Gama Bridge, Stari Most, Ponte Vecchio, Bridge of the Americas, Pont Alexandre III, New Europe Bridge, The Iron Bridge, Verrazzano-Narrows Bridge, Øresund Bridge, Akashi Kaikyō Bridge, Pont Neuf, Bridge of the Slov
+  g: Landwasser Viaduct
+  r: Galata Bridge, Humber Bridge, Albert Bridge, Lake Pontchartrain Causeway, Russky Bridge, Pont de Normandie, Southwark Bridge, Self-Anchored Suspension Bridge, Alcántara Bridge, First Thai–Lao Friendship Bridge, Lambeth Bridge, Rio-Antirrio bridge, Polcevera Viaduct, Vauxhall Bridge, Quebec Bridge, E
+  d(last): khovsky Bridge, Sutong Yangtze River Bridge, Waldschlösschen Bridge, Zhivopisny Bridge, Haghtanak bridge, Kintai Bridge, Kanmon Bridge, Dyavolski most, San Juanico Bridge, Pul-e Khaju, Garabit Viaduct
+
+[b-118-p5] Name an Apple product or service  n=431 aliases=480  p:10 c:0 s:36 r:145 d:239 g:1
+  p: Apple Watch, Apple Music, Mac, Apple TV, Apple Pay, iPhone 7, iPhone, Mac operating system, iPad, MacBook
+  c: 
+  s: iPhone 6, Apple II, iPhone X, Apple II series, Swift, iPhone 8, Newton, Apple Vision Pro, iPhone 11, iPhone 12, iPhone 15, Apple Intelligence, iPhone 13, iPod, Safari, Apple Lisa, Mac Pro, iPhone SE (1st generation), iPad 2, iPhone 11 Pro, Mac mini, Apple Books, iPhone 12 Pro, iPhone 5S, Apple Maps, iPhone 15 Pro, IPod touch, Siri, MacBook Pro, iPhone Air, MacBook Air, iPhone 4S, macOS, iPhone SE 
+  g: MobileMe
+  r: iPad mini, iPhone 14 Pro, iPad (3rd generation), App Store, iPhone 6S, Final Cut Pro, iPhone 18 Pro, iMac, iPad Air, iPad Pro, Apple Wallet, AirPort, iPhone SE (3rd generation), iPhone XS, iPod nano, Classic Mac OS, Pages, iPod Shuffle, Magic Mouse, iPhone 3GS, Mac OS X Lion, Mac OS X 10.0, Mac OS 9
+  d(last): ntosh Quadra 800, Macintosh Quadra 950, PowerBook Duo, QuickDraw, TestFlight, Power Macintosh 6100, iPadOS, audioOS, Macintosh IIvx, ColorSync, Xsan, MessagePad, SwiftUI, ARKit, QuickTake, ResearchKit
+
+[b-118-p6] Name a famous poet  n=324 aliases=1058  p:11 c:0 s:33 r:110 d:169 g:1
+  p: William Shakespeare, Homer, Victor Hugo, James Joyce, Virgil, Lord Byron, Oscar Wilde, Hans Christian Andersen, Walt Whitman, Emily Dickinson, Robert Frost
+  c: 
+  s: Edgar Allan Poe, Li Bai, Horace, William Blake, Miguel de Cervantes, Alexander Pushkin, Friedrich Schiller, John Milton, T. S. Eliot, Ovid, Geoffrey Chaucer, Jorge Luis Borges, Robert Louis Stevenson, Jim Morrison, Walter Scott, Charles Baudelaire, Rabindranath Tagore, Émile Zola, Søren Kierkegaard, Rudyard Kipling, Dante Alighieri, Heinrich Heine, Hermann Hesse, Du Fu, William Butler Yeats, Georg
+  g: William McGonagall
+  r: Leonard Cohen, Petrarch, William Wordsworth, Robert Burns, Herman Melville, Aleksandr Solzhenitsyn, Zhu Xi, Matsuo Bashō, Omar Khayyám, Sappho, Alexander Pope, Günter Grass, Charlotte Brontë, Kalidasa, Emily Brontë, Giovanni Boccaccio, Federico García Lorca, Thomas Hardy, Doris Lessing, Bertolt Brec
+  d(last): m du Bellay, Czeslaw Milosz, Alexander Griboyedov, Bankim Chandra Chatterjee, Pierre-Jean de Béranger, Korney Chukovsky, Charles Péguy, Rupi Kaur, Valery Bryusov, Yeghishe Charents, Wislawa Szymborska
+
+[b-118-p7] Name a professional golfer  n=67 aliases=107  p:6 c:0 s:15 r:23 d:22 g:1
+  p: Tiger Woods, Adam Scott, Arnold Palmer, Gary Player, Justin Rose, Jack Nicklaus
+  c: 
+  s: Ben Hogan, Rory McIlroy, Bobby Jones, Tom Watson, Vijay Singh, Phil Mickelson, Seve Ballesteros, Jordan Spieth, Lydia Ko, Greg Norman, Lee Trevino, Ernie Els, Byron Nelson, Payne Stewart, Sam Snead
+  g: Lexi Thompson
+  r: Scottie Scheffler, Lorena Ochoa, Darren Clarke, Dustin Johnson, Jon Rahm, Old Tom Morris, Nelly Korda, Nick Faldo, Fred Couples, Bernhard Langer, Sergio Garcia, Lee Westwood, Jason Day, Walter Hagen, Se Ri Pak, Hideki Matsuyama, Brooks Koepka, Laura Davies, Davis Love III, Justin Thomas, Inbee Park,
+  d(last): g, Mickey Wright, John Daly, Bryson DeChambeau, Rickie Fowler, Collin Morikawa, Padraig Harrington, Viktor Hovland, Retief Goosen, Patrick Cantlay, Babe Zaharias, Jose Maria Olazabal, Annika Sorenstam
+
+[b-119-p1] Name a city that has hosted the Olympic Games  n=45 aliases=132  p:7 c:0 s:7 r:14 d:16 g:1
+  p: Paris, London, Rome, Los Angeles, Tokyo, Beijing, Athens
+  c: 
+  s: Moscow, Berlin, Mexico City, Sydney, Amsterdam, Barcelona, Atlanta
+  g: Brisbane
+  r: Melbourne, Rio de Janeiro, Helsinki, Seoul, Stockholm, St. Louis, Munich, Vancouver, Montreal, Salt Lake City, Oslo, Sarajevo, Turin, Calgary
+  d(last): Sochi, Antwerp, Grenoble, Sapporo, Innsbruck, St. Moritz, Pyeongchang, Lake Placid, Chamonix, Squaw Valley, Nagano, Cortina d'Ampezzo, Albertville, Lillehammer, Milan Cortina, Garmisch-Partenkirchen
+
+[b-119-p2] Name a movie directed by Ron Howard  n=39 aliases=12  p:4 c:0 s:8 r:13 d:13 g:1
+  p: A Beautiful Mind, Grand Theft Auto, Willow, Apollo 13
+  c: 
+  s: Solo: A Star Wars Story, Angels & Demons, Rush, The Da Vinci Code, Far and Away, In the Heart of the Sea, Inferno, How the Grinch Stole Christmas
+  g: We Feed People
+  r: Frost/Nixon, Ransom, Cinderella Man, The Missing, Splash, Eden, The Paper, Backdraft, Thirteen Lives, Parenthood, Cocoon, Night Shift, The Dilemma
+  d(last): Made in America, Alone at Dawn, Hillbilly Elegy, The Beatles: Eight Days a Week, EDtv, Gung Ho, Cotton Candy, Presidential Reunion, Jim Henson Idea Man, Pavarotti, Rebuilding Paradise, Skyward, Avedon
+
+[b-119-p3] Name a type of coffee drink  n=65 aliases=42  p:5 c:0 s:16 r:22 d:21 g:1
+  p: Latte, Cappuccino, Espresso, Americano, Mocha
+  c: 
+  s: Flat white, Macchiato, Iced coffee, Cold brew, Frappuccino, Cortado, Affogato, Irish coffee, Turkish coffee, Black coffee, Drip coffee, Cafe au lait, Red eye, Ristretto, Lungo, Doppio
+  g: Kopi luwak
+  r: Latte macchiato, Caramel macchiato, Pumpkin spice latte, Vienna coffee, Dalgona coffee, Vietnamese iced coffee, Cafe de olla, Cafe bombon, Espresso romano, Long black, Piccolo, Cafecito, Cafe con leche, Frappe, Nitro cold brew, Iced latte, Breve, Bulletproof coffee, Galao, Carajillo, Mazagran, Eiska
+  d(last): o, Bicerin, Espresso con panna, Cafe Cubano, Pour-over coffee, French press coffee, Instant coffee, Decaf, Dirty chai, French press, Gibraltar, Greek coffee, Pour over, Moka pot, Aeropress, Einspanner
+
+[b-119-p4] Name an animated TV series  n=69 aliases=36  p:5 c:0 s:17 r:23 d:23 g:1
+  p: South Park, Family Guy, Tom and Jerry, The Simpsons, Adventure Time
+  c: 
+  s: Gravity Falls, Regular Show, SpongeBob SquarePants, Steven Universe, Futurama, Rick and Morty, American Dad!, Scooby-Doo, Avatar: The Last Airbender, Kim Possible, Peppa Pig, Pokemon, Paw Patrol, Dexter's Laboratory, The Flintstones, Looney Tunes, King of the Hill
+  g: Inspector Gadget
+  r: Phineas and Ferb, Transformers, Johnny Bravo, Courage the Cowardly Dog, The Fairly OddParents, Danny Phantom, Batman: The Animated Series, Rugrats, Hey Arnold!, Beavis and Butt-Head, He-Man, Ed, Edd n Eddy, Bob's Burgers, Animaniacs, Top Cat, BoJack Horseman, Daria, Arthur, Garfield and Friends, Cod
+  d(last): m, TaleSpin, Recess, Doug, Gargoyles, Pinky Dinky Doo, Metalocalypse, Hong Kong Phooey, Harvey Birdman, DuckTales, Wacky Races, Powerpuff Girls, Bluey, Ren & Stimpy, Thundercats, Dastardly and Muttley
+
+[b-119-p5] Name a Marvel superhero  n=120 aliases=239  p:8 c:0 s:29 r:41 d:41 g:1
+  p: Iron Man, Captain America, Thor, Hulk, Black Widow, Hawkeye, Spider-Man, Black Panther
+  c: 
+  s: Scarlet Witch, Vision, Ant-Man, Wasp, Captain Marvel, Falcon, War Machine, Doctor Strange, Wolverine, Quicksilver, She-Hulk, Ms. Marvel, Winter Soldier, Luke Cage, Beast, Shang-Chi, Moon Knight, Squirrel Girl, Storm, Angel, Crystal, Bishop, Mr. Fantastic, Professor X, Nebula, Nova, Mantis, Blade, Hercules
+  g: Lockjaw
+  r: Medusa, Jean Grey, Forge, Star-Lord, Daredevil, Deadpool, Valkyrie, Gambit, Sunspot, Thing, Venom, Banshee, Human Torch, Silver Surfer, Invisible Woman, Jubilee, Punisher, Ghost Rider, Mister Fantastic, Elektra, Howard the Duck, Maria Hill, Miles Morales, Cable, Groot, Wonder Man, Jessica Jones, U.S
+  d(last): Nightcrawler, Firestar, Moondragon, Stingray, Hyperion, Spider-Gwen, Tigra, Longshot, Quasar, Doctor Druid, Jocasta, Lionheart, Firebird, Starfox, Psylocke, Henry Gyrich, Deathcry, Dazzler, Silverclaw
+
+[b-119-p6] Name a movie featuring Nicolas Cage  n=109 aliases=23  p:9 c:0 s:25 r:36 d:38 g:1
+  p: Lord of War, Face/Off, Knowing, Pig, Wild at Heart, Next, Adaptation, Con Air, National Treasure
+  c: 
+  s: The Family Man, Spider-Man: Into the Spider-Verse, World Trade Center, Ghost Rider, City of Angels, Drive Angry, Leaving Las Vegas, Raising Arizona, Ghost Rider: Spirit of Vengeance, Bringing Out the Dead, The Croods, The Weather Man, Peggy Sue Got Married, Snake Eyes, The Sorcerer's Apprentice, Snowden, Season of the Witch, It Could Happen to You, Left Behind, The Wicker Man, Red Rock West, The C
+  g: Stolen
+  r: The Rock, Matchstick Men, The Outsiders, Captain Corelli's Mandolin, Kiss of Death, Rumble Fish, Windtalkers, The Frozen Ground, Birdy, The Unbearable Weight of Massive Talent, Honeymoon in Vegas, Bad Lieutenant: Port of Call New Orleans, Longlegs, Dream Scenario, Mandy, Renfield, Fire Birds, Color 
+  d(last): utcher's Crossing, Prisoners of the Ghostland, Grand Isle, Industrial Symphony No. 1, The Death of "Superman Lives": What Happened?, Roman Polanski: Wanted and Desired, 8mm, Inconceivable, Gunslingers
+
+[b-120-p1] Name a Mexican dish  n=68 aliases=45  p:5 c:0 s:16 r:23 d:23 g:1
+  p: Taco, Chili, Burrito, Guacamole, Nachos
+  c: 
+  s: Salsa, Tamale, Ceviche, Pico de gallo, Mole, Wafer cookie, Quesadilla, Enchilada, Al pastor, Empanada, Mexican rice, Taco al pastor, Horchata, Refried beans, Chimichanga, Fajitas
+  g: Escamoles
+  r: Taco pizza, Menudo, Tostada, Churros, Tres leches cake, Pozole, Chilaquiles, Carne asada, Huevos rancheros, Torta, Barbacoa, Mexican pizza, Carnitas, Taquitos, Flan, Taquito, Birria, Cochinita pibil, Clamato, Gordita, Mole poblano, Chiles en nogada, Huarache
+  d(last): s, Elote, Tlayuda, Flautas, Aguachile, Sope, Cemita, Guajolota, Pambazo, Sopa de fideo, Quesabirria, Cahuamanta, Discada, Flauta, Mollete, Enfrijoladas, Mextlapique, Queso fundido, Sopapilla, Molletes
+
+[b-120-p2] Name a disease  n=80 aliases=199  p:7 c:0 s:18 r:27 d:27 g:1
+  p: Cancer, HIV/AIDS, Diabetes, COVID-19, Malaria, Stroke, Influenza
+  c: 
+  s: Tuberculosis, Pneumonia, Ebola, Asthma, Cholera, Epilepsy, Measles, Rabies, Smallpox, Yellow fever, Hypertension, Polio, Leukemia, Arthritis, Hepatitis, Parkinson's disease, Meningitis, Leprosy
+  g: Kuru
+  r: Anemia, Syphilis, Intellectual disability, Scarlet fever, Whooping cough, Anthrax, Multiple sclerosis, Heart disease, Hysteria, Lyme disease, Lupus, Huntington's disease, Plague, Gout, Alzheimer's disease, Bronchitis, Osteoporosis, Tetanus, Shingles, Mumps, Chickenpox, Sickle cell disease, Gonorrhea
+  d(last): hlamydia, Cystic fibrosis, Frostbite, Tonsillitis, Zika, Rickets, Sinusitis, Dwarfism, Strep throat, Hypertrophy, Crohn's disease, Sciatica, Fistula, Marburg virus, Hemophilia, Beriberi, Mononucleosis
+
+[b-120-p3] Name a type of shark  n=558 aliases=534  p:7 c:2 s:35 r:159 d:354 g:1
+  p: Great white shark, Hammerhead shark, Tiger shark, Bull shark, Whale shark, Shortfin mako shark, Nurse shark
+  c: Megalodon, Goblin shark
+  s: Lemon shark, Blue shark, Basking shark, Thresher shark, Greenland shark, Blacktip reef shark, Sand tiger shark, Wobbegong, Leopard shark, Angel shark, Cookiecutter shark, Frilled shark, Megamouth shark, Oceanic whitetip shark, Great hammerhead, Spiny dogfish, Zebra shark, Bonnethead, Porbeagle, Port Jackson shark, Bluntnose sixgill shark, Silky shark, Epaulette shark, School shark, Small-spotted c
+  g: Lantern shark
+  r: Nervous shark, Crocodile shark, Common smooth-hound, Coral catshark, Chain catshark, Mako shark, Spinner shark, Northern river shark, Graceful shark, Pocket shark, Smooth hammerhead, Galapagos shark, Dusky shark, Japanese catshark, Borneo shark, Pacific sleeper shark, Sand devil, Ganges shark, Tawny
+  d(last): rnshark, Atlantic lobefin dogfish, Manocherian's catshark, Marsha's lanternshark, Whitecheek lanternshark, Lowfin houndshark, Brazilian filetail catshark, Indonesian filetail catshark, Sevengill shark
+
+[b-120-p4] Name a sitcom  n=270 aliases=75  p:8 c:0 s:36 r:91 d:134 g:1
+  p: Friends, The Office, Seinfeld, The Big Bang Theory, How I Met Your Mother, Parks and Recreation, Modern Family, Brooklyn Nine-Nine
+  c: 
+  s: Cheers, Frasier, Full House, The Fresh Prince of Bel-Air, Everybody Loves Raymond, Two and a Half Men, I Love Lucy, Arrested Development, Curb Your Enthusiasm, It's Always Sunny in Philadelphia, The Golden Girls, Malcolm in the Middle, That '70s Show, Scrubs, New Girl, Community, 30 Rock, Abbott Elementary, Ted Lasso, Will & Grace, Married... with Children, Family Matters, Happy Days, M*A*S*H, The
+  g: What We Do in the Shadows
+  r: Yes Minister, Miranda, All in the Family, Good Luck Charlie, Mom, My Name Is Earl, 3rd Rock from the Sun, A.N.T. Farm, Porridge, The Middle, Big Time Rush, Rick and Morty, The Adventures of Jimmy Neutron, Boy Genius, What I Like About You, Mad About You, The Last Man on Earth, Spin City, Jane the Vi
+  d(last):  The Hard Times of RJ Berger, Jim Henson's Muppet Babies, Undeclared, Son of Zorn, Coop & Cami Ask the World, Peep Show, NewsRadio, Undateable, Allo Allo, The Real O'Neals, The Thundermans: Undercover
+
+[b-120-p5] Name an Agatha Christie book  n=136 aliases=44  p:11 c:0 s:30 r:45 d:49 g:1
+  p: And Then There Were None, A Murder Is Announced, The Body in the Library, Curtain, The Mystery of the Blue Train, The Big Four, The A.B.C. Murders, The Mysterious Affair at Styles, Death on the Nile, Murder on the Orient Express, The Murder of Roger Ackroyd
+  c: 
+  s: Dumb Witness, Cards on the Table, Evil Under the Sun, Death in the Clouds, Nemesis, Appointment with Death, After the Funeral, Elephants Can Remember, Murder on the Links, Sleeping Murder, Five Little Pigs, The Man in the Brown Suit, The Murder at the Vicarage, Three Act Tragedy, The Mirror Crack'd from Side to Side, The Mousetrap, Third Girl, Cat Among the Pigeons, The Hollow, The Moving Finger, 
+  g: Poirot Investigates
+  r: 4.50 from Paddington, They Do It with Mirrors, Towards Zero, One, Two, Buckle My Shoe, Peril at End House, Hercule Poirot's Christmas, Dead Man's Folly, Death Comes as the End, Endless Night, The Thirteen Problems, Sparkling Cyanide, The Pale Horse, At Bertram's Hotel, The Secret Adversary, Destinat
+  d(last): trange Jest, The Adventure of the Clapham Cook, Sing a Song of Sixpence, The Rajah's Emerald, The Mousetrap and Other Plays, Hercule Poirot and the Greenshore Folly, The Disappearance of Mr. Davenheim
+
+[b-120-p6] Name a Japanese food  n=105 aliases=70  p:7 c:0 s:24 r:36 d:37 g:1
+  p: Sushi, Ramen, Miso soup, Sashimi, Tempura, Matcha, Bento
+  c: 
+  s: Mochi, Udon, Teriyaki, Soba, Oden, Onigiri, Maki, Dango, Okonomiyaki, Takoyaki, Edamame, Natto, Japanese milk bread, Yakitori, Sukiyaki, Shabu-shabu, Tonkatsu, Inari, Honey toast, Katsu curry, Fruit sandwich, Cream stew, Yakisoba, Okinawa soba
+  g: Fugu
+  r: Donburi, Doria, Taiyaki, Wagashi, Dorayaki, Gyoza, Yakiniku, Nigiri, Unagi, Gohan, Karaage, Tamagoyaki, CHELSEA, Kaiseki, Pizza toast, Furikake, Whistle candy, Sakuma drops, Curry udon, Octopus-shaped sausages, Onsen tamago, Kagoshima ramen, Momiji manjū, Osechi, Tsukemono, Rousong, Takayama ramen, 
+  d(last):  Tanmen, Ikinaridango, Yukkuri, Gyudon, Temaki, Chirashi, Okayu, Nissin Donbei, Nambu sembei, Abekawamochi, Ume suishō, Yosenabe, Mefun, Itoko-ni, Okosama lunch, Shoyumame, Usukawa Manju, Kashiwameshi
+
+[b-120-p7] Name an American band  n=285 aliases=202  p:12 c:0 s:32 r:97 d:143 g:1
+  p: Heart, Chicago, Television, Boston, Green Day, The Doors, Tool, Kansas, The Beach Boys, Pearl Jam, Nirvana, Metallica
+  c: 
+  s: Kiss, System of a Down, 30 Seconds to Mars, R.E.M., Eagles, Guns N' Roses, My Chemical Romance, Red Hot Chili Peppers, The Carpenters, Dream Theater, Rage Against the Machine, Nine Inch Nails, The Killers, The Velvet Underground, Anthrax, Black Eyed Peas, Maroon 5, N.W.A., Alice in Chains, Fall Out Boy, Linkin Park, The Jackson 5, Jonas Brothers, Talking Heads, Bon Jovi, Slayer, Blink-182, Paramor
+  g: Built to Spill
+  r: Twenty One Pilots, Public Enemy, The White Stripes, Garbage, Backstreet Boys, Faith No More, Megadeth, Foo Fighters, Sonic Youth, The Offspring, Ramones, Grateful Dead, Fleetwood Mac, Korn, Village People, Slipknot, Jefferson Airplane, Earth, Wind & Fire, Evanescence, The Strokes, Good Charlotte, Di
+  d(last): Hatebreed, DNCE, Daron Malakian and Scars on Broadway, The Doobie Brothers, Devo, Switchfoot, Nevermore, Aventura, Shinedown, Sevendust, Mudhoney, REO Speedwagon, Sleater-Kinney, Hootie & the Blowfish
+
+[b-121-p1] Name a movie featuring Robert De Niro  n=120 aliases=39  p:10 c:0 s:27 r:40 d:42 g:1
+  p: Heat, Brazil, Once Upon a Time in America, Amsterdam, Casino, Great Expectations, New York, New York, Taxi Driver, Raging Bull, Goodfellas
+  c: 
+  s: The Mission, Meet the Parents, 1900, The Deer Hunter, This Boy's Life, Joker, Mean Streets, The Godfather Part II, Joy, The Family, Jackie Brown, Ezra, Killers of the Flower Moon, The Score, Machete, Angel Heart, Silver Linings Playbook, Analyze This, New Year's Eve, The Irishman, Stardust, The Untouchables, Men of Honor, Midnight Run, The Intern, Wag the Dog, The Fan
+  g: The Good Shepherd
+  r: Killer Elite, Hide and Seek, 15 Minutes, Marvin's Room, A Bronx Tale, Cop Land, Everybody's Fine, Ronin, Righteous Kill, Meet the Fockers, Limitless, We're No Angels, Last Vegas, Stone, Falling in Love, City by the Sea, Dirty Grandpa, Mad Dog and Glory, Analyze That, Little Fockers, Awakenings, Kill
+  d(last): traight, The Godfather Saga, Lenny Bruce: Swear to Tell the Truth, Lennon or McCartney, Sleepers, Rocky & Bullwinkle, Mr. Warmth: The Don Rickles Project, Corman's World: Exploits of a Hollywood Rebel
+
+[b-121-p2] Name a character from Star Wars  n=511 aliases=446  p:8 c:0 s:36 r:160 d:306 g:1
+  p: Luke Skywalker, Darth Vader, Han Solo, Princess Leia, Yoda, Chewbacca, Obi-Wan Kenobi, R2-D2
+  c: 
+  s: C-3PO, Anakin Skywalker, Palpatine, Kylo Ren, Rey, Boba Fett, Jabba the Hutt, Darth Maul, Padmé Amidala, Lando Calrissian, Finn, BB-8, Grogu, The Mandalorian, Mace Windu, Count Dooku, Qui-Gon Jinn, Ahsoka Tano, Jar Jar Binks, Poe Dameron, General Grievous, Admiral Ackbar, Wedge Antilles, Jango Fett, Greedo, Captain Rex, Cassian Andor, Ewok, Wicket W. Warrick, Grand Moff Tarkin, Mara Jade, Darth Ba
+  g: Figrin D'an
+  r: Ki-Adi-Mundi, Ezra Bridger, IG-11, HK-47, Cad Bane, Qi'ra, Bib Fortuna, Sabine Wren, Jaina Solo, Grand Admiral Thrawn, Ben Skywalker, Bail Organa, Maz Kanata, Quinlan Vos, Rose Tico, Supreme Leader Snoke, Tobias Beckett, Darth Sion, Cade Skywalker, Watto, Plo Koon, General Hux, Grand Inquisitor, Bos
+  d(last):  Skywalker, Dal Konur, Jori Daragon, Daric LaRone, Kitrep Soh, Jeela Brebtin, Snopel, Tiaan Jerjerrod, Etain Tur-Mukan, Suljo Warde, Carnor Jax, Atton Rand, Daegen Lok, Noa Briqualon, Xecr Nist, Almec
+
+[b-121-p3] Name a medical specialty  n=157 aliases=268  p:10 c:0 s:33 r:53 d:60 g:1
+  p: Surgery, Plastic surgery, Family planning, Infectious disease, Internal medicine, Physical therapy, Psychiatry, Pathology, Neurology, Cardiology
+  c: 
+  s: Veterinary medicine, Nuclear medicine, General surgery, Emergency medicine, Dentistry, Family medicine, Sports medicine, Oncology, Pharmacology, Cardiac surgery, Medical physics, Pediatrics, Adaptive radiation therapy, Space medicine, Military medicine, Immunology, Radiology, Speech-language pathology, Forensic medicine, Toxicology, Ophthalmology, Pain management, Medical genetics, Dermatology, Av
+  g: Aerospace medicine
+  r: Social medicine, Endocrinology, Oral medicine, Harm reduction, Hematology, Obstetrics, Palliative care, Occupational medicine, Neurosurgery, Genomics, Gastroenterology, Vascular surgery, Physical medicine and rehabilitation, Clinical chemistry, Hand surgery, Travel medicine, Orthopedics, Primary car
+  d(last): euroradiology, Neuroimmunology, Gnathology, Diabetology, Natural orifice translumenal endoscopic surgery, Orthognathic surgery, Immunopathology, Transplantology, Neuropediatrics, Neurotology, Desmurgy
+
+[b-121-p5] Name a pharaoh of ancient Egypt  n=376 aliases=324  p:8 c:0 s:36 r:127 d:204 g:1
+  p: Alexander the Great, Cleopatra, Tutankhamun, Akhenaten, Ramesses II, Nefertiti, Seti I, Hatshepsut
+  c: 
+  s: Khufu, Hor-Aha, Den, Thutmose III, Ptolemy I Soter, Ptolemy II Philadelphus, Amenhotep III, Ramesses III, Ay, Qa'a, Menes, Alexander IV of Macedon, Ramesses I, Djoser, Narmer, Scorpion II, Amenhotep I, Khafre, Caesarion, Ptolemy V Epiphanes, Ahmose I, Thutmose I, Pepi II, Arses, Ptolemy VI, Ptolemy III Euergetes, Menkaure, Thutmose II, Ptolemy IV Philopator, Amenhotep II, Cleopatra I, Ptolemy XIII
+  g: Sobekneferu
+  r: Horemheb, Ptolemy I, Ptolemy II, Ptolemy XI Alexander II, Ptolemy XIV of Egypt, Ptolemy XII, Unas, Tiye, Ptolemy X Alexander I, Amenemhat III, Teti, Amasis II, Khafra, Huni, Berenice I of Egypt, Necho II, Piye, Sneferu, Ramesses IV, Ramesses VI, Mentuhotep II, Arsinoe II, Ka, Scorpion I, Arsinoe III
+  d(last): wadjkare III, Psammetichus IV, Nebkaure Khety II, Peftjauawybast, Neferkare Cheti III., Bebnum, Sheneh, Wazad, Meryhathor, Seankhibtawy Seankhibra, Nebdjefara, Ammeris, Sedjes, Wadjenes, Nuya, Khamure
+
+[b-121-p6] Name a file format or file extension  n=174 aliases=229  p:10 c:0 s:34 r:59 d:70 g:1
+  p: Z, HTML, PDF, GIF, CSS, MP3, SQL, Text file, PNG, JPEG
+  c: 
+  s: KEY, NUMBERS, XML, LaTeX, PAGES, RAW, TeX, Dynamic-link library, Cascading Style Sheets, MIDI, LOG, Jakarta Server Pages, DOC, Batch file, AI, SVG, Document Type Definition, TIFF, JSON, Windows Registry, SH, Standard Generalized Markup Language, MARC standards, Virtual Reality Modeling Language, Comma-separated values, Dublin Core Metadata Element Set, BLEND, EPUB, Ogg, Logging, MPEG-4, ZIP, WAV, 
+  g: ARJ
+  r: ISO, Java archive, WebM, MPEG-1, Wireless Markup Language, XML User Interface Language, Tar, Exchangeable image file format, Deb, XML Schema, DjVu, Shell script, Audio Video Interleave, XSL, Portable Game Notation, TORRENT, WebAssembly, DV, Keyhole Markup Language, Web Ontology Language, EPS, WebP, 
+  d(last): , Uuencoding, APK, FASTA format, RAR, MOV, DMG, GZ, OBJ, FLV, DWG, RTF, reStructuredText, RealVideo, DLL, MKV, iCalendar, TOML, AsciiDoc, VCF, XLS, DOCX, GPX, WMV, M4A, ODT, KMZ, FBX, HEIC, XLSX, PPTX
+
+[b-121-p7] Name a Taylor Swift song  n=252 aliases=31  p:7 c:1 s:35 r:86 d:122 g:1
+  p: Shake It Off, Love Story, Blank Space, You Belong with Me, Anti-Hero, Cruel Summer, We Are Never Ever Getting Back Together
+  c: All Too Well
+  s: Bad Blood, Style, Wildest Dreams, Look What You Made Me Do, 22, Delicate, Cardigan, Lover, Willow, Our Song, Teardrops on My Guitar, Fifteen, Mine, Red, I Knew You Were Trouble, Enchanted, Fearless, Back to December, Mean, Getaway Car, Karma, Fortnight, The Fate of Ophelia, Bejeweled, August, Exile, ME!, The Man, Paper Rings, ...Ready for It?, Champagne Problems, Midnight Rain, Lavender Haze, New 
+  g: End Game
+  r: Dress, The Last Time, Everything Has Changed, The Story of Us, Change, Out of the Woods, Folklore, White Horse, Daylight, You Need to Calm Down, The 1, Maroon, Eyes Open, Tim McGraw, Should've Said No, Call It What You Want, Two Is Better Than One, Begin Again, Picture to Burn, Both of Us, Welcome t
+  d(last): her with a Smile, Dear Reader, Closure, Invisible, Afterglow, Fresh Out the Slammer, Bye Bye Baby, The Manuscript, Silent Night, Foolish One, SuperStar, Vigilante Sh*t, Thug Story, Glitch, Untouchable
+
+[b-122-p2] Name a museum or art gallery  n=146 aliases=289  p:9 c:0 s:34 r:49 d:53 g:1
+  p: British Museum, Israel Museum, Tower of London, Metropolitan Museum of Art, Forbidden City, Museum of London, Louvre, Field Museum, Museum of Modern Art
+  c: 
+  s: Auschwitz, The Temple Institute, National Gallery, Palace of Versailles, Florence Cathedral, Hagia Sophia, Egyptian Museum, Hermitage Museum, Musée d'Orsay, Rock and Roll Hall of Fame, Smithsonian Institution, Vatican Museums, Museo del Prado, American Museum of Natural History, São Paulo Museum of Art, Neuschwanstein Castle, Victoria and Albert Museum, National Gallery of Art, Guggenheim Museum B
+  g: Mutter Museum
+  r: Doge's Palace, Yad Vashem, Pergamon Museum, Russian Museum, Whitney Museum, Tokyo National Museum, Saint Isaac's Cathedral, Brooklyn Museum, Buchenwald concentration camp, Science Museum, Museum of Philistine Culture, Château de Montsoreau-Museum of Contemporary Art, National Museum of China, Castel
+  d(last): ton, Ashmolean, Powerhouse Museum, Mori Art Museum, Moderna Museet, Ateneum, Courtauld Gallery, Kiasma, Exploratorium, Stedelijk Museum, Thyssen-Bornemisza, Museo Nacional de Antropologia, Zeitz MOCAA
+
+[b-122-p3] Name a movie featuring Brad Pitt  n=63 aliases=14  p:5 c:0 s:15 r:20 d:22 g:1
+  p: Fight Club, Once Upon a Time in Hollywood, Troy, World War Z, Se7en
+  c: 
+  s: Babylon, Meet Joe Black, Ocean's Eleven, The Tree of Life, 12 Monkeys, Ocean's Twelve, Burn After Reading, Inglourious Basterds, Deadpool 2, True Romance, Legends of the Fall, Thelma & Louise, Spy Game, The Lost City, Ocean's Thirteen
+  g: Killing Them Softly
+  r: The Devil's Own, Being John Malkovich, Seven Years in Tibet, The Mexican, War Machine, Cool World, 12 Years a Slave, Megamind, The Counselor, The Assassination of Jesse James by the Coward Robert Ford, Interview with the Vampire, Heart of the Beast, Bullet Train, The Favor, Allied, Mr. & Mrs. Smith,
+  d(last): ious Case of Benjamin Button, A River Runs Through It, Snatch, Ad Astra, Abby Singer, If God Is Willing and Da Creek Don't Rise, Hunk, Two-Fisted Tales, Sleepers, A Stoning in Fulham County, Moneyball
+
+[b-122-p5] Name a whale, dolphin or porpoise  n=126 aliases=226  p:7 c:1 s:29 r:43 d:45 g:1
+  p: Blue whale, Orca, Humpback whale, Bottlenose dolphin, Sperm whale, Beluga whale, Gray whale
+  c: Narwhal
+  s: Minke whale, Fin whale, Right whale, Bowhead whale, Pilot whale, Harbour porpoise, Vaquita, Amazon river dolphin, Short-beaked Common Dolphin, Spinner dolphin, Risso's Dolphin, Dusky dolphin, Hector's dolphin, Irrawaddy dolphin, False killer whale, Cuvier's Beaked Whale, Sei whale, Bryde's Whale, Dall's porpoise, Common dolphin, White-beaked dolphin, Southern right whale, North Atlantic right whal
+  g: Baiji
+  r: Common bottlenose dolphin, Rough-toothed dolphin, True's beaked whale, Atlantic spotted dolphin, Long-beaked common dolphin, Pygmy right whale, Right whale dolphin, Pacific white-sided dolphin, Dwarf sperm whale, Melon-headed whale, Gray's beaked whale, La Plata dolphin, Beaked whale, Northern right
+  d(last):  beaked whale, Attockicetus, Akishima whale, Tamanend's bottlenose dolphin, Arktocara, Ancalecetus, Australodelphis, Isthminia, Diaphorocetus, Balaenoptera bertae, Placoziphius, Sulakocetus, Albicetus
+
+[b-122-p6] Name a fabric or textile  n=364 aliases=472  p:9 c:0 s:35 r:124 d:195 g:1
+  p: Jersey, Felt, Cotton, Leather, Silk, Wool, Canvas, Lace, Linen
+  c: 
+  s: Velvet, Artificial leather, Nylon, Denim, Hemp, Net, Terry cloth, Tapestry, Satin, Woven fabric, Bedding, Cushion, Front curtain, Floor cleaning cloth, Polyester, Lamé, Napkin, Service ribbon, Plush, Tweed, Pink ribbon, Airbag, Candle wick, Electric blanket, Tartan, Oxford, Space blanket, Flannel, Sleeping pad, Baby sling, E-textile, Spandex, Rayon, Quilt, Fleece
+  g: Dimity
+  r: Atlas, Jute, Bed base, Gore-Tex, Merino, Kevlar, Suede, Tablecloth, Papal tiara, Duvet, Wild silk, Gauze, Window screen, Air mattress, Mitre, Batik, Calico, Muslin, Acrylic, Brocade, Climbing rope, Pile, Sea silk, Yarn bombing, Neoprene, Bamboo fabric, Chiffon, Bolster, Serge, Damask, Tarpaulin, Fut
+  d(last): Barathea, Cloqué, Palampore, Dupioni, Hedebo embroidery, Kattun, Marquisette, Crimplene, Mantum, Geringsing, Calamanco, Ryijy, Khayamiya, Nakshi kantha, Echigo-jofu, Batik kawung, Hypocephalus, Sendal
+
+[b-122-p7] Name a famous soccer player  n=226 aliases=419  p:10 c:0 s:34 r:77 d:104 g:1
+  p: Lionel Messi, Socrates, Neymar, David Beckham, Ronaldo, Cristiano Ronaldo, Alex Ferguson, José Mourinho, Pelé, Diego Maradona
+  c: 
+  s: Luis Suárez, Wayne Rooney, Harry Kane, Mohamed Salah, Thierry Henry, Frank Lampard, Zlatan Ibrahimović, Robert Lewandowski, Steven Gerrard, Karim Benzema, Johan Cruyff, Zinedine Zidane, Ronaldinho, Mesut Özil, Luka Modrić, Francesco Totti, Thomas Müller, Andrés Iniesta, Eden Hazard, Gareth Bale, James Rodríguez, Manuel Neuer, Pep Guardiola, Kaká, Robin van Persie, Fernando Torres, Paul Pogba, Xavi
+  g: Ada Hegerberg
+  r: Mario Balotelli, Sergio Ramos, Iker Casillas, Gerard Piqué, Kevin De Bruyne, Miroslav Klose, Sergio Agüero, Alfredo Di Stéfano, Didier Drogba, Eusébio, David Villa, Olivier Giroud, Samuel Eto'o, Carlo Ancelotti, Ángel Di María, Gerd Müller, Jürgen Klopp, Ryan Giggs, George Weah, Lamine Yamal, Arjen 
+  d(last): Ronaldo Nazario, Pedri, Frank Rijkaard, David Trezeguet, Klaas-Jan Huntelaar, Mario Kempes, Abby Wambach, Gheorghe Hagi, Gabriel Batistuta, Franco Baresi, Oleg Blokhin, Alexia Putellas, Aitana Bonmati
+
+[b-123-p1] Name a movie directed by the Coen brothers  n=25 aliases=2  p:2 c:0 s:6 r:8 d:8 g:1
+  p: No Country for Old Men, Fargo
+  c: 
+  s: Burn After Reading, O Brother, Where Art Thou?, True Grit, The Big Lebowski, Miller's Crossing, A Serious Man
+  g: Suburbicon
+  r: Blood Simple, Raising Arizona, Barton Fink, Hail, Caesar!, The Man Who Wasn't There, Inside Llewyn Davis, The Tragedy of Macbeth, Intolerable Cruelty
+  d(last): Paris, je t'aime, The Hudsucker Proxy, To Each His Own Cinema, Honey Don't!, The Ladykillers, The Ballad of Buster Scruggs, Drive-Away Dolls, Crimewave
+
+[b-123-p2] Name a dinosaur or prehistoric reptile  n=1895 aliases=64  p:9 c:1 s:35 r:158 d:1691 g:1
+  p: Tyrannosaurus, Triceratops, Velociraptor, Stegosaurus, Brachiosaurus, Spinosaurus, Diplodocus, Brontosaurus, Tyrannosaurus rex
+  c: Parasaurolophus
+  s: Ankylosaurus, Allosaurus, Iguanodon, Pachycephalosaurus, Apatosaurus, Dilophosaurus, Carnotaurus, Giganotosaurus, Argentinosaurus, Gallimimus, Compsognathus, Deinonychus, Utahraptor, Therizinosaurus, Oviraptor, Protoceratops, Styracosaurus, Maiasaura, Edmontosaurus, Baryonyx, Microraptor, Archaeopteryx, Megalosaurus, Coelophysis, Plateosaurus, Mamenchisaurus, Troodon, Dimetrodon, Plesiosaur, Alber
+  g: Nigersaurus
+  r: Pachyrhinosaurus, Deinocheirus, Gastonia, Majungasaurus, Yi, Mahakala, Drinker, Pterodactyl, Saturnalia, Talos, Avalonia, Ingenia, Banji, Khaan, Zuul, Proa, Smok, Moros, Shri, Tawa, Beg, Thanos, Haya, Ceratosaurus, Eoraptor, Acrocanthosaurus, Massospondylus, Tarbosaurus, Abelisaurus, Euoplocephalus,
+  d(last): endusaurus, Galtonia, Itaguyra, Leptorhynchos, Ornithomerus, Palaeosauriscus, Parrosaurus, Polyodontosaurus, Siamodracon, Unicerosaurus, Dasygnathoides, Dasygnathus, Picrodon, Rewasaurus, Sibirosaurus
+
+[b-123-p3] Name a unit of measurement  n=614 aliases=942  p:10 c:0 s:35 r:158 d:410 g:1
+  p: Year, Day, Week, Second, Hand, Month, Light-year, Hour, Kilogram, Meter
+  c: 
+  s: Century, Minute, Foot, Bit, Percent, Mile, Inch, Stone, Degree, Chain, Won, Speed of light in vacuum, Pi, Bar, Metre, Yard, Newton, Pound sterling, Sphere, Drop, Pound, Yen, Solar mass, Henry, Millennium, Gram, Digit, Acre, Watt, Are, Litre, Square metre, Mole, Astronomical unit, Brazilian real
+  g: Barn
+  r: Period, Kelvin, North Korean won, Volt, Gray, Calorie, Standard atmosphere, Kilometre, Small calorie, Celsius, Square kilometre, Pixel, Degree Celsius, Gill, Knot, Ounce, Rand, Cent, Hectare, Passenger, Pascal, Fahrenheit, Tonne, Egyptian pound, Degree Fahrenheit, Tesla, Tropical year, Byte, Dalton,
+  d(last): cuadorian centavo coins, Terametre, Spintria, Yottametre, Tremissis, Hectolitre, Milliradian, Spesmilo, Yoctometre, Mithqal, Voiceverse NFT plagiarism scandal, Montenegrin perper, Decilitre, Megatonne
+
+[b-123-p4] Name a soccer club  n=746 aliases=1973  p:10 c:0 s:35 r:158 d:542 g:1
+  p: Liverpool, Barcelona, Manchester United F.C., Liverpool F.C., Manchester City F.C., Arsenal F.C., Lyon, Monaco, Manchester United, Real Madrid
+  c: 
+  s: Hamburg, AC Milan, Valencia, Inter Milan, Southampton, Porto, Newcastle United F.C., AS Roma, Marseille, Brighton, Juventus FC, Bologna, Leicester City F.C., FC Bayern Munich, Everton F.C., Athletic Club, Aston Villa F.C., West Ham United F.C., AFC Ajax, Leeds United F.C., Paris Saint-Germain FC, Valencia CF, Crystal Palace F.C., Palermo F.C., FC Porto, Atlético Madrid, Lazio, São Paulo FC, Bourne
+  g: Orlando Pirates
+  r: Bologna F.C. 1909, Borussia Dortmund, AS Monaco FC, S.L. Benfica, Galatasaray S.K., Sevilla FC, Sporting CP, SS Lazio, Fulham F.C., Real Madrid Club de Fútbol, Sunderland A.F.C., Birmingham City F.C., Athletic Bilbao, Nottingham Forest F.C., Rangers, Swansea City A.F.C., Schalke 04, Crystal Palace, 
+  d(last): aragandy, OFK Bačka, Portimonense S.C., Danubio F.C., Athlitiki Enosi Larissa F.C., FK Jablonec, Knattspyrnufélagið Víkingur, Xerez C.D., NK Slaven Belupo, FK Sutjeska Nikšić, FC Tobol, Vejle Boldklub
+
+[b-123-p5] Name a city in Germany  n=2028 aliases=457  p:8 c:0 s:36 r:160 d:1823 g:1
+  p: Berlin, Munich, Hamburg, Frankfurt, Cologne, Hanover, Dresden, Dortmund
+  c: 
+  s: Leipzig, Stuttgart, Bonn, Heidelberg, Bremen, Nuremberg, Brunswick, Potsdam, Münster, Weimar, Kiel, Trier, Mainz, Essen, Worms, Baden-Baden, Augsburg, Karlsruhe, Düsseldorf, Mannheim, Jena, Aachen, Constance, Wiesbaden, Ulm, Darmstadt, Wolfsburg, Leverkusen, Hagen, Hamm, Magdeburg, Frankfurt (Oder), Erfurt, Kassel, Regensburg, Oldenburg
+  g: Rothenburg
+  r: Duisburg, Bielefeld, Bamberg, Marburg, Bochum, Rostock, Hof, Bayreuth, Erlangen, Offenbach am Main, Wuppertal, Chemnitz, Dachau, Brandenburg an der Havel, Herne, Paderborn, Coburg, Koblenz, Witten, Fürth, Oberhausen, Schwerin, Ingolstadt, Bad Ems, Lübeck, Gera, Gotha, Gelsenkirchen, Hamelin, Hildesh
+  d(last): ildemann, Oberharz am Brocken, Südliches Anhalt, Beerfelden, Neugersdorf, Raguhn-Jeßnitz, Dornburg-Camburg, Wettin-Löbejün, Geestland, Mühltroff, Zahna, Zahna-Elster, Belgern-Schildau, Pausa-Mühltroff
+
+[b-123-p6] Name a sauce, dressing or condiment  n=249 aliases=208  p:8 c:1 s:35 r:84 d:120 g:1
+  p: Ketchup, Mayonnaise, Barbecue sauce, Soy sauce, Mustard, Hot sauce, Ranch dressing, Salsa
+  c: Worcestershire sauce
+  s: Gravy, Tomato sauce, Pesto, Alfredo sauce, Hollandaise sauce, Béchamel, Sriracha, Tabasco sauce, Teriyaki sauce, Tartar sauce, Marinara sauce, Buffalo sauce, Sweet chili sauce, Hoisin sauce, Fish sauce, Oyster sauce, Tzatziki, Chimichurri, Aioli, Guacamole, Cranberry sauce, Apple sauce, Bolognese sauce, Thousand Island dressing, Cocktail sauce, Béarnaise sauce, Mint sauce, Brown sauce, Peri-peri, 
+  g: Garum
+  r: Chutney, Sweet and sour sauce, Chili sauce, Banana ketchup, Pinđur, Bread sauce, Tabasco, Ghee, HP Sauce, Relish, Fruit butter, Chili oil, Carbonara, Russian dressing, Suprême sauce, Sauce Robert, Vinaigrette, Pico de gallo, Italian dressing, Mushroom sauce, Cumberland sauce, Coffee sauce, Sambal, H
+  d(last): , Sauce Périgueux, Sauce poivrade, Ezme, Pilpelchuma, Xató, Joppie sauce, Ajoarriero, Sukalki, Pissalat, Almodrote, Derssa, Shottsuru, Eromba, Mast o khiar, Nam phrik num, Bostongurka, Haydari, Pipián
+
+[b-124-p1] Name a kitchen utensil or appliance  n=368 aliases=337  p:9 c:0 s:35 r:125 d:198 g:1
+  p: Plate, Knife, Bowl, Washing machine, Cutting board, Fork, Oven, Lighter, Spoon
+  c: 
+  s: Rolling pin, Air conditioning, Microwave, Kitchen knife, Sewing machine, Bread machine, Stove, Refrigerator, Kitchen hood, Hair iron, Can opener, Microwave oven, Garlic press, Food processor, Coffee filter, Fire blanket, Cake pan, Plastic wrap, Kettle, Ice pick, Sheet pan, Barbecue, Cheese knife, Bottle opener, Butter knife, Bread knife, Hair dryer, Induction cooking, Funnel, Field kitchen, Frying
+  g: Spurtle
+  r: Clothes dryer, Mixer, Mixing bowl, Pizza cutter, Dutch oven, Garbage disposal unit, Thermometer, Food mill, Home appliance, Pressure cooker, Chef's knife, Pie dish, Toaster, Dishwasher, Aluminium foil, Barbecue grill, Peel, Domestic robot, Ceramic knife, Portable stove, Sieve, Fish slice, Teaspoon, 
+  d(last): er, Microplane, Lusikkahaarukka, Cignus, Broaster Company, Daunglan, FoldiMate, Karuwa, Anban, Charbroiler, Chocolatiere, DOMELRE, Dunaverney flesh-hook, Krampouz, Susceptor, Tescoma, Toleware, Zyliss
+
+[b-124-p2] Name a famous architect  n=180 aliases=642  p:10 c:0 s:34 r:61 d:74 g:1
+  p: Thomas Jefferson, Frank Lloyd Wright, Michelangelo, Raphael, El Greco, Le Corbusier, Gustave Eiffel, I. M. Pei, Zaha Hadid, Antoni Gaudí
+  c: 
+  s: Robert Hooke, Christopher Wren, Giotto, Philip Johnson, Norman Foster, Oscar Niemeyer, Vitruvius, Giorgio Vasari, Louis Sullivan, Frank Gehry, Leon Battista Alberti, Buckminster Fuller, Walter Gropius, Renzo Piano, Gian Lorenzo Bernini, Alvar Aalto, Andrea Palladio, Adolf Loos, Ludwig Mies van der Rohe, Imhotep, Otto Wagner, Mimar Sinan, Richard Meier, Santiago Calatrava, Inigo Jones, André Le Nôt
+  g: Hundertwasser
+  r: Robert Adam, Adolfo Pérez Esquivel, Kenzō Tange, Rem Koolhaas, Robert Venturi, Eugène Viollet-le-Duc, Karl Friedrich Schinkel, Isambard Kingdom Brunel, Francesco Borromini, Frei Otto, Louis Kahn, Jean Nouvel, Walter Burley Griffin, Theo van Doesburg, Giulio Romano, Tadao Ando, Henry van de Velde, Do
+  d(last):  Amenhotep, son of Hapu, Sverre Fehn, Lina Bo Bardi, Geoffrey Bawa, Kengo Kuma, Bjarke Ingels, Hassan Fathy, Leo von Klenze, Balkrishna Doshi, Thomas Heatherwick, Gae Aulenti, Diller Scofidio + Renfro
+
+[b-124-p3] Name a city in Italy  n=7685 aliases=968  p:8 c:0 s:36 r:160 d:7480 g:1
+  p: Rome, Milan, Florence, Venice, Naples, Syracuse, Turin, Bologna
+  c: 
+  s: Genoa, Pisa, Verona, Palermo, Como, Latina, Parma, Pompeii, Siena, Catania, Bari, Messina, Trieste, Ferrara, Padua, Massa, L'Aquila, Porto Torres, Perugia, Ravenna, Monza, Vinci, Lucca, Alba, Assisi, Modena, Mantua, Lodi, Salerno, Tivoli, Cagliari, Marino, Bra, Brescia, Sorrento, Monte Sant'Angelo
+  g: Alberobello
+  r: Ancona, Treviso, Gallipoli, Iglesias, Amalfi, Rimini, Torre del Greco, Rho, Bergamo, Pavia, Sora, Ales, Vicenza, Augusta, Nola, Carrara, Reggio Emilia, Cremona, Villa Verde, Reggio Calabria, Vittoria, Marsala, Corleone, Livorno, Capua, Prato, Gaeta, Trento, Urbino, Mara, Arezzo, Taranto, Udine, Crem
+  d(last): ieve Delmona, Bonemerse, Villorba, Arsiero, Lurate Caccivio, Lurago Marinone, Vertemate con Minoprio, Rovello Porro, Eupilio, Mozzate, Sammichele di Bari, Cirigliano, Gorgoglione, Saracena, Villapiana
+
+[b-124-p4] Name a soup  n=448 aliases=372  p:8 c:1 s:35 r:151 d:252 g:1
+  p: Chicken noodle soup, Tomato soup, Minestrone, Clam chowder, French onion soup, Chicken soup, Miso soup, Ramen
+  c: Gazpacho
+  s: Pho, Borscht, Lentil soup, Split pea soup, Mushroom soup, Potato soup, Butternut squash soup, Vegetable soup, Beef stew, Gumbo, Chili, Tom yum, Hot and sour soup, Egg drop soup, Wonton soup, Bisque, Lobster bisque, Matzo ball soup, Mulligatawny, Bouillabaisse, Goulash, Pozole, Laksa, Cock-a-leekie, Leek and potato soup, Avgolemono, Tortilla soup, Menudo, Callaloo, Caldo verde, Cream of mushroom so
+  g: Okroshka
+  r: Shark Fin Soup, Cabbage soup, Pumpkin soup, Carrot soup, Turtle soup, Sour rye soup, Instant soup, Peanut soup, Rose hip soup, Fisherman's soup, Noodle soup, Pot-au-feu, Oden, Chowder, Sorrel soup, Palm nut soup, Bread soup, Garlic soup, Sour cherry soup, Tom kha kai, Cream of asparagus soup, Nettle
+  d(last): lo, Potée bourguignonne, Kiszczonka, Porra antequerana, Psarosoupa, Sungeoguk, Gopchang jeongol, Wintermelon soup, Borscht with uszka, Brenebon, Kapurung, Molagoottal, Suiton, Nilaga, Ofe Ujuju, Okoho
+
+[b-124-p5] Name a famous basketball player  n=90 aliases=247  p:6 c:0 s:22 r:31 d:30 g:1
+  p: Michael Jordan, Magic Johnson, LeBron James, Larry Bird, Kobe Bryant, Bill Russell
+  c: 
+  s: Stephen Curry, Tim Duncan, Kevin Durant, Kareem Abdul-Jabbar, Charles Barkley, Wilt Chamberlain, Shaquille O'Neal, Manny Pacquiao, Chris Paul, Yao Ming, Karl Malone, Tony Parker, Dennis Rodman, Jerry West, Derrick Rose, Allen Iverson, Dirk Nowitzki, Russell Westbrook, Dwyane Wade, Giannis Antetokounmpo, Hakeem Olajuwon, James Naismith
+  g: Muggsy Bogues
+  r: Kyrie Irving, James Harden, Steve Nash, Ray Allen, Anthony Davis, Luka Dončić, Kevin Garnett, Paul Pierce, Dražen Petrović, Pau Gasol, Carmelo Anthony, John Stockton, David Robinson, Blake Griffin, Scottie Pippen, Reggie Miller, Oscar Robertson, Phil Jackson, Kawhi Leonard, Julius Erving, Arvydas Sa
+  d(last): d, Anthony Edwards, Maya Moore, Zion Williamson, Candace Parker, Clyde Drexler, Cheryl Miller, Pete Maravich, Ja Morant, Victor Wembanyama, Diana Taurasi, Becky Hammon, Breanna Stewart, Sheryl Swoopes
+
+[b-124-p6] Name a type of vehicle  n=1098 aliases=1875  p:8 c:0 s:36 r:160 d:893 g:1
+  p: Car, Train, Ship, Bus, Boat, Tank, Aircraft, Truck
+  c: 
+  s: Electric car, Van, Rocket, Fire engine, Helicopter, Taxi, Fighter aircraft, Ship of the line, Missile, Aircraft carrier, Motorcycle, Electric vehicle, Bicycle, Paper plane, Artificial satellite, Ambulance, Military aircraft, Communications satellite, Ferry, Ground attack aircraft, Airplane, Railroad car, Tiger I, Space Launch System, Cruise ship, Sports car, Cargo ship, Space probe, Dragon, Motor 
+  g: Sinclair C5
+  r: Bomber, Submarine, Tiger II, Progress, Hospital ship, Tractor, Tiger, Travel trailer, Cruise missile, Space debris, Balloon, Trailer, Roll-on/roll-off ship, Mini, Hybrid vehicle, School bus, Junk, Container ship, Yacht, Spacecraft, Ford Focus, Wheelchair, Ground-effect vehicle, U-boat, Heavy equipme
+  d(last): s-Benz Citan, Lancia Dedra, Daihatsu Terios, Renault Kadjar, SCMaglev, Wirbelwind, Ostwind, Udaloy-class destroyer, Siemens Desiro, Lamborghini Islero, Renault Koleos, Lamborghini Estoque, Quinquereme
+
+[b-124-p7] Name an NFL quarterback  n=145 aliases=321  p:9 c:0 s:33 r:49 d:53 g:1
+  p: Tom Brady, Joe Montana, Aaron Rodgers, Peyton Manning, Russell Wilson, Steve Young, Kurt Warner, Eli Manning, Patrick Mahomes
+  c: 
+  s: Jack Kemp, Dan Marino, Colin Kaepernick, Alex Smith, Matt Ryan, Josh Allen, Terry Bradshaw, Philip Rivers, Andrew Luck, Cam Newton, Brett Favre, Lamar Jackson, Drew Brees, Tony Romo, Tim Tebow, Sam Bradford, John Elway, Johnny Unitas, Ben Roethlisberger, Michael Vick, Joe Burrow, Robert Griffin III, Matthew Stafford, Trevor Lawrence, Joe Namath, Troy Aikman, Ryan Fitzpatrick, Ira Davenport, Jared 
+  g: Brock Purdy
+  r: Joe Flacco, Baker Mayfield, Paul Brown, Andy Dalton, Nick Foles, Daniel Jones, Doug Williams, Jalen Hurts, Sammy Baugh, Vince Young, Mark Sanchez, Dak Prescott, Ryan Tannehill, Jim Harbaugh, Carson Palmer, Carson Wentz, Otto Graham, Steve McNair, Jim Kelly, Jay Cutler, Jimmy Garoppolo, Sean Payton, 
+  d(last):  JaMarcus Russell, Jacoby Brissett, Trent Dilfer, Rich Gannon, C. J. Beathard, Nile Kinnick, Bob Griese, Sonny Jurgensen, Taylor Heinicke, Bobby Layne, Tarvaris Jackson, Scott Zolak, Norm Van Brocklin
+
+[b-125-p1] Name a fast food or restaurant chain  n=175 aliases=176  p:8 c:0 s:35 r:60 d:71 g:1
+  p: McDonald's, Burger King, KFC, Wendy's, Taco Bell, Subway, Chick-fil-A, Pizza Hut
+  c: 
+  s: Domino's, Popeyes, Five Guys, In-N-Out Burger, Chipotle, Arby's, Sonic Drive-In, Jack in the Box, Dairy Queen, Panda Express, Shake Shack, Whataburger, Carl's Jr., Hardee's, White Castle, Little Caesars, Papa John's, Dunkin', Starbucks, Tim Hortons, Culver's, Wingstop, Raising Cane's, Nando's, Greggs, Del Taco, Long John Silver's, A&W, Jollibee, Zaxby's, Bojangles, Church's Texas Chicken, Checkers
+  g: Krystal
+  r: Freddy's, Hungry Jack's, Costa, Quick, Cold Stone, Church's Chicken, Jersey Mike's, Pizza Express, Bob Evans, Captain D's, Jimmy John's, Sonic, Nathan's Famous, Buffalo Wild Wings, Cook Out, MOS Burger, Johnny Rockets, Baskin-Robbins, Harvey's, Denny's, Waffle House, Max Burgers, Hooters, Orange Jul
+  d(last): es, TacoTime, Mie Gacoan, Herfy, Pizzabakeren, Eggslut, Pasibus, Goralı, Gindaco, Mostaza, BurgerIM, BurgerFuel, Bageterie Boulevard, Puzata Hata, Restoran Sederhana, Richeese Factory, Friends & Brgrs
+
+[b-125-p2] Name a toy or children's game  n=399 aliases=570  p:11 c:0 s:33 r:136 d:218 g:1
+  p: Ball, Top, Operation, Association football ball, Paper plane, Yo-yo, Doll, Basketball, Lego, Teddy bear, Barbie
+  c: 
+  s: Spinning top, Marble, Water gun, Puzzle, Simon, Action figure, Baseball, Hot Wheels, Wii, Snow globe, Beach ball, Flip book, Kite, G.I. Joe, Wii U, Cock ring, Puppet, Butt plug, Stuffed toy, Rubber duck, Cricket ball, Plasma globe, Transformers, Odyssey, Stress ball, Sex machine, Dildo, Artificial vagina, Football, Jack-in-the-box, Care Bears, My Little Pony, Coloring book
+  g: Thaumatrope
+  r: Toy balloon, Medicine ball, Model car, Prince Rupert's Drop, Volleyball, Newton's cradle, Radio-controlled car, Pokémon Mini, Mr. Potato Head, Magic 8 Ball, Lava lamp, Scarecrow, Ben Wa balls, Sex robot, Wooden blocks, Vibrator, Drinking bird, Neo Geo, Mannequin, Frisbee, Exercise ball, Rocking hors
+  d(last):  TurboDuo, Umaellah, 1chipMSX, Noshi, Filimonovo toys, Beigoma, Adidas Uniforia, Hatchimals, Minimig, Zemmix, Philips Videopac+ G7400, Telejogo II, Uzebox, Cybiko, Telejogo, Yavoriv toy, Squishmallows
+
+[b-125-p3] Name a chemical compound or substance  n=61 aliases=159  p:4 c:0 s:15 r:21 d:20 g:1
+  p: Water, Sugar, Salt, Carbon dioxide
+  c: 
+  s: Glucose, Vinegar, Methane, Ethanol, Cholesterol, Insulin, Limestone, Nicotine, Dynamite, Baking soda, Ammonia, Caffeine, Aspirin, Ozone, Carbon monoxide
+  g: Dihydrogen monoxide
+  r: Starch, Penicillin, Adrenaline, Dopamine, Silica, Cellulose, TNT, Nitric acid, Hemoglobin, Nylon, Sulfuric acid, Gypsum, Methanol, PVC, Benzene, Serotonin, Propane, Bleach, Chlorophyll, Hydrogen peroxide, Urea
+  d(last): rmaldehyde, Hydrochloric acid, Acetone, Polyethylene, Lactic acid, Citric acid, Butane, Nitroglycerin, Teflon, Chloroform, Glycerol, Sarin, Kevlar, Keratin, Lye, Arsenic trioxide, Ricin, Ascorbic acid
+
+[b-125-p4] Name a technology company  n=122 aliases=197  p:9 c:0 s:29 r:40 d:43 g:1
+  p: Apple, Google, Apple Inc., Microsoft, Netflix, Nintendo, Samsung, Sony, Amazon
+  c: 
+  s: Yahoo, IBM, Intel, ARM, Nokia, Spotify, PayPal, Twitter, Reddit, Meta Platforms, LinkedIn, Huawei, Adobe, Dell, Nvidia, Xiaomi, Electronic Arts, AMD, Discord, Uber, Alphabet Inc., GitHub, Motorola, Red Hat, Hewlett-Packard, Pinterest, OpenAI, Valve, Toshiba
+  g: Theranos
+  r: Oracle, Cisco, SAP, Epic Games, OCLC, Inc., Rockstar Games, Bell Labs, BlackBerry, DeepSeek, Tesla, Sun Microsystems, Ubisoft, Baidu, Yandex, Tencent, Activision, Qualcomm, Airbnb, NeXT, Xerox, Meta, Anthropic, AOL, NEC, Lotus, Canonical Ltd., MySpace, Digital Equipment Corporation, TSMC, Atari, Dro
+  d(last): ation, TCL Technology, Shopify, Slack, Cray, Dell EMC, Hewlett Packard Enterprise, Commodore, Wang Laboratories, ESET, Stripe, Figma, Citrix Systems, Similarweb, Mojang, Atlassian, WordPerfect, Twilio
+
+[b-125-p6] Name a spirit or liqueur  n=317 aliases=136  p:9 c:0 s:35 r:108 d:164 g:1
+  p: Sake, Vodka, Liquor, Whisky, Rum, Gin, Brandy, Tequila, Whiskey
+  c: 
+  s: Irish whiskey, Bourbon whiskey, Fortified wine, Triple sec, Cognac, Liqueur, Madeira wine, Bourbon, Moonshine, Absinthe, Muscat, Irish cream, Tennessee whiskey, Vermouth, Aviation, Singapore sling, Malibu, Grog, Rusty nail, Bitters, Rye whiskey, Bacardi, Corn whiskey, Scotch, Casino, Arak, Soju, Tia Maria, Godfather, Tequila, Jalisco, Bénédictine, Malaga, Baileys Irish Cream, Snaps, Grain whisky
+  g: Zubrowka
+  r: Kirsch, Grasshopper, Grappa, Campari, Blended whiskey, Calvados, Sheridan's, Marsala wine, Eau de vie, Riga Black Balsam, Chartreuse, Mezcal, Armagnac, Pisco, Yellow bird, Midori, Schnapps, Ouzo, Gin Craze, Amaretto, Sambuca, Ginger wine, Lao-Lao, Agave Landscape and Ancient Industrial Facilities of
+  d(last): llery, Baudoinia, Bierlikör, Cacique Guaro, Cantueso, Damassine, Guignolet, Hierbas, Kleiner Feigling, Komovica, Nocello, Plantiac, Raicilla, Sombai, Steinhäger, Xinghuacun Fenjiu, Xtabentún, Zmeurată
+
+[b-125-p7] Name a TV drama series  n=308 aliases=161  p:11 c:0 s:34 r:103 d:159 g:1
+  p: House, Lost, Doctor Who, Rome, Breaking Bad, Castle, Prison Break, 24, Game of Thrones, The Wire, The Sopranos
+  c: 
+  s: The Walking Dead, The Last of Us, The X-Files, Stranger Things, Black Mirror, Heroes, Vikings, Homeland, House of the Dragon, Criminal Minds, The Crown, Supernatural, Scandal, Grey's Anatomy, True Blood, The Flash, Once Upon a Time, Mad Men, Squid Game, 13 Reasons Why, Sherlock, Arrow, Bones, The O.C., Firefly, Dark, Dexter, Twin Peaks, The Vampire Diaries, The Bear, Chernobyl, Money Heist, Gossip
+  g: Utopia
+  r: Mr. Robot, Star Trek: The Next Generation, Guardian: The Lonely and Great God, Start-Up, The West Wing, Law & Order, Better Call Saul, Person of Interest, True Detective, My Love from the Star, Fringe, Agents of S.H.I.E.L.D., Descendants of the Sun, CSI: Crime Scene Investigation, Teen Wolf, Lie to 
+  d(last): agger, The Diplomat, The OA, Preacher, Queer as Folk, Feud, Mighty Morphin Power Rangers, Succession, Covert Affairs, Playful Kiss, Continuum, Dune: Prophecy, Pinocchio, Severance, Heartstrings, Fauda
+
+[b-126-p1] Name a character from The Lord of the Rings or The Hobbit  n=268 aliases=118  p:8 c:0 s:36 r:90 d:133 g:1
+  p: Gandalf, Sauron, Gollum, Aragorn, Bilbo Baggins, Frodo Baggins, Legolas, Smaug
+  c: 
+  s: Nori, Saruman, Galadriel, Gimli, Pippin Took, Arwen, Elrond, Boromir, Bill the Pony, Valar, Morgoth, Faramir, Samwise Gamgee, Balrog, Isildur, Nazgûl, Thorin Oakenshield, Bard the Bowman, Éowyn, Thranduil, Ori, Théoden, Denethor, Tom Bombadil, Radagast, Balin, Barrow-wight, Watcher in the Water, Éomer, Treebeard, Dori, Old Man Willow, Pippin, Merry Brandybuck, Witch-king of Angmar, Rosie Cotton
+  g: Grima
+  r: Beren, Celeborn, Elendil, Gil-galad, Gríma Wormtongue, Beorn, Glorfindel, Tauriel, Thingol, Melian, Shelob, Celebrimbor, Kili, Fëanor, Ungoliant, Fingolfin, Warg, Húrin, Óin, Bolg, Finwë and Míriel, Eärendil and Elwing, Dwalin, Túrin Turambar, Fili, Glaurung, Shadowfax, Lúthien and Beren, Tuor and I
+  d(last): Boffin, Thráin I, Longo Baggins, Frerin, Hildifons Took, Blanco, Edrahil, Minto Burrows, Lindo, Southerners, Sancho Proudfoot, Hob Hayward, Aranwë, Bilbo Gardner, J.R. Titmass, Holfast Gardner, Hendor
+
+[b-126-p2] Name a female singer  n=178 aliases=413  p:10 c:0 s:34 r:61 d:72 g:1
+  p: Taylor Swift, Madonna, Lady Gaga, Rihanna, Lana Del Rey, Jennifer Lopez, Shakira, Judy Garland, Adele, Beyonce
+  c: 
+  s: Pink, Selena Gomez, Whitney Houston, Katy Perry, Miley Cyrus, Marlene Dietrich, Britney Spears, Céline Dion, Ariana Grande, Tina Turner, Mae West, Cher, Janet Jackson, Selena, Mariah Carey, Brigitte Bardot, Christina Aguilera, Demi Lovato, Dolly Parton, Amy Winehouse, Doris Day, Avril Lavigne, Édith Piaf, Kylie Minogue, Hebe Camargo, Lila Downs, Alicia Keys, Nicki Minaj, Gwyneth Paltrow, Julie And
+  g: Regina Spektor
+  r: Victoria Beckham, Rosé, Agnez Mo, Billie Eilish, Kate Hudson, Billie Holiday, Josephine Baker, Barbra Streisand, Dua Lipa, Joan Baez, Lisa, Courtney Love, Enya, Kelly Clarkson, Björk, Nina Simone, Olivia Rodrigo, Debbie Reynolds, Lindsay Lohan, Billie Eillish, Sabrina Carpenter, Janis Joplin, Jessic
+  d(last): , Doja Cat, Karol G, Natalie Imbruglia, Halsey, Tate McRae, Chappell Roan, Bebe Rexha, Shirley Bassey, Sade, Petula Clark, SZA, Pat Benatar, Cilla Black, Lizzo, Emmylou Harris, Chrissie Hynde, Rosalia
+
+[b-126-p3] Name an operating system  n=436 aliases=413  p:9 c:0 s:36 r:146 d:244 g:1
+  p: Microsoft Windows, macOS, Linux, Android, iOS, Ubuntu, Chrome OS, iPadOS, Windows
+  c: 
+  s: Unix, MS-DOS, Windows 10, Windows 11, Windows XP, Windows 7, Windows 95, Windows Vista, Windows 98, Windows 8, Debian, Fedora, Red Hat Enterprise Linux, Linux Mint, Arch Linux, CentOS, openSUSE, Gentoo, Kali Linux, Manjaro, Elementary OS, Pop!_OS, Slackware, FreeBSD, OpenBSD, NetBSD, Solaris, AIX, HP-UX, BlackBerry OS, Symbian, Windows Phone, webOS, Tizen, HarmonyOS, KaiOS
+  g: TempleOS
+  r: Palm OS, Sailfish OS, Firefox OS, watchOS, tvOS, visionOS, Wear OS, Fire OS, BeOS, Haiku, OS/2, AmigaOS, RISC OS, Classic Mac OS, NeXTSTEP, Plan 9, MINIX, ReactOS, QNX, VxWorks, FreeRTOS, Zephyr, Z/OS, OpenVMS, CP/M, Multics, Fuchsia, SteamOS, Raspberry Pi OS, Xubuntu, Kubuntu, Lubuntu, Zorin OS, Ta
+  d(last): Mosix, Vyatta, MkLinux, YOPER, Korora, OPNsense, Darik's Boot and Nuke, GeeXboX, RTEMS, LXLE Linux, Grml, Finnix, IPFire, Asianux, IPCop, UNICOS, Pinguy OS, Libranet, Fuduntu, Funtoo Linux, AsteroidOS
+
+[b-126-p4] Name a bird  n=11246 aliases=11737  p:8 c:1 s:36 r:160 d:11040 g:1
+  p: Eagle, Owl, Parrot, Penguin, Robin, Crow, Pigeon, Flamingo
+  c: Dodo
+  s: Ostrich, Hawk, Bald eagle, Hummingbird, Peacock, Blue jay, Cardinal, Swan, Duck, Seagull, Sparrow, Woodpecker, Toucan, Pelican, Falcon, Vulture, Parakeet, Turkey, Emu, Kiwi, Raven, Goose, Stork, Heron, Kingfisher, Magpie, Canary, Dove, Starling, Finch, Swallow, Puffin, Albatross, Cockatoo, Macaw, Condor
+  g: Inaccessible Island rail
+  r: Roadrunner, Bluebird, Mockingbird, Wren, Nightingale, Peregrine falcon, Chicken, Kookaburra, Lyrebird, Cassowary, Hornbill, Crane, Ibis, European robin, Golden eagle, Sand martin, Western house martin, Common swift, Common crane, Water rail, Little owl, Wild turkey, European roller, Black swan, Rock
+  d(last): parakeet, Barusan bulbul, Malaita cicadabird, Malayan forktail, Northern forktail, Oʻahu nukupuʻu, Vella Lavella monarch, Western whipbird, Southeastern beardless tyrannulet, Western mountain greenbul
+
+[b-126-p5] Name a YouTuber or YouTube channel  n=222 aliases=522  p:12 c:0 s:32 r:74 d:103 g:1
+  p: Dream, John Green, Ninja, Logan Paul, Jake Paul, Ray William Johnson, Gordon Ramsay, Shane Dawson, PewDiePie, Markiplier, MrBeast, Jacksepticeye
+  c: 
+  s: Michael Stevens, Game Theory, Jawed Karim, Zach King, Belle Delphine, James Charles, KSI, Jerry Heil, Hank Green, Cameron Dallas, Lilly Singh, Mr. Beast Gaming, Sam Battle, Smosh, JoJo Siwa, Lele Pons, Zoe Sugg, Lee Yi-hsiu, Alex Warren, Dixie D'Amelio, Natalie Wynn, Jenna Marbles, Mary Mouser, Angry Grandpa, Daniel Howell, Fred, IShowSpeed, Maki Goto, Vsauce, Madelaine Petsch, Liza Koshy, Mark Ro
+  g: Miranda Sings
+  r: Casey Neistat, Tom Fletcher, Ryan Higa, Tyler Oakley, Paul Joseph Watson, Cara Cunningham, Pokimane, Technoblade, Phil Lester, Yury Dud, Tay Zonday, Jazz Jennings, Jules LeBlanc, David Dobrik, Joe Sugg, Emma Chamberlain, Linus Sebastian, Ai Kago, Kurzgesagt, Zach Tyler Eisen, Marzia Kjellberg, Joy V
+  d(last):  Wengie, Mark Wiens, Emily Mariko, Joshua Weissman, Unbox Therapy, Ryan Trahan, Smosh Games, Binging with Babish, Rosanna Pansino, Veritasium, Blippi, Bailey Sarian, Dave2D, Rclbeauty101, Jeff Nippard
+
+[b-126-p6] Name a city in Spain  n=3070 aliases=386  p:8 c:0 s:36 r:159 d:2866 g:1
+  p: Madrid, Barcelona, Valencia, San Sebastián, León, Toledo, Seville, Granada
+  c: 
+  s: Bilbao, Santander, Málaga, Santa Cruz de Tenerife, Córdoba, El Puerto de Santa María, Ronda, Ávila, Cartagena, Maó, Vigo, San Sebastián de los Reyes, Cádiz, Salamanca, Guadalajara, Ibiza, Marbella, Lugo, Alicante, Ciudad Real, Palma de Mallorca, Burgos, Zamora, Mérida, Oviedo, Pamplona, Zaragoza, Valladolid, San Cristóbal de La Laguna, Vila-real, Las Palmas, Melilla, Murcia, San Fernando, Almería,
+  g: Teruel
+  r: Benidorm, Segovia, Girona, Santiago de Compostela, Soria, Lorca, Getafe, Puerto de la Cruz, Cáceres, Trujillo, Santa Fe, Cuenca, Tarragona, Puerto del Rosario, Santa Cruz de La Palma, Muriel Viejo, Coín, Santa María de Huerta, Jerez de la Frontera, Don Benito, Miranda de Ebro, Guernica, Badajoz, Mur
+  d(last): Cogeces del Monte, Encinas de Esgueva, Valoria la Buena, Marcilla de Campos, Revenga de Campos, Albaida, Alginet, Castromocho, Castrillo de Villavega, El Ràfol d'Almúnia, Villabasta de Valdavia, Zalla
+
+[b-126-p7] Name a music genre  n=480 aliases=827  p:13 c:0 s:32 r:159 d:275 g:1
+  p: House, Country, Rock music, Country music, Metal, Soul, Pop music, House music, Blues, Jazz, Pop, Hip-hop, Rock
+  c: 
+  s: Hard rock, Latin, Heavy metal music, K-pop, Black metal, Rock and roll, Electronic music, Death metal, J-pop, World music, Pop rock, Alternative rock, March, Dance music, Opera, Chamber music, Popular music, Classical music, New wave, Film score, New age music, Power metal, Art rock, Gospel, Post-rock, Folk music, Alternative metal, Industrial metal, Progressive rock, Country rock, Mass, Tradition
+  g: Seapunk
+  r: Electronic dance music, Romantic music, Speed metal, Drill, Blues rock, Swing, Progressive metal, Gospel music, Post-punk, Industrial music, Contemporary R&B, Folk rock, Independent music, Symphony, Rhythm and blues, Dance-pop, Disco, Trip hop, Indie rock, Funk, Hymn, Trap music, Music of China, Bea
+  d(last): billy, Kwaito, Mathcore, Cantopop, Deathrock, Afrobeats, Horrorcore, Chillwave, Shashmaqam, Hyperpop, Breakcore, Tropicalia, Unblack metal, Hardbass, Chastushka, Soukous, Forro, Mbalax, Amapiano, Gqom
+
+[b-127-p2] Name a city in Japan  n=1424 aliases=768  p:8 c:0 s:35 r:160 d:1220 g:1
+  p: Tokyo, Osaka, Kyoto, Kobe, Hiroshima, Yokohama, Toyota, Fukushima
+  c: 
+  s: Kawasaki, Nagasaki, Nagoya, Saga, Saitama, Nara, Kōchi, Fukuoka, Sendai, Sapporo, Chiba, Nagano, Miyazaki, Fuji, Okinawa, Yamaguchi, Tsu, Akita, Sakai, Matsumoto, Yao, Ōta, Nikkō, Kanazawa, Mito, Tama, Naruto, Obama, Kamakura, Matsuyama, Toyama, Shizuoka, Suzuka, Machida, Niigata
+  g: Ise
+  r: Ōme, Okayama, Narita, Kumamoto, Kagoshima, Fukuyama, Yamato, Hitachi, Okazaki, Sakura, Iwata, Yamagata, Iga, Naha, Akashi, Gifu, Akō, Usa, Ito, Aomori, Fukui, Yokosuka, Wakayama, Sado, Handa, Kure, Tsukuba, Hino, Ōtsu, Mishima, Ichikawa, Hamamatsu, Uji, Seto, Takayama, Ikeda, Takamatsu, Toda, Hakoda
+  d(last): Nishikatsura, Kawanehon, Yoshitomi, Kadogawa, Okagaki, Takaharu, Hinokage, Shintomi, Gyokuto, Kōge-machi, Shinkamigoto, Nagomi, Taragi, Kusu, Tachiarai, Hisayama, Kikuyō-machi, Tsunagi, Itoda, Yunomae
+
+[b-127-p3] Name an art movement or style  n=236 aliases=270  p:11 c:0 s:34 r:79 d:111 g:1
+  p: Pop art, Renaissance, Abstract art, Metabolism, Modern art, Performance art, Land art, Contemporary art, Surrealism, Impressionism, Cubism
+  c: 
+  s: Academic art, Street art, Graffiti, Gothic art, Realism, Op art, Zero, Baroque, Symbolism, Magic realism, COBRA, Socialist realism, Modernism, Art Deco, Dada, Conceptual art, Romanticism, Naïve art, Arts and Crafts movement, Art Nouveau, New media art, Blue Rider, Avant-garde, Hudson River school, Environmental art, Ink wash painting, Social realism, Postmodernism, Kinetic art, New Romantic, North
+  g: Mono-ha
+  r: Vienna Secession, Young Poland, Bauhaus, Post-impressionism, Expressionism, Degenerate art, Rococo, School of Paris, Futurism, Romanesque art, Classicism, Kitsch, High Renaissance, Renaissance of the 12th century, Internet art, Feminist art, Harlem Renaissance, Gothic, International Gothic, Abstract
+  d(last): , Nabis, Neue Sachlichkeit, Novecento Italiano, Superflat, Boychukism, Viennese Actionism, Bamboccianti, Movimento Spaziale, Scapigliatura, Poetism, Eurasiatic animal style, Sezession, Gutai, Luminism
+
+[b-127-p4] Name a movie featuring Jim Carrey  n=52 aliases=17  p:6 c:0 s:11 r:17 d:17 g:1
+  p: Yes Man, The Truman Show, Batman Forever, Bruce Almighty, Ace Ventura: Pet Detective, The Mask
+  c: 
+  s: Sonic the Hedgehog, The Cable Guy, Liar Liar, Eternal Sunshine of the Spotless Mind, A Series of Unfortunate Events, Sonic the Hedgehog 2, The Dead Pool, Man on the Moon, Dumb and Dumber, The Number 23, Sonic the Hedgehog 3
+  g: Copper Mountain
+  r: Peggy Sue Got Married, Me, Myself & Irene, Ace Ventura: When Nature Calls, Fun with Dick and Jane, Lemony Snicket's A Series of Unfortunate Events, Disney's A Christmas Carol, I Love You Phillip Morris, Mr. Popper's Penguins, Earth Girls Are Easy, Dumb and Dumber To, The Majestic, Dark Crimes, Sonic
+  d(last):  Family Hour, Jim & Andy, Horton Hears a Who!, Kick-Ass 2, I Am, High Strung, Pauly Shore Is Dead, Finders Keepers, Pecan Pie, Hawking, How the Grinch Stole Christmas, Rubberface, Certifiably Jonathan
+
+[b-127-p6] Name an item of clothing  n=820 aliases=1251  p:9 c:0 s:35 r:160 d:615 g:1
+  p: Ring, Shirt, Hat, T-shirt, Dress, Belt, Glasses, Watch, Jeans
+  c: 
+  s: Mask, Shoe, Suit, Uniform, Jacket, Cap, Space suit, Coat, Boot, Top hat, Wedding dress, Wedding ring, Walking stick, Religious military order, Gold medal, Lighter, Helmet, Dress code, Skirt, Umbrella, Pocket watch, School uniform, Body art, Bra, Shorts, Bow tie, Underwear, Association football kit, Presidential Medal of Freedom, Order of Canada, Ready-to-wear, Body armor, Costume, Necklace, Full d
+  g: Codpiece
+  r: Collar, Little black dress, Glove, Silver medal, Pants, Trousers, Sweater, Bikini, Hood, Order of Australia, Vest, Military uniform, Sock, Scarf, Bracelet, Stole, Death mask, Bronze medal, Traditional costume, Association football boots, Air Jordan, Sunglasses, Wig, Veil, High heels, Baseball cap, D
+  d(last): Bodystocking, Kynodesme, Ancile, Telnyashka, Khakkhara, Sanbenito, Khalat, Barbute, Phalerae, Carbatina, Ghungroo, Jeogori, Jutti, Tatreez, Pelte, Fulu, Swordstick, Paenula, Chullo, Sokutai, Shahtoosh
+
+[b-127-p7] Name an Indian dish  n=114 aliases=121  p:8 c:0 s:27 r:39 d:39 g:1
+  p: Kebab, Naan, Biryani, Dal, Samosa, Butter chicken, Chicken tikka masala, Roti
+  c: 
+  s: Madras, Lassi, Tandoori chicken, Chapati, Vindaloo, Paratha, Chana masala, Rogan josh, Jalebi, Idli, Barfi, Vada pav, Pani puri, Raita, Korma, Curd rice, Pakora, Thali, Gulab jamun, Kulfi, Balti, Chai, Paneer tikka, Papad, Palak paneer, Chaat, Bhel puri
+  g: Gushtaba
+  r: Pav bhaji, Aloo gobi, Kanji, Bhaji, Saag, Vada, Kathi roll, Khichdi, Upma, Appam, Sambar, Kerala beef fry, Dosa, Haleem, Rasgulla, Dhokla, Mattar paneer, Rajma, Nihari, Kachori, Gajar ka halwa, Panipuri, Zarda, Avial, Boondi, Seekh kebab, Rosogolla, Poori, Keema, Murukku, Tunde ke kabab, Jalfrezi, S
+  d(last): aigana, Magaj, Jolada Rotti, Pholourie, Unnakai, Gushtab, Mangalorean Chicken Sukka, Chhilka Roti, Dalpuri, Gavvalu, Gulgula, Pazham Pradhaman, Patoleo, Doodhpak, Rasmalai, Papadum, Kidyo, Indori Poha
+
+[b-128-p1] Name a city in India  n=478 aliases=448  p:8 c:0 s:36 r:159 d:274 g:1
+  p: Mumbai, Delhi, Chennai, Kolkata, Hyderabad, Goa, Jaipur, Pune
+  c: 
+  s: Bengaluru, Ahmedabad, Lucknow, Varanasi, Agra, Chandigarh, Patna, Surat, Mysore, Bhopal, Srinagar, Amritsar, Kochi, Nagpur, Coimbatore, Kanpur, Indore, Bhubaneswar, Guwahati, Jodhpur, Madurai, Darjeeling, Visakhapatnam, Dehradun, Ranchi, Jammu, Thiruvananthapuram, Thane, Shimla, Bangalore, Raipur, Navi Mumbai, Udaipur, Puri, Salem, Ludhiana
+  g: Hampi
+  r: Meerut, Gaya, Kota, Vadodara, Leh, Gurgaon, Gwalior, Ajmer, Ayodhya, Vijayawada, Imphal, Pondicherry, Faridabad, Aligarh, Shillong, Ghaziabad, Noida, Aurangabad, Nashik, Rajkot, Erode, Jabalpur, Gandhinagar, Agartala, Kozhikode, Jalandhar, Jhansi, Gangtok, Ujjain, Patiala, Guntur, Cuttack, Jamshedpu
+  d(last): adharpur, Anjangaon, Champdani, Chikodi, Madhyamgram, Konnagar, Titagarh, Saswad, Sangole, Ujhani, Trimbak, Marehra, Kalol, Anupshahr, Chümoukedima, Doddaballapura, Wankaner, Nurpur, Rishra, Sitarganj
+
+[b-128-p2] Name a war  n=204 aliases=471  p:8 c:0 s:36 r:68 d:91 g:1
+  p: World War I, World War II, Cold War, American Civil War, Korean War, Hundred Years' War, Vietnam War, Spanish Civil War
+  c: 
+  s: Thirty Years' War, Six-Day War, Iraq War, Russian Civil War, Gulf War, Seven Years' War, American Revolutionary War, English Civil War, Gaza War, Winter War, Eastern Front, Iran–Iraq War, Spanish–American War, Soviet-Afghan War, Full-scale Russo-Ukrainian war, Trojan War, Great Northern War, Russo-Ukrainian war, Crusades, War in Afghanistan (2001–2021), Crimean War, Wars of the Roses, French invas
+  g: Football War
+  r: First Opium War, Falklands War, Bosnian War, War of 1812, Yom Kippur War, 1948 Palestine war, Russo-Georgian War, First Sino-Japanese War, Kosovo War, War of the Austrian Succession, First Balkan War, First Chechen War, Bangladesh Liberation War, French and Indian War, Gaza War (2008–2009), Second O
+  d(last): ency, First Schleswig War, Serbo-Bulgarian War, Roman–Seleucid War, Cretan War of 1645-1669, First Barbary War, Ridda Wars, Jugurthine War, Marcomannic Wars, Livonian Crusade, Lamian War, Vandalic War
+
+[b-128-p3] Name a movie featuring Samuel L. Jackson  n=137 aliases=47  p:10 c:0 s:31 r:46 d:49 g:1
+  p: Glass, Iron Man, Sphere, Iron Man 2, Pulp Fiction, Thor, Coming to America, Spider-Man: Far From Home, Django Unchained, The Avengers
+  c: 
+  s: Jurassic Park, A Time to Kill, Star Wars: Episode I – The Phantom Menace, S.W.A.T., Spiral, The Other Guys, True Romance, Jackie Brown, Kong: Skull Island, Star Wars: Episode II – Attack of the Clones, Avengers: Endgame, Do the Right Thing, Star Wars: Episode III – Revenge of the Sith, Die Hard with a Vengeance, Captain America: The First Avenger, The Hateful Eight, The Incredibles, Sea of Love, C
+  g: The Marvels
+  r: The Long Kiss Goodnight, Shaft, Split, Changing Lanes, Big Game, XXX: State of the Union, The Spirit, Miss Peregrine's Home for Peculiar Children, Loaded Weapon 1, 1408, xXx Return of Xander Cage, Cleaner, Kiss of Death, The Hitman's Bodyguard, Jungle Fever, One Eight Seven, Barely Lethal, The Negot
+  d(last): ce Odyssey, Jumpin' at the Boneyard, Assault at West Point: The Court-Martial of Johnson Whittaker, The Return of Superfly, Unforgivable Blackness: The Rise and Fall of Jack Johnson, BaadAsssss Cinema
+
+[b-128-p5] Name a Google product or service  n=269 aliases=354  p:12 c:0 s:33 r:91 d:132 g:1
+  p: Google Play, Go, Google Earth, YouTube, Google Books, Google Drive, Google News, Android, Google Maps, Google Chrome, Gmail, Search
+  c: 
+  s: Google+, Google Street View, Google Talk, Google Glass, Google Meet, Google Assistant, Nest, Google Translate, Google Photos, Blogger, Google Ads, Google Calendar, Pixel, Google Scholar, Google Keep, Google Sites, Google Analytics, Google Play Music, Google Videos, Google TV, Google Wave, Street View, Google Now, Android 12, Android TV, Google Groups, Google Classroom, Google Docs, Android 13, Mat
+  g: Google Lively
+  r: Dart, Google Arts & Culture, Google AdSense, Google Account, Android Auto, Google Duo, ChromeOS, Gemini, Google Workspace, Android Marshmallow, Nexus One, Android 10, Google Reader, Apache Wave, Google Buzz, Google Hangouts, Kubernetes, Wear OS, Android Oreo, Android Nougat, Flutter, Chromebook, Pic
+  d(last): ne, Google Sidewiki, Google Lighthouse, Google Hummingbird, DeepMind, Nano Banana, Snappy, Skia Graphics Engine, Google TalkBack, Stadia, Quickoffice, O3D, Google Ngram Viewer, Zopfli, Google Jamboard
+
+[b-128-p6] Name a rapper  n=211 aliases=636  p:10 c:0 s:34 r:72 d:94 g:1
+  p: Will Smith, Future, Logic, Eve, 50 Cent, Jay-Z, Lisa, Drake, Kanye West, Eminem
+  c: 
+  s: Ice Cube, Lil Wayne, Dr. Dre, The Notorious B.I.G., Bad Bunny, Will.i.am, Nicki Minaj, Snoop Dogg, Tupac Shakur, Kendrick Lamar, Travis Scott, Sean Combs, Cardi B, M.I.A., Fergie, Post Malone, J-Hope, The Game, Public Enemy, Wiz Khalifa, T.I., Tyler, the Creator, RM, Iggy Azalea, Ice-T, Queen Latifah, Nas, J. Cole, LL Cool J, XXXTentacion, Missy Elliott, Daddy Yankee, Jaden Smith, DMX
+  g: Biz Markie
+  r: A$AP Rocky, Lil Nas X, Coolio, Mac Miller, Mike Shinoda, Megan Thee Stallion, Suga, Fermín IV, Lauryn Hill, Method Man, Park Chan-yeol, Wu-Tang Clan, Eazy-E, Doja Cat, Rick Ross, CeeLo Green, Ludacris, Lil Pump, B.o.B, Busta Rhymes, Macklemore, G-Dragon, Dharius, Lil Peep, Flo Rida, Nemo, Awkwafina,
+  d(last): roman, Tech N9ne, Gunna, Talib Kweli, Jacoby Shaddix, Foxy Brown, Labrinth, Egor Kreed, MC Eiht, Dizzee Rascal, Salt-N-Pepa, Metro Boomin, Minzy, Little Simz, Stormzy, Skepta, Bhad Bhabie, Huang Zitao
+
+[b-128-p7] Name a candy or chocolate bar  n=148 aliases=35  p:9 c:0 s:36 r:49 d:53 g:1
+  p: Snickers, Kit Kat, Twix, Milky Way, Hershey bar, Mars, Toblerone, Butterfinger, M&M's
+  c: 
+  s: 3 Musketeers, Reese's, Baby Ruth, Crunch, Kinder Bueno, Aero, Wispa, Twirl, Dairy Milk, Galaxy, Bounty, Lion, Yorkie, PayDay, Almond Joy, Mounds, 100 Grand, Heath, Caramello, Mr. Goodbar, Oh Henry!, Crunchie, Double Decker, Boost, Picnic, Topic, Fry's Turkish Delight, Ritter Sport, Milka, Flake, Kinder Chocolate, Coffee Crisp, Dove, Fry's Chocolate Cream, Wonka bar, Feastables
+  g: Zotz
+  r: Mars bar, Pop Rocks, Candy corn, Jelly Belly, Swedish Fish, Fudge, Ring Pop, Fisherman's Friend, Zero bar, Prince Polo, Star Bar, Turtles, Sour Patch Kids, Bar One, Tic Tac, Reese's Peanut Butter Cups, Lindt, Cat tongues, Sport slice, Haribo, Hershey's Kisses, Ferrero Rocher, Peeps, Smarties, Pez, F
+  d(last): ly, Japp, Caramello Koala, Pesek Zman, Dum Dums, Freia Melkesjokolade, Princessa, Sin Parar, Flyte, Kif Kef, Bournville, Mekupelet, Crispo, Yogurette, Crachi, NutRageous, Gullbrød, Mokkatrøffel, Egozi
+
+[b-129-p1] Name a famous novelist  n=339 aliases=1069  p:11 c:0 s:34 r:114 d:179 g:1
+  p: Victor Hugo, Charles Dickens, James Joyce, Mark Twain, Leo Tolstoy, Hans Christian Andersen, Oscar Wilde, Edgar Allan Poe, Jane Austen, Ernest Hemingway, F. Scott Fitzgerald
+  c: 
+  s: H. G. Wells, George Orwell, Johann Wolfgang von Goethe, J. R. R. Tolkien, Thomas Mann, Jean-Jacques Rousseau, Miguel de Cervantes, Franz Kafka, Arthur Conan Doyle, J. K. Rowling, C.S. Lewis, Gabriel García Márquez, Agatha Christie, Alexander Pushkin, Lewis Carroll, Stephen King, Virginia Woolf, Jack London, Anton Chekhov, Albert Camus, Robert Louis Stevenson, Jules Verne, Jorge Luis Borges, George
+  g: Joyce Carol Oates
+  r: Samuel Beckett, Mary Shelley, Maxim Gorky, Douglas Adams, Isaac Asimov, Carl Sagan, Maya Angelou, Daniel Defoe, Toni Morrison, Anatole France, John Steinbeck, Joseph Conrad, Leonard Cohen, Vladimir Nabokov, Umberto Eco, Arthur C. Clarke, Honoré de Balzac, Aleksandr Solzhenitsyn, Gustave Flaubert, He
+  d(last): Kesey, Zora Neale Hurston, Benito Pérez Galdós, Jhumpa Lahiri, Amin Maalouf, Mircea Eliade, Marie von Ebner-Eschenbach, Alejo Carpanter, László Krasznahorkai, Mikhail Saltykov-Shchedrin, Johanna Spyri
+
+[b-129-p2] Name an anime  n=574 aliases=601  p:8 c:0 s:36 r:159 d:370 g:1
+  p: Naruto, One Piece, Dragon Ball Z, Pokémon, Attack on Titan, Death Note, Demon Slayer: Kimetsu no Yaiba, My Hero Academia
+  c: 
+  s: Jujutsu Kaisen, Sailor Moon, Dragon Ball, Fullmetal Alchemist: Brotherhood, Hunter × Hunter, Bleach, One Punch Man, Cowboy Bebop, Neon Genesis Evangelion, Spy × Family, Tokyo Ghoul, Chainsaw Man, Fullmetal Alchemist, Naruto: Shippūden, Dragon Ball Super, Sword Art Online, Haikyu!!, Yu-Gi-Oh!, Digimon Adventure, JoJo's Bizarre Adventure, Fairy Tail, Black Clover, Code Geass, Steins;Gate, Mob Psycho
+  g: Gurren Lagann
+  r: Frieren: Beyond Journey's End, The Promised Neverland, Vinland Saga, Made in Abyss, Re:Zero − Starting Life in Another World, Konosuba, Mushoku Tensei, That Time I Got Reincarnated as a Slime, Dr. Stone, Fire Force, Soul Eater, Hellsing, Trigun, Samurai Champloo, Berserk, Parasyte, Erased, Assassina
+  d(last): rrior Baldios, Idolmaster: Xenoglossia, Ojarumaru, Genji Monogatari Sennenki, Astroganger, Ani*Kuri15, Otogi Manga Calendar, Glasslip, Pui Pui Molcar, Appare-Ranman!, Mayonaka Punch, Digimon Beatbreak
+
+[b-129-p3] Name a Stephen King book  n=214 aliases=30  p:11 c:0 s:33 r:72 d:97 g:1
+  p: It, The Stand, End of Watch, Cell, The Green Mile, The Dead Zone, The Running Man, The Dark Tower, The Shining, Misery, Carrie
+  c: 
+  s: The Long Walk, 11/22/63, Holly, Doctor Sleep, The Dark Half, The Eyes of the Dragon, Night Shift, Elevation, Bag of Bones, Insomnia, 'Salem's Lot, On Writing, Christine, Different Seasons, Under the Dome, The Body, The Life of Chuck, Rage, Black House, 1408, The Girl Who Loved Tom Gordon, Dreamcatcher, Mr. Mercedes, Thinner, The Dark Tower II: The Drawing of the Three, Full Dark, No Stars, Revival
+  g: The Plant
+  r: Needful Things, Desperation, Hearts in Atlantis, Later, The Dark Tower: The Gunslinger, The Dark Tower III: The Waste Lands, Skeleton Crew, Storm of the Century, Dolores Claiborne, The Dark Tower IV: Wizard and Glass, Four Past Midnight, Just After Sunset, Children of the Corn, The Colorado Kid, The
+  d(last): nslinger, Weeds, Chattery Teeth, Umney's Last Case, Gwendy's Final Task, Two Talented Bastids, The Crate, The Reaper's Image, Slade, The Old Dude's Ticker, Nona, Herman Wouk is Still Alive, Beachworld
+
+[b-129-p4] Name a type of mushroom or fungus  n=763 aliases=338  p:10 c:0 s:35 r:159 d:558 g:1
+  p: Mushroom, Shiitake, Truffle, Amanita, Saccharomyces cerevisiae, Amanita caesarea, Amanita muscaria, Boletus edulis, Button mushroom, Portobello
+  c: 
+  s: Agaricus campestris, Psilocybin mushroom, Blusher, Corn smut, Ergot, Psilocybe, Claviceps purpurea, Cordyceps, Agaricus arvensis, Agaricus bisporus, Amanita verna, Morchella, Pleurotus ostreatus, Armillaria mellea, Agaricus augustus, Morchella esculenta, Russula virescens, Matsutake, Boletus reticulatus, Russula aurea, Psilocybe cubensis, Death cap, Chicken of the woods, Turkey tail, Ink cap, Aman
+  g: Blewit
+  r: Straw mushroom, Bird's nest fungus, Russula vesca, Oyster mushroom, Psilocybe mexicana, Paddy straw mushroom, Cauliflower mushroom, Russula heterophylla, Morel, Amanita regalis, Parasol mushroom, Amanita crocea, Russula integra, Dryad's saddle, Mushroom hunting, Beefsteak fungus, Porcini, Lactarius 
+  d(last): be weldenii, Psilocybe zapotecoantillarum, Russula herrerae, Suillus decipiens, Suillus pseudobrevipes, Suillus serotinus, Suillus subaureus, Termitomyces tylerianus, Tricholoma resplendens, Earthstar
+
+[b-129-p6] Name a cricketer  n=88 aliases=215  p:7 c:0 s:20 r:30 d:30 g:1
+  p: W. G. Grace, Imran Khan, MS Dhoni, Sachin Tendulkar, Virat Kohli, Don Bradman, Rohit Sharma
+  c: 
+  s: Shane Warne, Phillip Hughes, Brian Lara, Kapil Dev, Rahul Dravid, Chris Gayle, Shahid Afridi, Adam Gilchrist, Sunil Gavaskar, AB de Villiers, Steve Smith, Kumar Sangakkara, David Warner, Glenn Maxwell, Muttiah Muralitharan, Mithali Raj, Joe Root, Smriti Mandhana, Ricky Ponting, Virender Sehwag
+  g: Belinda Clark
+  r: Quinton de Kock, Ellyse Perry, Ravindra Jadeja, Ben Stokes, KL Rahul, Charles W. Alcock, Anil Kumble, Steve Waugh, Sunette Viljoen, Harmanpreet Kaur, Sourav Ganguly, Hashim Amla, Kane Williamson, Brett Lee, Shakib Al Hasan, Shikhar Dhawan, Hardik Pandya, Rashid Khan, Babar Azam, Jack Hobbs, Glenn Mc
+  d(last):  Holding, Michael Vaughan, Charlotte Edwards, Brendon McCullum, Jimmy Anderson, Waqar Younis, Sanath Jayasuriya, David Gower, Graham Gooch, Curtly Ambrose, Richard Hadlee, Dennis Lillee, Javed Miandad
+
+[b-129-p7] Name a musical  n=141 aliases=38  p:8 c:0 s:34 r:48 d:50 g:1
+  p: Hamilton, The Phantom of the Opera, Les Miserables, Wicked, The Lion King, Cats, Grease, Chicago
+  c: 
+  s: Mamma Mia!, The Sound of Music, West Side Story, Rent, Hairspray, Annie, Cabaret, Mary Poppins, Dear Evan Hansen, The Book of Mormon, Fiddler on the Roof, Into the Woods, Oklahoma!, Jesus Christ Superstar, Joseph and the Amazing Technicolor Dreamcoat, Hadestown, Six, Matilda the Musical, Beauty and the Beast, Aladdin, Frozen, Mean Girls, Heathers, Waitress, Legally Blonde, Evita, Miss Saigon, My F
+  g: Lestat
+  r: Carousel, Hello, Dolly!, A Chorus Line, Spring Awakening, Avenue Q, Next to Normal, In the Heights, Kinky Boots, Billy Elliot the Musical, Moulin Rouge!, Anastasia, Newsies, Hair, Godspell, Pippin, Company, Follies, Sunday in the Park with George, Starlight Express, Chess, Blood Brothers, Oliver!, T
+  d(last): thing Goes, Titanic, Me and My Girl, Billy Elliot, Big River, Tommy, Violet, Matilda, Ragtime, Candide, Footloose, Paint Your Wagon, Tick, Tick... Boom!, Half a Sixpence, 42nd Street, Finian's Rainbow
+
+[b-130-p2] Name a piece of furniture  n=305 aliases=423  p:9 c:0 s:35 r:103 d:157 g:1
+  p: Bed, Table, Chair, Mirror, Chest, Bench, Desk, Couch, Sofa
+  c: 
+  s: Day bed, TV stand, Seat, Office chair, Infant bed, Display case, Drawing board, Wardrobe, Saddle, Drawer, Red and Blue Chair, Street furniture, Music stand, Mattress, Vanity, Hat stand, Kitchen stove, Hostile architecture, Bureau, Closet, Wing chair, Toilet seat, Car seat, Barcelona chair, Gas stove, Egg chair, Coffee table, Camp bed, Rocking chair, Stool, Kitchen sink, Human furniture, Hospital b
+  g: Throne
+  r: Box-bed, 19-inch rack, Bean bag chair, Electric stove, Shelf, Safe deposit box, Advertising column, Locker, Induction stove, Chandelier, Weapon turret, Cupboard, High chair, Hammock, Pulpit, Bicycle saddle, Student desk, Kitchen cabinet, Bicycle stand, Church tabernacle, Ottoman, Chess table, Sarcop
+  d(last): Pouf, Credenza, Loveseat, Secretaire, Chrismarium, Julleuchter, Pojangmacha, Sgabello, Getabako, Highboy, Tallboy, Lowboy, Papasan, Ushnu, Rahle, Lierna Chair, Schwibbogen, Zaisu, Escritoire, Tabouret
+
+[b-130-p3] Name a city in the United Kingdom  n=419 aliases=508  p:8 c:0 s:36 r:141 d:233 g:1
+  p: London, Manchester, Liverpool, York, Edinburgh, Oxford, Cambridge, Glasgow
+  c: 
+  s: Birmingham, Bristol, Cardiff, Leeds, Belfast, Sheffield, Leicester, Derby, Aberdeen, Lincoln, Southampton, City of Westminster, Road Town, Brighton, Nottingham, Plymouth, Canterbury, Newport, Norwich, Chester, Portsmouth, Swansea, Dundee, Gibraltar, Durham, Coventry, Perth, Exeter, Kingston upon Hull, Gloucester, Preston, Winchester, Lancaster, Salisbury, Sunderland, Dover
+  g: Wells
+  r: Worcester, Newcastle, Bolton, Stoke-on-Trent, Windsor, Hastings, Stirling, Inverness, Blackpool, Carlisle, Middlesbrough, Rugby, Greenwich, St Andrews, Newcastle upon Tyne, Rochester, Derry, Peterborough, Poole, Hamilton, Doncaster, Cheltenham, Fort William, Halifax, Boston, Wimbledon, Luton, Ely, W
+  d(last): ord, Minehead, Wisbech, Ilfracombe, Daventry, Wallsend, Camberley, Saltash, Porthmadog, Workington, Crowborough, Cwmbrân, Fowey, Wallasey, Downpatrick, Congleton, Helston, Fishguard, Llandrindod Wells
+
+[b-130-p4] Name a movie featuring Harrison Ford  n=67 aliases=17  p:5 c:0 s:16 r:22 d:23 g:1
+  p: Star Wars, Blade Runner, The Empire Strikes Back, Witness, Air Force One
+  c: 
+  s: Apocalypse Now, The Call of the Wild, Return of the Jedi, The Conversation, Raiders of the Lost Ark, Indiana Jones and the Temple of Doom, Paranoia, Indiana Jones and the Kingdom of the Crystal Skull, Working Girl, Captain America: Brave New World, Indiana Jones and the Last Crusade, Six Days Seven Nights, Indiana Jones and the Dial of Destiny, Devil's Own, American Graffiti, The Fugitive
+  g: Crossing Over
+  r: Heroes, Blade Runner 2049, Clear and Present Danger, Cowboys & Aliens, 42, Brüno, What Lies Beneath, The Expendables 3, The Age of Adaline, Regarding Henry, Frantic, Ender's Game, Morning Glory, K-19: The Widowmaker, Random Hearts, The Star Wars Holiday Special, Presumed Innocent, One Hundred and On
+  d(last): 's Apocalypse, Journey to Shiloh, The Mosquito Coast, Roman Polanski: Wanted and Desired, Dalai Lama Renaissance, The World of Jacques Demy, Roman Polanski: A Film Memoir, Apocalypse Now Redux, Milius
+
+[b-130-p5] Name an Italian dish  n=211 aliases=112  p:8 c:0 s:35 r:72 d:95 g:1
+  p: Pizza, Spaghetti, Lasagna, Pesto, Risotto, Ravioli, Tiramisu, Polenta
+  c: 
+  s: Gnocchi, Gelato, Carbonara, Ice cream cone, Stromboli, Panna cotta, Cannoli, Pizza Margherita, Prosciutto, Carpaccio, Calzone, Pasta salad, Meat pie, Bruschetta, Focaccia, Frittata, Caprese salad, Panettone, Minestrone, Wafer cookie, Pasta alla Norma, Chicken parmesan, Biscotti, Fettuccine Alfredo, Seafood pizza, Ragù, Arancini, Granita PAT, Granita, Antipasto, Affogato, Parmigiana, Cassata, Panza
+  g: Limoncello
+  r: Macaroni soup, Saltimbocca, Crostini, Torta caprese, Cacio e pepe, Olive bread, Amatriciana sauce, Amatriciana, Pasta e fagioli, Pasta al pomodoro, Spaghetti alle vongole, Porchetta, Cassata siciliana PAT, Cacciatore, Bolognese, Salame turco PAT, Agnolotti, Supplì, Caprese, Gnocchi alla romana, Zepp
+  d(last): iano, Cassatella di Agira, Coniglio alla sanremese, Focaccia novese, Pistiddu, Roccocò, Sardella, Scarpinocc, Schiaccia briaca, Sformato, Tortelli alla lastra di Corezzo PAT, Zuppa gallurese, Brioscia
+
+[b-130-p6] Name a professional boxer  n=92 aliases=234  p:7 c:0 s:21 r:31 d:32 g:1
+  p: Muhammad Ali, Mike Tyson, Joe Louis, Conor McGregor, George Foreman, Sugar Ray Robinson, Joe Frazier
+  c: 
+  s: Manny Pacquiao, Jake Paul, Floyd Mayweather, Anthony Joshua, Tyson Fury, Sugar Ray Leonard, Vitali Klitschko, Rocky Marciano, Mary Kom, Roy Jones Jr., Jack Dempsey, Jack Johnson, Lennox Lewis, Wladimir Klitschko, Laila Ali, Evander Holyfield, Oscar De La Hoya, Oleksandr Usyk, Henry Armstrong, KSI, Max Schmeling
+  g: Harry Greb
+  r: Katie Taylor, Floyd Patterson, Larry Holmes, Ken Norton, Sonny Bill Williams, Teófilo Stevenson, David Haye, Gennady Golovkin, Ingemar Johansson, Sonny Liston, László Papp, Rubin Carter, Imane Khelif, Vasyl Lomachenko, Mirko Cro Cop, Julio Cesar Chavez, Roberto Durán, Jake LaMotta, Nikolai Valuev, A
+  d(last): ty Martin, Thomas Hearns, Chris Eubank, Nigel Benn, Mike McCallum, Ezzard Charles, Naseem Hamed, Pernell Whitaker, Alexis Arguello, Barry McGuigan, Naoya Inoue, Eder Jofre, Lucia Rijker, Carlos Monzon
+
+[b-130-p7] Name a movie directed by Woody Allen  n=55 aliases=10  p:5 c:0 s:12 r:19 d:18 g:1
+  p: September, Celebrity, Manhattan, Midnight in Paris, Annie Hall
+  c: 
+  s: Match Point, Hannah and Her Sisters, Everyone Says I Love You, Everything You Always Wanted to Know About Sex* (*But Were Afraid to Ask), Take the Money and Run, Everything You Always Wanted to Know About Sex, Blue Jasmine, The Purple Rose of Cairo, Play It Again, Sam, Vicky Cristina Barcelona, Love and Death, Bullets Over Broadway
+  g: Don't Drink the Water
+  r: Sleeper, To Rome with Love, Manhattan Murder Mystery, Magic in the Moonlight, Crimes and Misdemeanors, Alice, Café Society, Radio Days, Mighty Aphrodite, You Will Meet a Tall Dark Stranger, Bananas, Zelig, Whatever Works, Irrational Man, Broadway Danny Rose, Deconstructing Harry, Scoop, Wonder Wheel
+  d(last): Lowdown, Stardust Memories, What's Up, Tiger Lily?, A Midsummer Night's Sex Comedy, Coup de Chance, Small Time Crooks, Melinda and Melinda, Rifkin's Festival, Men of Crisis: The Harvey Wallinger Story

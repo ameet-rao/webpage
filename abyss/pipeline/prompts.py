@@ -352,7 +352,7 @@ add("p-dahl", "Name a Roald Dahl book", lambda: items("?item wdt:P50 wd:Q25161 ;
 add("p-mj", "Name a Michael Jackson song", lambda: items(songs("Q2831"), tag="mj"), fam="sl", rel_re=SONG_REL,
     plankton=["Thriller", "Billie Jean", "Beat It", "Smooth Criminal", "Man in the Mirror"],
     gem={"Leave Me Alone": "Its video won a Grammy and parodied the tabloid stories about him."})
-add("p-musical", "Name a stage musical", lambda: items("?item wdt:P31 wd:Q2743 .", min_sl=14, tag="musicals"), fam="mix",
+add("p-musical", "Name a stage musical", lambda: items("?item wdt:P31 wd:Q2743 .", min_sl=6, tag="musicals"), fam="mix",
     plankton=["Hamilton", "The Phantom of the Opera", "Les Misérables", "Wicked", "The Lion King", "Cats"],
     gem={"Starlight Express": "Andrew Lloyd Webber's musical with the whole cast on roller skates."})
 add("p-sitcom", "Name an American sitcom", lambda: items("?item wdt:P136 wd:Q170238 ; wdt:P495 wd:Q30 ; wdt:P31/wdt:P279* wd:Q5398426 .", min_sl=12, tag="sitcoms"),
@@ -365,7 +365,7 @@ add("p-minecraft", "Name a Minecraft mob", lambda: items("?item wdt:P31/wdt:P279
     add=["Creeper", "Zombie", "Skeleton", "Enderman", "Spider", "Villager", "Pig", "Cow", "Sheep", "Chicken", "Wolf", "Ender Dragon", "Wither", "Ghast", "Blaze", "Slime", "Witch", "Iron Golem", "Axolotl", "Warden", "Piglin", "Allay", "Sniffer", "Camel", "Bee", "Phantom", "Drowned", "Husk", "Guardian", "Elder Guardian", "Shulker", "Evoker", "Vex", "Pillager", "Ravager", "Hoglin", "Strider", "Llama", "Panda", "Fox", "Frog", "Goat", "Squid", "Glow Squid", "Turtle", "Dolphin", "Parrot", "Ocelot", "Cat", "Horse", "Donkey", "Mule", "Rabbit", "Bat", "Polar bear", "Silverfish", "Endermite", "Magma Cube", "Zoglin", "Wandering Trader", "Breeze", "Armadillo", "Bogged", "Mooshroom", "Snow Golem", "Stray", "Cave Spider", "Zombie Villager", "Vindicator", "Tadpole", "Trader Llama", "Skeleton Horse", "Zombified Piglin", "Piglin Brute", "Creaking"],
     added_rank=0.5, plankton=["Creeper", "Zombie", "Skeleton", "Enderman"], schooler=["Spider", "Villager", "Pig", "Cow", "Ender Dragon", "Wither", "Ghast", "Iron Golem", "Warden"],
     gem={"Sniffer": "Won the 2022 mob vote. It digs up ancient seeds that grow plants found nowhere else."})
-add("p-anime", "Name an anime series", lambda: items("?item wdt:P31/wdt:P279* wd:Q63952888 .", min_sl=25, tag="anime"), fam="sl",
+add("p-anime", "Name an anime series", lambda: items("?item wdt:P31/wdt:P279* wd:Q63952888 .", min_sl=10, tag="anime"), fam="sl",
     plankton=["Naruto", "One Piece", "Dragon Ball Z", "Pokémon", "Attack on Titan"], alias={"Shingeki no Kyojin": "Attack on Titan", "AOT": "Attack on Titan", "DBZ": "Dragon Ball Z", "JJK": "Jujutsu Kaisen", "MHA": "My Hero Academia"},
     gem={"Mob Psycho 100": "By ONE, the creator of One-Punch Man: a psychic kid who just wants a normal life."})
 add("p-bond", "Name a James Bond film", lambda: hand([
@@ -627,7 +627,7 @@ add("h-egypt", "Name an ancient Egyptian god or goddess", lambda: items("?item w
     plankton=["Ra", "Anubis", "Osiris", "Isis", "Horus"], clever=["Bastet"],
     gem={"Taweret": "A protective goddess of childbirth with the head of a hippo."})
 add("h-renaissance", "Name a Renaissance artist",
-    lambda: items("?item wdt:P135 ?mov . VALUES ?mov { wd:Q4692 wd:Q1474884 wd:Q2111645 wd:Q131808 wd:Q1404472 } ?item wdt:P31 wd:Q5 .", min_sl=20, tag="renaiss"),
+    lambda: items("?item wdt:P135 ?mov . VALUES ?mov { wd:Q4692 wd:Q1474884 wd:Q2111645 wd:Q131808 wd:Q1404472 } ?item wdt:P31 wd:Q5 .", min_sl=10, tag="renaiss"),
     fam="sl", **PEOPLE, plankton=["Leonardo da Vinci", "Michelangelo", "Raphael", "Donatello"], clever=["Sandro Botticelli"],
     alias={"Da Vinci": "Leonardo da Vinci", "Leonardo": "Leonardo da Vinci", "Botticelli": "Sandro Botticelli"},
     gem={"Hieronymus Bosch": "His paintings are packed with strange hybrid monsters, centuries before surrealism."})
@@ -672,6 +672,20 @@ add("h-chesschamp", "Name a world chess champion", lambda: hand([
 from core import patch as _patch  # noqa: E402  (the manual pass)
 
 _patch(P, items)
+
+# ---- long tails from the franchises' own wikis: every named character, not just the encyclopedia's main cast
+from fandom import fandom  # noqa: E402
+
+TAILS = {
+    "p-hp": lambda: fandom("harrypotter", ["Males", "Females"], min_len=3000),
+    "p-simpsons": lambda: fandom("simpsons", ["Characters"], min_len=2500),
+    "p-spongebob": lambda: fandom("spongebob", ["Characters"], min_len=2500),
+    "p-starwars": lambda: fandom("starwars", ["Humans", "Individual droids", "Individual creatures"], min_len=30000, drop=r"/"),
+}
+for _pid, _tail in TAILS.items():
+    P[_pid]["src"] = (lambda base, tail: lambda: base() + tail())(P[_pid]["src"], _tail)
+    P[_pid]["chars"] = True
+    P[_pid]["drop_re"] = "|".join(x for x in [P[_pid].get("drop_re"), r"^Incidental\b|\s\d+$"] if x)
 
 CATS = [
     ["g-africa", "g-landlocked", "g-capital", "g-usstate", "g-island", "g-europe", "g-uscap", "g-volcano", "g-ia", "g-spanish", "g-parks", "g-asia", "g-desert",

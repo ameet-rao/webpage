@@ -863,7 +863,10 @@ function dl(a, b, cap) {
   }
   return p[b.length];
 }
-const STOP = new Set(["and", "of", "the", "de", "la", "le", "el"]);
+const STOP = new Set(["and", "of", "the", "de", "la", "le", "el", "von", "van", "der", "da", "di", "du"]);
+const TITLES = new Set(["mr", "mrs", "ms", "miss", "dr", "sir", "dame", "lord", "lady", "madam", "madame", "professor", "prof", "saint", "st", "king", "queen", "prince", "princess", "captain", "general", "uncle", "aunt", "aunty", "jr", "sr", "ii", "iii"]);
+// a word shared by more answers than this is a category word ("shark" in "Name a shark"), not part of a name
+const partMax = (t) => Math.max(6, Math.round(t.rows.length * 0.08));
 const tokset = (n) => [...new Set(n.split(" ").filter((t) => t && !STOP.has(t)))].sort().join("|");
 const squash = (n) => n.replace(/ /g, "");
 function stems(n) { // last word, plural -> singular (and the reverse)
@@ -897,7 +900,16 @@ function index(p) {
   }
   if (!p.words) for (const [k, r] of alias) if (r) { put(loose, squash(k), r); for (const s of stems(k)) if (!exact.has(s) && !alias.has(s)) put(loose, s, r); }
   const keys = [...exact.entries(), ...[...alias.entries()].filter(([, r]) => r)];
-  return (R[p.id] = { rows, exact, alias, loose, tok, keys, words: !!p.words });
+  // part names: every word of a multi-word answer or alias ("cedric", "diggory" -> Cedric Diggory)
+  const part = new Map();
+  if (!p.words) {
+    for (const [k, r] of keys) {
+      const ws = k.split(" ").filter((w) => w.length >= 3 && !STOP.has(w) && !TITLES.has(w));
+      if (k.split(" ").length < 2) continue;
+      for (const w of ws) { const l = part.get(w) || []; if (!l.includes(r)) l.push(r); part.set(w, l); }
+    }
+  }
+  return (R[p.id] = { rows, exact, alias, loose, tok, keys, part, words: !!p.words });
 }
 function resolve(p, raw) {
   const n = normalize(raw || ""), t = index(p);
@@ -909,6 +921,19 @@ function resolve(p, raw) {
     if (r) return ["exact", r];
     const ts = tokset(n);
     if (ts.includes("|") && (r = t.tok.get(ts))) return ["exact", r];
+    // part of a name: one answer -> accept; a few -> offer the best-known one to confirm
+    const ws = n.split(" ").filter((w) => !STOP.has(w) && !TITLES.has(w));
+    if (ws.length && ws.every((w) => w.length >= 3)) {
+      let cand = null;
+      for (const w of ws) { const l = t.part.get(w) || t.part.get(w.replace(/s$/, "")); cand = !l ? [] : cand ? cand.filter((x) => l.includes(x)) : l.slice(); if (!cand.length) break; }
+      if (cand && cand.length === 1) return ["exact", cand[0], "part"];
+      if (cand && cand.length > 1 && cand.length <= partMax(t)) {
+        const [top, next] = cand.slice().sort((a, b) => a.n - b.n);
+        const clear = top.n * 3 <= next.n || (top.tier === "plankton" && next.tier !== "plankton"); // "krabs" is Mr. Krabs, not his mum
+        return [clear ? "exact" : "suggest", top, "part"]; // a clear favourite goes straight in
+      }
+      if (ws.length === 1 && cand && cand.length > partMax(t)) return ["reject"]; // a bare category word
+    }
   }
   if (n.length >= 4) { // typo: Damerau-Levenshtein 1 (short) / 2 (long) / 3 (very long); confirm before accepting
     const cap = n.length <= 6 ? 1 : n.length <= 14 ? 2 : 3;
@@ -919,9 +944,20 @@ function resolve(p, raw) {
       if (d <= cap && (!best || d < best[0] || (d === best[0] && c.n < best[1].n))) best = [d, c];
     }
     if (best) return ["suggest", best[1], "typo"];
+    if (!t.words && n.length >= 5 && !n.includes(" ")) {
+      let bp = null;
+      for (const [w, l] of t.part) {
+        if (l.length > partMax(t) || w.length < 5 || Math.abs(w.length - n.length) > 1) continue;
+        const d = dl(n, w, 1);
+        if (d <= 1) { const c = l.reduce((a, b) => (b.n < a.n ? b : a)); if (!bp || c.n < bp.n) bp = c; }
+      }
+      if (bp) return ["suggest", bp, "typo"];
+    }
   }
   return ["reject"];
 }
+
+if (/^(localhost|127\.)/.test(location.hostname)) window.__abyssResolve = resolve; // local test hook
 
 function diveOf(key) {
   key = Number(key);
