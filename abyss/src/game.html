@@ -450,7 +450,6 @@ html.rm .card.in, html.rm .card.gone, html.rm .pill, html.rm .result, html.rm .r
         <li>7 prompts a day. Same for everyone.</li>
         <li>Each prompt shows for 3 seconds, then you get 25 seconds to name one thing. Wrong guesses are free.</li>
         <li>Rare answers score big. Obvious ones float.</li>
-        <li>The pick that feels clever? The school thought of it too. That's &ldquo;Too Clever&rdquo;.</li>
         <li>Every point sinks you 10 metres. 700 is the trench.</li>
         <li>One scored dive per day. Missed one? It waits in the archive.</li>
       </ul>
@@ -544,7 +543,7 @@ const TIER = {
   deepcut:   { name: "Deep Cut",   color: "#9d7bff", comment: "True obscurity. Few go this deep.",                    sq: "🟪" },
   gem:       { name: TOP_TIER_NAME, color: "#ffd166", comment: "A hand-picked gem. Almost nobody finds this one.",     sq: "🟨" },
 };
-const TIER_ORDER = ["miss", "plankton", "tooclever", "schooler", "rare", "deepcut", "gem"];
+const TIER_ORDER = ["miss", "plankton", "schooler", "rare", "deepcut", "gem"];
 
 function rgbToHex(c) { return c; }
 
@@ -806,7 +805,7 @@ async function withRetry(fn, onRetry) {
 // abyss/pipeline). One scored attempt per dive, 25 s per prompt (+1.5 s grace), lazy timeouts.
 const PROMPT_SECONDS = 25, GRACE = 1.5;
 const DATA = window.__ABYSS__;
-const TCODE = { p: "plankton", c: "tooclever", s: "schooler", r: "rare", d: "deepcut", g: "gem" };
+const TCODE = { p: "plankton", c: "schooler", s: "schooler", r: "rare", d: "deepcut", g: "gem" };
 const TPTS = { plankton: 10, tooclever: 15, schooler: 30, rare: 60, deepcut: 85, gem: 100 };
 const BEARINGS = [[150, "Plankton", "Plenty of ocean left down there."], [250, "Schooler", "Swimming with the school."], [350, "Rare", "Below the thermocline. Nice."], [449, "Deep Cut", "Seriously deep dive."], [1e9, "One in a Billion", "Trench dweller. Absurd."]];
 const bearingOf = (s) => { const i = BEARINGS.findIndex((b) => s <= b[0]); return { index: i, name: BEARINGS[i][1], line: BEARINGS[i][2] }; };
@@ -2203,7 +2202,7 @@ function answerList(rows, cls = "") {
   return rows.map((r) => `<div class="li ${cls}" style="--tc:${TIER[r.tier].color}"><span>${esc(r.canonical)}</span><span>1 in ${fmt(r.n)} · ${TIER[r.tier].name}</span></div>${r.quip && cls === "gem" ? `<div class="quip">${esc(r.quip)}</div>` : ""}`).join("");
 }
 function allAnswers(rows) {
-  const order = ["plankton", "tooclever", "schooler", "rare", "deepcut", "gem"];
+  const order = ["plankton", "schooler", "rare", "deepcut", "gem"];
   return `<input class="find" type="search" placeholder="find an answer…" aria-label="Find an answer" autocomplete="off" spellcheck="false">` + order.map((t) => {
     const rs = rows.filter((r) => r.tier === t);
     if (!rs.length) return "";
@@ -2274,9 +2273,8 @@ function renderResults(d, nav) {
     if (!open && !more.dataset.built) {
       const c = d.catch.find((x) => x.prompt_id === b.parentElement.dataset.pid), rows = answersOf(d.dive_id, c.prompt_id);
       const pick = (tier, k) => rows.filter((r) => r.tier === tier).slice(0, k);
-      const top = rows.slice(0, 5), clever = pick("tooclever", 6), gems = pick("gem", 6);
+      const top = rows.slice(0, 5), gems = pick("gem", 6);
       more.innerHTML = `<h4>MOST COMMON</h4>${answerList(top)}`
-        + (clever.length ? `<h4>TOO CLEVER <em>· the “obscure” pick everyone has</em></h4>${answerList(clever)}` : "")
         + (gems.length ? `<h4>GEMS IN THE DEEP</h4>${answerList(gems, "gem")}` : "")
         + `<button class="pbtn all-btn">SEE ALL ${fmt(rows.length)} ANSWERS &#9662;</button><div class="all" hidden></div>`;
       $(".all-btn", more).onclick = (e) => {
@@ -2461,12 +2459,11 @@ function openFaq() {
     title: "FAQ", eyebrow: "ABYSS · HOW IT WORKS", wide: true,
     html: `<h3>THE RULES</h3><p>Seven prompts a day, the same for everyone, with a new dive at midnight US Eastern. You get 25 seconds per prompt to name one valid answer. Wrong guesses are free &mdash; keep typing until something lands or the clock runs out. One scored attempt per dive.</p>
       <h3>SCORING</h3><p>Every valid answer has a rarity tier, fixed before the dive goes live:</p>
-      <ul class="tier-key">${["plankton", "tooclever", "schooler", "rare", "deepcut", "gem"].map((k) => `<li style="--tc:${TIER[k].color}">${tierIcon(k)}<b>${TIER[k].name}</b><span>${P[k]}</span><i>${esc(TIER[k].comment)}</i></li>`).join("")}</ul>
+      <ul class="tier-key">${["plankton", "schooler", "rare", "deepcut", "gem"].map((k) => `<li style="--tc:${TIER[k].color}">${tierIcon(k)}<b>${TIER[k].name}</b><span>${P[k]}</span><i>${esc(TIER[k].comment)}</i></li>`).join("")}</ul>
       <p>Each point sinks you 10 metres. A perfect dive is 700 points: the 7,000 m trench floor.</p>
-      <h3>WHAT IS &ldquo;TOO CLEVER&rdquo;?</h3><p>The answer people reach for when they want to sound obscure, which means lots of people reach for it. It's worth 15, a little more than Plankton.</p>
       <h3>ONE IN A BILLION</h3><p>A few answers per prompt are hand-picked gems: real, fun, and rare. They're chosen for delight more than pure obscurity, so some players do find them.</p>
       <h3>WHERE THE ANSWERS COME FROM</h3><p>Each answer bank is merged from encyclopedic and dictionary sources: Wikidata (labels, alternate names, how many Wikipedia language editions cover a topic), Wikipedia list articles, the ENABLE word list and the CMU Pronouncing Dictionary. Duplicates are merged, alternate names become accepted aliases, and junk is cleaned out by hand.</p>
-      <h3>HOW RARITY IS MEASURED</h3><p>Familiarity comes from how often a name appears in written text (word-frequency data across books, news, subtitles and the web) blended with how widely an encyclopedia covers it. Answers are ranked, cut into tiers, then hand-checked: obvious picks moved up, Too Clever traps flagged, gems chosen. The &ldquo;1 in N divers&rdquo; figures and your percentile are estimates from that familiarity model, not live player counts.</p>
+      <h3>HOW RARITY IS MEASURED</h3><p>Familiarity comes from how often a name appears in written text (word-frequency data across books, news, subtitles and the web) blended with how widely an encyclopedia covers it. Answers are ranked, cut into tiers, then hand-checked: obvious picks moved up, gems chosen. The &ldquo;1 in N divers&rdquo; figures and your percentile are estimates from that familiarity model, not live player counts.</p>
       <h3>TYPOS &amp; ALIASES</h3><p>Alternate names, abbreviations, plurals, spacing and word order are accepted automatically. If you make a typo you'll see what it matches; press enter again to confirm, or keep editing.</p>
       <h3>ARCHIVE, STREAKS &amp; UNLIMITED</h3><p>Missed a day? Play it from the archive (it scores, but only same-day dives build your streak). Want more? Unlimited serves bonus dives that never touch your stats. Turn on &ldquo;Play ahead&rdquo; in settings to open the whole season now.</p>`,
   });

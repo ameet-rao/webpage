@@ -247,8 +247,8 @@ def build_prompt(spec, cands):
     for t in TIERS:
         for name in spec.get(t, []):
             recs[find(name)]["tier"] = t
-    for name in spec.get("clever", []):
-        recs[find(name)]["tier"] = "tooclever"
+    for name in spec.get("clever", []):  # the old "Too Clever" traps: everyone has them, so they score as Schooler
+        recs[find(name)]["tier"] = "schooler"
     gems = spec.get("gem", {})
     for name, quip in gems.items():
         i = find(name)

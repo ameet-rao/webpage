@@ -1,87 +1,87 @@
-[g-africa] Name a country in Africa  n=53 aliases=187  p:5 c:2 s:12 r:18 d:15 g:1
+[g-africa] Name a country in Africa  n=53 aliases=187  p:5 c:0 s:14 r:18 d:15 g:1
   p: South Africa, Egypt, Nigeria, Kenya, Morocco
-  c: Burkina Faso, Djibouti
-  s: Guinea, Chad, Sudan, Ghana, South Sudan, Libya, Ivory Coast, Uganda, Ethiopia, Zimbabwe, Republic of the Congo, Niger
+  c: 
+  s: Guinea, Chad, Sudan, Ghana, South Sudan, Libya, Ivory Coast, Uganda, Ethiopia, Zimbabwe, Republic of the Congo, Niger, Burkina Faso, Djibouti
   g: São Tomé and Príncipe
   r: Central African Republic, Somalia, Democratic Republic of the Congo, Algeria, Tunisia, Tanzania, Mali, Cameroon, Rwanda, Sierra Leone, Liberia, Zambia, Madagascar, Senegal, Malawi, Mozambique, Namibia, Cape Verde
   d(last): Botswana, Mauritius, Equatorial Guinea, Eritrea, Benin, Gambia, Togo, Burundi, Gabon, Seychelles, Mauritania, Lesotho, Guinea-Bissau, Comoros, Eswatini
 
-[g-landlocked] Name a landlocked country  n=45 aliases=125  p:5 c:1 s:10 r:13 d:15 g:1
+[g-landlocked] Name a landlocked country  n=45 aliases=125  p:5 c:0 s:11 r:13 d:15 g:1
   p: Switzerland, Afghanistan, Austria, Bolivia, Mongolia
-  c: Liechtenstein
-  s: Chad, Hungary, South Sudan, Czech Republic, Nepal, Uganda, Vatican City, Ethiopia, Zimbabwe, Serbia
+  c: 
+  s: Chad, Hungary, South Sudan, Czech Republic, Nepal, Uganda, Vatican City, Ethiopia, Zimbabwe, Serbia, Liechtenstein
   g: Uzbekistan
   r: Central African Republic, Luxembourg, Kazakhstan, Mali, Belarus, Niger, Andorra, Armenia, Azerbaijan, Paraguay, Rwanda, Zambia, Kosovo
   d(last): Slovakia, North Macedonia, Laos, Malawi, Botswana, San Marino, Moldova, Kyrgyzstan, Tajikistan, Bhutan, Turkmenistan, Burundi, Lesotho, Burkina Faso, Eswatini
 
-[g-ia] Name a country whose name ends in IA  n=38 aliases=133  p:3 c:1 s:9 r:13 d:11 g:1
+[g-ia] Name a country whose name ends in IA  n=38 aliases=133  p:3 c:0 s:10 r:13 d:11 g:1
   p: Australia, India, Russia
-  c: Micronesia
-  s: Georgia, Syria, Nigeria, Malaysia, Indonesia, Austria, Colombia, Bulgaria, Saudi Arabia
+  c: 
+  s: Georgia, Syria, Nigeria, Malaysia, Indonesia, Austria, Colombia, Bulgaria, Saudi Arabia, Micronesia
   g: North Macedonia
   r: Romania, Croatia, Ethiopia, Serbia, Cambodia, Somalia, Algeria, Tunisia, Tanzania, Armenia, Bolivia, Lithuania, Liberia
   d(last): Estonia, Latvia, Zambia, Slovenia, Saint Lucia, Slovakia, Albania, Mongolia, Namibia, Gambia, Mauritania
 
-[g-capital] Name a country's capital city  n=200 aliases=511  p:9 c:2 s:35 r:67 d:86 g:1
+[g-capital] Name a country's capital city  n=200 aliases=511  p:9 c:0 s:37 r:67 d:86 g:1
   p: London, Paris, Rome, Moscow, Washington, D.C., Berlin, Singapore, Madrid, Tokyo
-  c: Canberra, Ouagadougou
-  s: Jerusalem, Beijing, Mexico City, Vatican City, Vienna, Athens, Monaco, Seoul, Stockholm, Bangkok, Warsaw, Cairo, Brussels, Dublin, Santiago, Ottawa, Prague, New Delhi, Jakarta, Lisbon, Cape Town, Helsinki, Baghdad, Sofia, Budapest, Tehran, Damascus, Buenos Aires, Manila, Nairobi, Ankara, Kabul, Lima, Kyiv, Belgrade
+  c: 
+  s: Jerusalem, Beijing, Mexico City, Vatican City, Vienna, Athens, Monaco, Seoul, Stockholm, Bangkok, Warsaw, Cairo, Brussels, Dublin, Santiago, Ottawa, Prague, New Delhi, Jakarta, Lisbon, Cape Town, Helsinki, Baghdad, Sofia, Budapest, Tehran, Damascus, Buenos Aires, Manila, Nairobi, Ankara, Kabul, Lima, Kyiv, Belgrade, Canberra, Ouagadougou
   g: Ngerulmud
   r: Bucharest, Beirut, Bogotá, Minsk, Dhaka, Baku, Wellington, Caracas, Hanoi, Havana, Kuala Lumpur, Taipei, Sarajevo, Islamabad, Riga, Pretoria, Algiers, Vilnius, Abuja, Pyongyang, Tbilisi, Tirana, Malé, Abu Dhabi, Zagreb, Tallinn, Kuwait City, Luxembourg, Tripoli, Accra, Port Louis, Kathmandu, Riyadh,
   d(last): agua, Yamoussoukro, Kingstown, Honiara, Belmopan, Castries, Mbabane, South Tarawa, Roseau, Majuro, Basseterre, Funafuti, Nukuʻalofa, Sri Jayawardenepura Kotte, Palikir, Yaren District, Lobamba, Gitega
 
-[g-island] Name an island country  n=43 aliases=177  p:7 c:2 s:7 r:14 d:12 g:1
+[g-island] Name an island country  n=43 aliases=177  p:7 c:0 s:9 r:14 d:12 g:1
   p: Japan, Ireland, United Kingdom, New Zealand, Philippines, Iceland, Madagascar
-  c: Nauru, Tuvalu
-  s: Singapore, Indonesia, Cuba, Marshall Islands, Taiwan, Jamaica, Solomon Islands
+  c: 
+  s: Singapore, Indonesia, Cuba, Marshall Islands, Taiwan, Jamaica, Solomon Islands, Nauru, Tuvalu
   g: Kiribati
   r: Haiti, Sri Lanka, Fiji, Dominican Republic, Bahrain, Barbados, Saint Lucia, Samoa, Maldives, Papua New Guinea, Cape Verde, Trinidad and Tobago, Mauritius, Tonga
   d(last): Grenada, Dominica, Seychelles, Vanuatu, Palau, Micronesia, Saint Vincent and the Grenadines, Saint Kitts and Nevis, Timor-Leste, São Tomé and Príncipe, Comoros, Antigua and Barbuda
 
-[g-europe] Name a country in Europe  n=47 aliases=147  p:6 c:2 s:8 r:16 d:14 g:1
+[g-europe] Name a country in Europe  n=47 aliases=147  p:6 c:0 s:10 r:16 d:14 g:1
   p: France, Russia, Germany, Italy, Spain, United Kingdom
-  c: Liechtenstein, Andorra
-  s: Ireland, Turkey, Georgia, Sweden, Ukraine, Greece, Poland, Switzerland
+  c: 
+  s: Ireland, Turkey, Georgia, Sweden, Ukraine, Greece, Poland, Switzerland, Liechtenstein, Andorra
   g: San Marino
   r: Norway, Belgium, Portugal, Austria, Finland, Hungary, Bulgaria, Czech Republic, Iceland, Romania, Vatican City, Croatia, Serbia, Cyprus, Monaco, Luxembourg
   d(last): Kazakhstan, Malta, Lithuania, Estonia, Belarus, Latvia, Kosovo, Slovenia, Slovakia, North Macedonia, Albania, Moldova, Montenegro, Bosnia and Herzegovina
 
-[g-china] Name a country that borders China  n=14 aliases=1  p:4 c:1 s:1 r:4 d:3 g:1
+[g-china] Name a country that borders China  n=14 aliases=1  p:4 c:0 s:2 r:4 d:3 g:1
   p: Russia, India, Mongolia, North Korea
-  c: Bhutan
-  s: Pakistan
+  c: 
+  s: Pakistan, Bhutan
   g: Afghanistan
   r: Vietnam, Nepal, Kazakhstan, Laos
   d(last): Myanmar, Kyrgyzstan, Tajikistan
 
-[g-spanish] Name a country where Spanish is an official language  n=21 aliases=66  p:4 c:1 s:3 r:7 d:5 g:1
+[g-spanish] Name a country where Spanish is an official language  n=21 aliases=66  p:4 c:0 s:4 r:7 d:5 g:1
   p: United States, Mexico, Spain, Argentina
-  c: Equatorial Guinea
-  s: Cuba, Chile, Colombia
+  c: 
+  s: Cuba, Chile, Colombia, Equatorial Guinea
   g: Paraguay
   r: Venezuela, Peru, Panama, El Salvador, Ecuador, Guatemala, Honduras
   d(last): Dominican Republic, Costa Rica, Bolivia, Nicaragua, Antigua and Barbuda
 
-[g-french] Name a country where French is an official language  n=28 aliases=108  p:4 c:1 s:4 r:10 d:8 g:1
+[g-french] Name a country where French is an official language  n=28 aliases=108  p:4 c:0 s:5 r:10 d:8 g:1
   p: Canada, France, Switzerland, Belgium
-  c: Haiti
-  s: Central African Republic, Guinea, Chad, Ivory Coast
+  c: 
+  s: Central African Republic, Guinea, Chad, Ivory Coast, Haiti
   g: Vanuatu
   r: Republic of the Congo, Democratic Republic of the Congo, Monaco, Luxembourg, Cameroon, Rwanda, Madagascar, Senegal, Mauritius, Equatorial Guinea
   d(last): Benin, Togo, Burundi, Gabon, Seychelles, Mauritania, Djibouti, Comoros
 
-[g-asia] Name a country in Asia  n=48 aliases=198  p:6 c:1 s:10 r:15 d:15 g:1
+[g-asia] Name a country in Asia  n=48 aliases=198  p:6 c:0 s:11 r:15 d:15 g:1
   p: China, India, Russia, Japan, South Korea, Thailand
-  c: Bhutan
-  s: Israel, Iran, North Korea, Turkey, Pakistan, Jordan, Iraq, Syria, Singapore, Vietnam
+  c: 
+  s: Israel, Iran, North Korea, Turkey, Pakistan, Jordan, Iraq, Syria, Singapore, Vietnam, Bhutan
   g: Timor-Leste
   r: Philippines, Malaysia, Indonesia, Afghanistan, Taiwan, Lebanon, Palestine, Bangladesh, Saudi Arabia, Yemen, Nepal, Myanmar, Qatar, Cambodia, Sri Lanka
   d(last): Kuwait, United Arab Emirates, Bahrain, Kazakhstan, Armenia, Azerbaijan, Oman, Maldives, Mongolia, Laos, Uzbekistan, Brunei, Kyrgyzstan, Tajikistan, Turkmenistan
 
-[g-uscap] Name a US state capital  n=50 aliases=194  p:4 c:2 s:12 r:16 d:15 g:1
+[g-uscap] Name a US state capital  n=50 aliases=194  p:4 c:0 s:14 r:16 d:15 g:1
   p: Boston, Atlanta, Austin, Sacramento
-  c: Pierre, Montpelier
-  s: Little Rock, Salt Lake City, Denver, Phoenix, Oklahoma City, Columbus, Jackson, Nashville, Indianapolis, Saint Paul, Montgomery, Honolulu
+  c: 
+  s: Little Rock, Salt Lake City, Denver, Phoenix, Oklahoma City, Columbus, Jackson, Nashville, Indianapolis, Saint Paul, Montgomery, Honolulu, Pierre, Montpelier
   g: Juneau
   r: Columbia, Richmond, Lincoln, Santa Fe, Springfield, Hartford, Albany, Providence, Des Moines, Madison, Raleigh, Boise, Carson City, Tallahassee, Jefferson City, Helena
   d(last): Dover, Baton Rouge, Concord, Topeka, Harrisburg, Salem, Charleston, Frankfort, Augusta, Cheyenne, Bismarck, Trenton, Annapolis, Lansing, Olympia
@@ -94,10 +94,10 @@
   r: Cambridge, Sacramento, Richmond, Milwaukee, Birmingham, Montgomery, Indianapolis, Minneapolis, Buffalo, Orlando, Manchester, Memphis, Cincinnati, Green Bay, New Haven, Oakland, San Juan, Tampa, Albany, Colorado Springs, Providence, Gary, Fort Wayne, Hartford, Louisville, Berkeley, Honolulu, Jacksonv
   d(last): Woodbridge, Nampa, New Braunfels, Davie, Edinburg, Livonia, Lewisville, Vacaville, Longmont, Hesperia, Avondale, Pearland, Conroe, Riverview, Metairie, Deltona, Bayamón, Menifee, Caguas, Jurupa Valley
 
-[g-usstate] Name a US state  n=50 aliases=319  p:4 c:1 s:12 r:15 d:17 g:1
+[g-usstate] Name a US state  n=50 aliases=319  p:4 c:0 s:13 r:15 d:17 g:1
   p: California, Florida, Texas, New York
-  c: Wyoming
-  s: Hawaii, Arizona, Ohio, Illinois, Alaska, Virginia, Pennsylvania, Georgia, New Jersey, Alabama, Colorado, Massachusetts
+  c: 
+  s: Hawaii, Arizona, Ohio, Illinois, Alaska, Virginia, Pennsylvania, Georgia, New Jersey, Alabama, Colorado, Massachusetts, Wyoming
   g: Delaware
   r: Maryland, Michigan, Nevada, Indiana, Utah, Oregon, Wisconsin, Tennessee, Washington, New Mexico, Minnesota, Louisiana, Missouri, Connecticut, Kentucky
   d(last): Kansas, Iowa, Oklahoma, South Carolina, Arkansas, North Carolina, Idaho, West Virginia, Mississippi, Vermont, Nebraska, Maine, Montana, New Hampshire, South Dakota, North Dakota, Rhode Island
@@ -110,42 +110,42 @@
   r: Badlands, Big Bend, Canyonlands, Crater Lake, Hawaii Volcanoes, Redwood, Mammoth Cave, Carlsbad Caverns, Capitol Reef, Kings Canyon, Glacier Bay, Haleakala, Hot Springs, Saguaro, Petrified Forest, Mesa Verde, Theodore Roosevelt, Voyageurs, Wind Cave, White Sands, Gateway Arch
   d(last): es, Great Sand Dunes, Black Canyon of the Gunnison, Great Basin, Guadalupe Mountains, North Cascades, Kenai Fjords, Katmai, Kobuk Valley, Lake Clark, Wrangell–St. Elias, American Samoa, Virgin Islands
 
-[g-rivers] Name a river that's over 1,000 km long  n=223 aliases=389  p:8 c:1 s:34 r:76 d:103 g:1
+[g-rivers] Name a river that's over 1,000 km long  n=223 aliases=389  p:8 c:0 s:35 r:76 d:103 g:1
   p: Nile, Amazon, Mississippi, Yangtze, Danube, Missouri, Rhine, Volga
-  c: Yenisey
-  s: Mekong, Ganges, Congo, Rio Grande, Colorado, Yellow River, Indus, Niger, Euphrates, Tigris, Columbia, Yukon, Ohio, Mackenzie, Saint Lawrence, Murray, Orinoco, Paraná, Arkansas, Snake, Brahmaputra, Dnieper, Elbe, Loire, Ural, Amur, Lena, Ob, Irtysh, Limpopo, Orange, Don, Vistula, Tagus
+  c: 
+  s: Mekong, Ganges, Congo, Rio Grande, Colorado, Yellow River, Indus, Niger, Euphrates, Tigris, Columbia, Yukon, Ohio, Mackenzie, Saint Lawrence, Murray, Orinoco, Paraná, Arkansas, Snake, Brahmaputra, Dnieper, Elbe, Loire, Ural, Amur, Lena, Yenisey, Ob, Irtysh, Limpopo, Orange, Don, Vistula, Tagus
   g: Zambezi
   r: Red River, Irrawaddy River, Oder, Platte, White, Blue Nile, Uruguay, Kızıl River, Negro, Pearl, Red River (Asia), Tennessee, Senegal, Grande, Han, Gambia, Wu, Río de la Plata, Neva, Madeira, São Francisco, Volta, Ottawa, Kama, Fly, Krishna, Fraser, Magdalena, Yamuna, Rio Grande de Santiago, Oka, Nel
   d(last): i, Parnaíba, Lukuga, Sankuru, Omolon, Usumacinta, Tietê, Yalong, Juruena, Taseyeva, Jialing River, Mamberamo River, Iriri, Markha, Tyung, Apaporis, Inírida, Koksoak, Aripuanã, Juruá, Ghaghara, Aruwimi
 
-[g-greekisle] Name a Greek island  n=534 aliases=345  p:8 c:1 s:34 r:160 d:330 g:1
+[g-greekisle] Name a Greek island  n=534 aliases=345  p:8 c:0 s:35 r:160 d:330 g:1
   p: Rhodes, Crete, Corfu, Santorini, Kos, Delos, Lesbos, Mykonos
-  c: Ithaca
-  s: Samos, Milos, Chios, Ios, Naxos Island, Andros, Patmos, Salamis Island, Paros, Kea, Zakynthos, Euboea, Lemnos, Aegina, Syros, Samothrace, Dia, Lefkada, Antikythera, Paxos, Thasos, Poros, Icaria, Tinos, Skiathos, Ro, Skopelos, Kalymnos, Karpathos, Amorgos, Leros, Symi, Sifnos, Saria island
+  c: 
+  s: Ithaca, Samos, Milos, Chios, Ios, Naxos Island, Andros, Patmos, Salamis Island, Paros, Kea, Zakynthos, Euboea, Lemnos, Aegina, Syros, Samothrace, Dia, Lefkada, Antikythera, Paxos, Thasos, Poros, Icaria, Tinos, Skiathos, Ro, Skopelos, Kalymnos, Karpathos, Amorgos, Leros, Symi, Sifnos, Saria island
   g: Cephalonia
   r: Spetses, Folegandros, Antiparos, Nisyros, Tilos, Spinalonga, Skorpios, Halki, Vido, Nea Kameni, Agios Georgios, Kyra Panagia, Souda, Keros, Lazaretto, Vous Island, Ioannina Island, Tongo Island, Christiani island, Makri, Patroklos, Agios Minas, Palea Kameni, Modi, Agios Nikolaos, Chryse Island, Pana
   d(last):  Kalymnou, Krevatio Kalymnou, Savoura islet, Tragonera islet, Gialesino islet, Diakoftis islet, Plaka Kasou, Moni Astypalaias, Panagia Thasou, Mikri Akradia Milou, Agios Andreas Kimolou, Karteli Ydras
 
-[g-volcano] Name a volcano  n=821 aliases=888  p:7 c:1 s:35 r:160 d:617 g:1
+[g-volcano] Name a volcano  n=821 aliases=888  p:7 c:0 s:36 r:160 d:617 g:1
   p: Mount Vesuvius, Mount Etna, Mount Fuji, Mount St. Helens, Mount Kilimanjaro, Mauna Loa, Kīlauea
-  c: Krakatoa
-  s: Mount Pinatubo, Mauna Kea, Mount Rainier, Eyjafjallajökull, Popocatépetl, Mount Tambora, Stromboli, Mount Pelée, Mount Erebus, Mount Ararat, Teide, Cotopaxi, Hekla, Nevado del Ruiz, Mount Hood, Mount Shasta, Sakurajima, Mount Merapi, Taal Volcano, Mount Nyiragongo, Mayon, Chimborazo, Mount Agung, Laki, Mount Ruapehu, Erta Ale, Mount Damavand, Mount Cameroon, Mount Baker, Île Amsterdam, Santa María
+  c: 
+  s: Krakatoa, Mount Pinatubo, Mauna Kea, Mount Rainier, Eyjafjallajökull, Popocatépetl, Mount Tambora, Stromboli, Mount Pelée, Mount Erebus, Mount Ararat, Teide, Cotopaxi, Hekla, Nevado del Ruiz, Mount Hood, Mount Shasta, Sakurajima, Mount Merapi, Taal Volcano, Mount Nyiragongo, Mayon, Chimborazo, Mount Agung, Laki, Mount Ruapehu, Erta Ale, Mount Damavand, Mount Cameroon, Mount Baker, Île Amsterdam, S
   g: Parícutin
   r: Mount Aso, Mount Adams, Mount Pico, Mount Hasan, Yellowstone volcano, Mount Cleveland, Mount Scenery, Santiago Island, Mount Bromo, Barren Island, Mount Hudson, Mount Bandai, Puy de Dôme, Pico do Fogo, Central Island, Santa Ana Volcano, Mawson Peak, Vulcano, Lassen Peak, Mount Redoubt, Socorro Islan
   d(last):  Hill, Amorong, Bibinoi Hill, Mentolat, Tupan Patera, Malinao Volcano, Ljósufjöll, Shishel, Prevo Peak, Tshibinda, Leroboleng, Mount Teon, Colachi, Dazhbog Patera, Sacabaya, Masubi, Fueguino, Platanar
 
-[g-sea] Name a sea (not an ocean)  n=141 aliases=294  p:8 c:1 s:32 r:48 d:51 g:1
+[g-sea] Name a sea (not an ocean)  n=141 aliases=294  p:8 c:0 s:33 r:48 d:51 g:1
   p: Mediterranean Sea, Caribbean Sea, Red Sea, Black Sea, Dead Sea, Caspian Sea, North Sea, Baltic Sea
-  c: Sargasso Sea
-  s: South China Sea, Arabian Sea, Aegean Sea, Adriatic Sea, Sea of Japan, Bering Sea, Irish Sea, Coral Sea, Yellow Sea, Tasman Sea, Ionian Sea, Tyrrhenian Sea, Norwegian Sea, Barents Sea, East China Sea, Sea of Marmara, Sea of Azov, Andaman Sea, Java Sea, Ross Sea, Celtic Sea, Labrador Sea, Beaufort Sea, Greenland Sea, Philippine Sea, Sea of Okhotsk, Kara Sea, Laptev Sea, White Sea, English Channel, G
+  c: 
+  s: South China Sea, Arabian Sea, Aegean Sea, Adriatic Sea, Sea of Japan, Bering Sea, Irish Sea, Coral Sea, Sargasso Sea, Yellow Sea, Tasman Sea, Ionian Sea, Tyrrhenian Sea, Norwegian Sea, Barents Sea, East China Sea, Sea of Marmara, Sea of Azov, Andaman Sea, Java Sea, Ross Sea, Celtic Sea, Labrador Sea, Beaufort Sea, Greenland Sea, Philippine Sea, Sea of Okhotsk, Kara Sea, Laptev Sea, White Sea, Engl
   g: Weddell Sea
   r: Hudson Bay, Gulf of Finland, Lincoln Sea, East Siberian Sea, Solomon Sea, Davis Sea, Timor Sea, Scotia Sea, Flores Sea, Cooperation Sea, Bali Sea, Banda Sea, Ligurian Sea, Sulu Sea, Baffin Bay, Sea of Crete, Argentine Sea, Bismarck Sea, Libyan Sea, Chukchi Sea, Archipelago Sea, Eastern Mediterranean
   d(last): Icarian Sea, Littorina Sea, Riiser-Larsen Sea, Natuna Sea, Väinameri, Erythraean Sea, Iroise Sea, Jiaozhou Bay, Yatsushiro Sea, Yoldia Sea, Eemian sea, Shantar Sea, Sea of Zanj, Olgastretet, Lopphavet
 
-[g-desert] Name a desert  n=164 aliases=216  p:6 c:1 s:36 r:56 d:64 g:1
+[g-desert] Name a desert  n=164 aliases=216  p:6 c:0 s:37 r:56 d:64 g:1
   p: Sahara, Gobi Desert, Mojave Desert, Kalahari Desert, Sonoran Desert, Arabian Desert
-  c: Antarctic Desert
-  s: Namib, Thar Desert, Death Valley, Great Victoria Desert, Chihuahuan Desert, Taklamakan, Great Basin Desert, Negev, Syrian Desert, Rub' al Khali, Karakum Desert, Kyzyl Kum, Great Sandy Desert, Simpson Desert, Painted Desert, Libyan Desert, Nubian Desert, Colorado Desert, Black Rock Desert, Patagonian Desert, Dasht-e Lut, Dasht-e Kavir, Eastern Desert, Sinai Peninsula, Gibson Desert, Little Sandy De
+  c: 
+  s: Antarctic Desert, Namib, Thar Desert, Death Valley, Great Victoria Desert, Chihuahuan Desert, Taklamakan, Great Basin Desert, Negev, Syrian Desert, Rub' al Khali, Karakum Desert, Kyzyl Kum, Great Sandy Desert, Simpson Desert, Painted Desert, Libyan Desert, Nubian Desert, Colorado Desert, Black Rock Desert, Patagonian Desert, Dasht-e Lut, Dasht-e Kavir, Eastern Desert, Sinai Peninsula, Gibson Deser
   g: Atacama Desert
   r: Ténéré desert, Monte Desert, Ordos Desert, Ryn Desert, Grand Erg Occidental, Thal, Lop Desert, Yuma Desert, Kaʻū Desert, Danakil Desert, Antelope Valley, Indus Valley desert, Arabah, Sturt Stony Desert, Tanami Desert, Sakhir, Aral Karakum, Salvador Dalí Desert, Coastal desert of Peru, Dasht-e Margo,
   d(last):  Mexican matorral, Moçâmedes Desert, Jiddat al-Harasis, Amaṭlîch, Nitrian Desert, Tirari-Sturt stony desert, Kachho, Erg Tiffernine, Goravan State Nature Reservation, Al Khatim Desert, Calansho Desert
@@ -158,26 +158,26 @@
   r: Mali, Oman
   d(last): Togo
 
-[g-americas] Name a country in North or South America (Caribbean included)  n=35 aliases=118  p:5 c:1 s:5 r:12 d:11 g:1
+[g-americas] Name a country in North or South America (Caribbean included)  n=35 aliases=118  p:5 c:0 s:6 r:12 d:11 g:1
   p: United States, Canada, Mexico, Brazil, Argentina
-  c: Belize
-  s: Cuba, Chile, Colombia, Venezuela, Jamaica
+  c: 
+  s: Cuba, Chile, Colombia, Venezuela, Jamaica, Belize
   g: Suriname
   r: Peru, Panama, Haiti, Uruguay, El Salvador, Ecuador, Guatemala, Honduras, Dominican Republic, Costa Rica, Bolivia, Bahamas
   d(last): Barbados, Nicaragua, Saint Lucia, Guyana, Paraguay, Trinidad and Tobago, Grenada, Dominica, Saint Vincent and the Grenadines, Saint Kitts and Nevis, Antigua and Barbuda
 
-[g-lake] Name a lake  n=1516 aliases=1953  p:7 c:1 s:35 r:160 d:1312 g:1
+[g-lake] Name a lake  n=1516 aliases=1953  p:7 c:0 s:36 r:160 d:1312 g:1
   p: Lake Superior, Lake Michigan, Lake Victoria, Lake Tahoe, Lake Huron, Lake Erie, Lake Ontario
-  c: Loch Ness
-  s: Lake Titicaca, Great Salt Lake, Lake Geneva, Lake Como, Caspian Sea, Lake Tanganyika, Lake Malawi, Crater Lake, Lake Mead, Lake Powell, Lake Placid, Lake Louise, Lake Okeechobee, Lake Champlain, Lake Winnipeg, Great Bear Lake, Great Slave Lake, Lake Garda, Lake Lucerne, Lake Constance, Lake Bled, Lake Chad, Lake Nasser, Lake Ladoga, Lake Balaton, Lake Maggiore, Loch Lomond, Windermere, Lough Neagh
+  c: 
+  s: Loch Ness, Lake Titicaca, Great Salt Lake, Lake Geneva, Lake Como, Caspian Sea, Lake Tanganyika, Lake Malawi, Crater Lake, Lake Mead, Lake Powell, Lake Placid, Lake Louise, Lake Okeechobee, Lake Champlain, Lake Winnipeg, Great Bear Lake, Great Slave Lake, Lake Garda, Lake Lucerne, Lake Constance, Lake Bled, Lake Chad, Lake Nasser, Lake Ladoga, Lake Balaton, Lake Maggiore, Loch Lomond, Windermere, 
   g: Lake Baikal
   r: Lake Kivu, Lake Turkana, Lake Volta, Lake Ohrid, Lake Van, Issyk-Kul, Lake Inle, Tonle Sap, Lake Hillier, Lake Natron, Lake Retba, Lake Pontchartrain, Lake George, Lake Winnipesaukee, Mono Lake, Yellowstone Lake, Lake Saint Clair, Lake Simcoe, Lake Athabasca, Lake of the Woods, Lake Vostok, Lake Tek
   d(last):  Himayat Sagar, Lake Endla, Lake Kazuni, Lovatnet, Ladik Lake, Pekwachnamaykoskwaskwaypinwanik Lake, Lake Umayo, Włocławek Reservoir, Galadusys, Kalibek, Kyzylkak, Valgjärv, Lake Anosy, Chengcing Lake
 
-[g-euro] Name a country that uses the euro  n=26 aliases=80  p:4 c:2 s:4 r:8 d:7 g:1
+[g-euro] Name a country that uses the euro  n=26 aliases=80  p:4 c:0 s:6 r:8 d:7 g:1
   p: France, Germany, Italy, Spain
-  c: Kosovo, Montenegro
-  s: Ireland, Greece, Belgium, Portugal
+  c: 
+  s: Ireland, Greece, Belgium, Portugal, Kosovo, Montenegro
   g: Bulgaria
   r: Austria, Finland, Vatican City, Croatia, Cyprus, Monaco, Luxembourg, Malta
   d(last): Lithuania, Estonia, Latvia, Slovenia, Slovakia, San Marino, Andorra
@@ -198,17 +198,17 @@
   r: Greater Caucasus, Brazilian Highlands, Ethiopian Highlands, Lesser Caucasus, Armenian Highlands, Julian Alps, Bohemian Forest, Australian Alps, Vienna Woods, Crimean Mountains, High Atlas, Plain of Jars, Japanese Alps, Annapurna, Anti-Atlas, Western Alps, Massif Central, Baba Mountain, Serra do Mar,
   d(last): bet Mountains, Piatra Craiului Mountains, Ammergau Alps, Peloritani, Noachis Terra, Silsilat Jibāl Qandīl, Saltoro Mountains, Viljuy plateau, Javakheti Range, Saylyugem Mountains, Asterousia Mountains
 
-[n-dino] Name a dinosaur  n=1888 aliases=61  p:8 c:1 s:35 r:159 d:1684 g:1
+[n-dino] Name a dinosaur  n=1888 aliases=61  p:8 c:0 s:36 r:159 d:1684 g:1
   p: Tyrannosaurus, Triceratops, Velociraptor, Stegosaurus, Brachiosaurus, Spinosaurus, Diplodocus, Brontosaurus
-  c: Parasaurolophus
-  s: Ankylosaurus, Allosaurus, Iguanodon, Pachycephalosaurus, Apatosaurus, Dilophosaurus, Carnotaurus, Giganotosaurus, Argentinosaurus, Gallimimus, Compsognathus, Deinonychus, Utahraptor, Therizinosaurus, Oviraptor, Protoceratops, Styracosaurus, Maiasaura, Edmontosaurus, Baryonyx, Microraptor, Archaeopteryx, Megalosaurus, Coelophysis, Plateosaurus, Mamenchisaurus, Troodon, Albertosaurus, Carcharodontos
+  c: 
+  s: Ankylosaurus, Allosaurus, Parasaurolophus, Iguanodon, Pachycephalosaurus, Apatosaurus, Dilophosaurus, Carnotaurus, Giganotosaurus, Argentinosaurus, Gallimimus, Compsognathus, Deinonychus, Utahraptor, Therizinosaurus, Oviraptor, Protoceratops, Styracosaurus, Maiasaura, Edmontosaurus, Baryonyx, Microraptor, Archaeopteryx, Megalosaurus, Coelophysis, Plateosaurus, Mamenchisaurus, Troodon, Albertosauru
   g: Irritator
   r: Yi, Mahakala, Drinker, Saturnalia, Talos, Avalonia, Ingenia, Banji, Khaan, Zuul, Proa, Smok, Moros, Shri, Tawa, Beg, Thanos, Haya, Ceratosaurus, Eoraptor, Acrocanthosaurus, Massospondylus, Tarbosaurus, Abelisaurus, Euoplocephalus, Herrerasaurus, Corythosaurus, Kentrosaurus, Barosaurus, Psittacosauru
   d(last): endusaurus, Galtonia, Itaguyra, Leptorhynchos, Ornithomerus, Palaeosauriscus, Parrosaurus, Polyodontosaurus, Siamodracon, Unicerosaurus, Dasygnathoides, Dasygnathus, Picrodon, Rewasaurus, Sibirosaurus
 
-[n-dog] Name a dog breed  n=928 aliases=770  p:8 c:1 s:36 r:160 d:722 g:1
+[n-dog] Name a dog breed  n=928 aliases=770  p:8 c:0 s:37 r:160 d:722 g:1
   p: Golden Retriever, Labrador Retriever, German Shepherd, Poodle, Bulldog, Beagle, Chihuahua, Pug
-  c: Xoloitzcuintle
+  c: 
   s: Dachshund, Siberian Husky, Rottweiler, Boxer, Great Dane, Yorkshire Terrier, French Bulldog, Shih Tzu, Border collie, Pomeranian, Pembroke Welsh Corgi, Dobermann, Dalmatian, Australian Shepherd, Cocker spaniel, Maltese, American Pit Bull Terrier, St. Bernard, Greyhound, Bernese Mountain Dog, Shiba Inu, Akita, Basset hound, Bloodhound, Jack Russell Terrier, Newfoundland dog, Chow Chow, Samoyed, Rou
   g: Lagotto Romagnolo
   r: English Mastiff, Irish wolfhound, Alaskan Malamute, Papillon, Australian Cattle Dog, Central Asian Shepherd Dog, Belgian Shepherd, Caucasian Shepherd Dog, English Pointer, New Guinea singing dog, Bull Terrier, Japanese Chin, Brittany, Portuguese water dog, White Swiss Shepherd, American Bulldog, Gre
@@ -222,18 +222,18 @@
   r: York Chocolate, Australian Mist, Havana Brown, Pixie-bob, Foreign White, Domestic short-haired cat, European Shorthair, Aegean cat, Domestic long-haired cat, Snowshoe, Traditional Persian, Oregon Rex, California Spangled, Arabian Mau, Korat, Serengeti cat, Javanese, Rex mutation, Safari, American Bo
   d(last): ental Bicolour, Ashera, Owyhee Bob, FoldEx cat, Squitten, Suphalak, Toybob, Lambkin, Antipodean, Kohana, Kinkalow, Kanaani cat, Jianzhou cat, Dwelf, Genetta, Pantherina, Deutsche Langhaarkatze, Kohona
 
-[n-shark] Name a type of shark  n=548 aliases=508  p:7 c:2 s:34 r:160 d:344 g:1
+[n-shark] Name a type of shark  n=548 aliases=508  p:7 c:0 s:36 r:160 d:344 g:1
   p: Great white shark, Hammerhead shark, Tiger shark, Bull shark, Whale shark, Shortfin mako shark, Nurse shark
-  c: Megalodon, Goblin shark
-  s: Lemon shark, Blue shark, Basking shark, Thresher shark, Blacktip reef shark, Sand tiger shark, Wobbegong, Leopard shark, Angel shark, Cookiecutter shark, Frilled shark, Megamouth shark, Oceanic whitetip shark, Great hammerhead, Spiny dogfish, Zebra shark, Bonnethead, Porbeagle, Port Jackson shark, Bluntnose sixgill shark, Silky shark, Epaulette shark, School shark, Small-spotted catshark, River sh
+  c: 
+  s: Megalodon, Goblin shark, Lemon shark, Blue shark, Basking shark, Thresher shark, Blacktip reef shark, Sand tiger shark, Wobbegong, Leopard shark, Angel shark, Cookiecutter shark, Frilled shark, Megamouth shark, Oceanic whitetip shark, Great hammerhead, Spiny dogfish, Zebra shark, Bonnethead, Porbeagle, Port Jackson shark, Bluntnose sixgill shark, Silky shark, Epaulette shark, School shark, Small-s
   g: Greenland shark
   r: Nervous shark, Common smooth-hound, Coral catshark, Chain catshark, Mako shark, Spinner shark, Northern river shark, Graceful shark, Pocket shark, Smooth hammerhead, Galapagos shark, Dusky shark, Borneo shark, Japanese catshark, Pacific sleeper shark, Ganges shark, Sand devil, Cloudy catshark, Smoot
   d(last): ark, Papuan lanternshark, Atlantic lobefin dogfish, Manocherian's catshark, Marsha's lanternshark, Whitecheek lanternshark, Lowfin houndshark, Brazilian filetail catshark, Indonesian filetail catshark
 
-[n-whale] Name a whale, dolphin or porpoise  n=120 aliases=200  p:7 c:1 s:28 r:41 d:42 g:1
+[n-whale] Name a whale, dolphin or porpoise  n=120 aliases=200  p:7 c:0 s:29 r:41 d:42 g:1
   p: Blue whale, Orca, Humpback whale, Bottlenose dolphin, Sperm whale, Beluga whale, Gray whale
-  c: Narwhal
-  s: Minke whale, Fin whale, Right whale, Bowhead whale, Pilot whale, Harbour porpoise, Amazon river dolphin, Short-beaked Common Dolphin, Spinner dolphin, Risso's Dolphin, Dusky dolphin, Hector's dolphin, Irrawaddy dolphin, False killer whale, Cuvier's Beaked Whale, Sei whale, Bryde's Whale, Baiji, Dall's porpoise, White-beaked dolphin, Southern right whale, North Atlantic right whale, North Pacific r
+  c: 
+  s: Narwhal, Minke whale, Fin whale, Right whale, Bowhead whale, Pilot whale, Harbour porpoise, Amazon river dolphin, Short-beaked Common Dolphin, Spinner dolphin, Risso's Dolphin, Dusky dolphin, Hector's dolphin, Irrawaddy dolphin, False killer whale, Cuvier's Beaked Whale, Sei whale, Bryde's Whale, Baiji, Dall's porpoise, White-beaked dolphin, Southern right whale, North Atlantic right whale, North 
   g: Vaquita
   r: Common bottlenose dolphin, Rough-toothed dolphin, Atlantic spotted dolphin, True's beaked whale, Pygmy right whale, Long-beaked common dolphin, Dwarf sperm whale, Pacific white-sided dolphin, Right whale dolphin, Melon-headed whale, Gray's beaked whale, La Plata dolphin, Chilean dolphin, Northern ri
   d(last):  beaked whale, Attockicetus, Akishima whale, Tamanend's bottlenose dolphin, Arktocara, Ancalecetus, Australodelphis, Isthminia, Diaphorocetus, Balaenoptera bertae, Placoziphius, Sulakocetus, Albicetus
@@ -246,74 +246,74 @@
   r: Australian Masked Owl, Pharaoh Eagle-Owl, Southern White-faced Owl, Philippine Eagle-Owl, Fearful Owl, Screech owl, Black-and-white owl, Bare-legged Owl, Dusky Eagle-Owl, Malay Eagle-owl, White-fronted Scops Owl, Striped Owl, Sandy Scops Owl, Madagascar Owl, Jamaican owl, Fraser's Eagle-Owl, Ural Ow
   d(last): mbar Boobook, Timor boobook, Alor boobook, Rote boobook, Annobon Scops Owl, Buru boobook, Tasmanian boobook, Wetar scops owl, Banggai Scops-owl, Kurochkin's pygmy owl, Oraristrix, Curaçao-Schleiereule
 
-[n-parrot] Name a parrot  n=455 aliases=461  p:5 c:1 s:38 r:155 d:255 g:1
+[n-parrot] Name a parrot  n=455 aliases=461  p:5 c:0 s:39 r:155 d:255 g:1
   p: Macaw, Cockatoo, Parakeet, Budgerigar, Grey Parrot
-  c: Kakapo
-  s: Cockatiel, Lovebird, Amazon parrot, Conure, Rainbow Lorikeet, Scarlet macaw, Blue-and-yellow Macaw, Hyacinth Macaw, Eclectus parrot, Rosella, Galah, Monk Parakeet, Carolina Parakeet, Sulphur-crested Cockatoo, Lory, Kākā, Night parrot, Spix's Macaw, Golden Parakeet, Blue-headed Parrot, Red-fan Parrot, Hanging parrot, Yellow-faced Parrot, Imperial Amazon, Black-headed Parrot, Australian King Parrot,
+  c: 
+  s: Cockatiel, Lovebird, Kakapo, Amazon parrot, Conure, Rainbow Lorikeet, Scarlet macaw, Blue-and-yellow Macaw, Hyacinth Macaw, Eclectus parrot, Rosella, Galah, Monk Parakeet, Carolina Parakeet, Sulphur-crested Cockatoo, Lory, Kākā, Night parrot, Spix's Macaw, Golden Parakeet, Blue-headed Parrot, Red-fan Parrot, Hanging parrot, Yellow-faced Parrot, Imperial Amazon, Black-headed Parrot, Australian King
   g: Kea
   r: Double-eyed Fig Parrot, Tiger parrot, Rose-ringed Parakeet, Green parakeet, Paradise Parrot, Mountain Parakeet, Barred Parakeet, Eastern Ground Parrot, Puerto Rican Amazon, Meyer's Parrot, Elegant Parrot, Yellow-crowned Amazon, Red-breasted Parakeet, Brown-headed Parrot, Blue-crowned Hanging Parrot,
   d(last): uoise-winged parrotlet, Diademed amazon, Hellmayr's Parakeet, Naretha bluebonnet, Sinoto's Lorikeet, Tanimbar eclectus, Simeulue parrot, Perija parakeet, Pyrrhura pallescens, Azuero parakeet, Mopsitta
 
-[n-horse] Name a horse breed  n=598 aliases=474  p:8 c:1 s:34 r:160 d:394 g:1
+[n-horse] Name a horse breed  n=598 aliases=474  p:8 c:0 s:35 r:160 d:394 g:1
   p: Arabian horse, Thoroughbred, Mustang, Clydesdale horse, Shetland pony, American Quarter Horse, Appaloosa, Friesian horse
-  c: Akhal-Teke
-  s: Shire horse, Morgan horse, Andalusian horse, Percheron, American Paint Horse, Tennessee Walking Horse, Lipizzan, Icelandic horse, Belgian horse, Hanoverian horse, Standardbred, Welsh pony, Connemara pony, Haflinger, Lusitano, Paso Fino, Trakehner, Missouri Fox Trotter, Fjord horse, Exmoor pony, Marwari horse, Brumby, Russian Don, New Forest pony, Cleveland Bay, Fell pony, American Cream Draft, Alt
+  c: 
+  s: Shire horse, Morgan horse, Andalusian horse, Percheron, American Paint Horse, Tennessee Walking Horse, Lipizzan, Icelandic horse, Akhal-Teke, Belgian horse, Hanoverian horse, Standardbred, Welsh pony, Connemara pony, Haflinger, Lusitano, Paso Fino, Trakehner, Missouri Fox Trotter, Fjord horse, Exmoor pony, Marwari horse, Brumby, Russian Don, New Forest pony, Cleveland Bay, Fell pony, American Crea
   g: Falabella
   r: Canadian horse, Banker horse, Barb horse, Anglo-Arabian, Highland pony, Suffolk Punch, North Swedish Horse, Hackney horse, Mongolian horse, Australian Stock Horse, Dutch Draft, Soviet Heavy Draft, American Walking Pony, Belgian Draught, Pony of the Americas, Java Pony, Italian Heavy Draft, Bosnian M
   d(last): te y Galope, Galshar, Javakhuri Harness Horse, Carrossier noir du Cotentin, Zhongdian, Wenshan, Sachsen-Anhaltiner Warmblut, Basseri horse, Xilingol horse, Bachmat, Jianchang, Merak-Saktenpata, Muniqi
 
-[n-wildcat] Name a species of wild cat  n=53 aliases=102  p:6 c:1 s:11 r:16 d:18 g:1
+[n-wildcat] Name a species of wild cat  n=53 aliases=102  p:6 c:0 s:12 r:16 d:18 g:1
   p: Tiger, Lion, Leopard, Snow leopard, Jaguar, Cheetah
-  c: Ocelot
-  s: Sand cat, Jungle cat, Cougar, Fishing cat, African golden cat, Leopard cat, Chinese mountain cat, Lynx, Asian golden cat, European wildcat, Flat-headed cat
+  c: 
+  s: Sand cat, Jungle cat, Cougar, Fishing cat, African golden cat, Leopard cat, Chinese mountain cat, Lynx, Asian golden cat, European wildcat, Flat-headed cat, Ocelot
   g: Pallas's cat
   r: Eurasian lynx, Bay cat, Black-footed cat, Canada lynx, Rusty-spotted cat, Clouded leopard, Bobcat, American lion, Caracal, Serval, Iberian lynx, Puma, European jaguar, Marbled cat, Andean mountain cat, African wildcat
   d(last): guarundi, Geoffroy's cat, Clouded tiger cat, Sunda clouded leopard, Kodkod, Cave lynx, Yoshi, Sunda leopard cat, Pantanal cat, Tigon, Caraval, Pumapard, Leopardus munoai, Garlepp's pampas cat, Jaglion
 
-[n-primate] Name a primate (other than us)  n=637 aliases=802  p:8 c:1 s:34 r:160 d:433 g:1
+[n-primate] Name a primate (other than us)  n=637 aliases=802  p:8 c:0 s:35 r:160 d:433 g:1
   p: Gorilla, Chimpanzee, Orangutan, Baboon, Lemur, Gibbon, Bonobo, Mandrill
-  c: Aye-aye
-  s: Capuchin monkey, Spider monkey, Howler monkey, Macaque, Marmoset, Tamarin, Ring-tailed lemur, Rhesus macaque, Japanese macaque, Squirrel monkey, Golden lion tamarin, Tarsier, Slow loris, Colobus, Langur, Gelada, Vervet monkey, Galago, Siamang, Uakari, Golden snub-nosed monkey, Mountain gorilla, Sifaka, Indri, Pygmy marmoset, Emperor tamarin, Barbary macaque, Night monkey, Drill, Pan, Western goril
+  c: 
+  s: Capuchin monkey, Spider monkey, Howler monkey, Macaque, Marmoset, Tamarin, Aye-aye, Ring-tailed lemur, Rhesus macaque, Japanese macaque, Squirrel monkey, Golden lion tamarin, Tarsier, Slow loris, Colobus, Langur, Gelada, Vervet monkey, Galago, Siamang, Uakari, Golden snub-nosed monkey, Mountain gorilla, Sifaka, Indri, Pygmy marmoset, Emperor tamarin, Barbary macaque, Night monkey, Drill, Pan, West
   g: Proboscis monkey
   r: Blue monkey, Neanderthal, Red-faced spider monkey, Diana monkey, Allen's swamp monkey, Common brown lemur, Olive baboon, Greater bamboo lemur, Yellow baboon, Brown spider monkey, Golden bamboo lemur, Black-headed spider monkey, Bamboo lemur, Gray mouse lemur, Red lemur, Guinea baboon, Mona monkey, L
   d(last): headed uakari, Ucayali bald-headed uakari, Dolichocebus, Turkanapithecus, ? Nycticebus linglom, Victoriapithecus, Bugtilemur, Nosmips, Solimoea, Insulacebus, Siamoadapis, Hesperolemur, Epipliopithecus
 
-[n-snake] Name a snake  n=548 aliases=403  p:5 c:1 s:38 r:159 d:344 g:1
+[n-snake] Name a snake  n=548 aliases=403  p:5 c:0 s:39 r:159 d:344 g:1
   p: Cobra, Python, Rattlesnake, Anaconda, Boa constrictor
-  c: Inland taipan
-  s: King cobra, Black mamba, Garter snake, Corn snake, Viper, Copperhead, Cottonmouth, Coral snake, King snake, Milk snake, Grass snake, Adder, Mamba, Taipan, Sea snake, Burmese python, Ball Python, Reticulated python, Green mamba, Boomslang, Puff adder, Sidewinder, Bushmaster, Fer-de-lance, Eastern brown snake, Tiger snake, Hognose snake, Rat snake, Krait, Pit viper, Russell's viper, Brown tree snake
+  c: 
+  s: King cobra, Black mamba, Garter snake, Corn snake, Viper, Copperhead, Cottonmouth, Inland taipan, Coral snake, King snake, Milk snake, Grass snake, Adder, Mamba, Taipan, Sea snake, Burmese python, Ball Python, Reticulated python, Green mamba, Boomslang, Puff adder, Sidewinder, Bushmaster, Fer-de-lance, Eastern brown snake, Tiger snake, Hognose snake, Rat snake, Krait, Pit viper, Russell's viper, B
   g: Gaboon viper
   r: Indian python, Brown snake, Texas night snake, Western ground snake, Green tree python, Cat snake, King brown, Smooth green snake, Northern water snake, Flying snake, Beauty rat snake, Bird snake, Chicken snake, River jack, Night snake, Indian tree viper, Tree snake, North eastern king snake, Northe
   d(last): er, Philippine pitviper, Red-tailed bamboo pitviper, Schultze's pitviper, Stejneger's bamboo pitviper, Tibetan bamboo pitviper, Wirot's pit viper, Rungwe tree viper, Longnosed worm snake, Wutu, Yarara
 
-[n-raptor] Name a bird of prey that isn't an owl  n=366 aliases=322  p:5 c:1 s:39 r:123 d:197 g:1
+[n-raptor] Name a bird of prey that isn't an owl  n=366 aliases=322  p:5 c:0 s:40 r:123 d:197 g:1
   p: Eagle, Hawk, Falcon, Bald eagle, Golden Eagle
-  c: Harpy eagle
-  s: Peregrine Falcon, Vulture, Osprey, Common Kestrel, Red-tailed Hawk, Andean Condor, California condor, Kite, Common Buzzard, Harrier, Turkey Vulture, Eurasian Sparrowhawk, Northern goshawk, Philippine Eagle, Merlin, Gyrfalcon, Red Kite, White-tailed Eagle, Harris's Hawk, Cooper's Hawk, Bearded vulture, Caracara, Steller’s Sea Eagle, African Fish Eagle, Eastern Imperial Eagle, Greater Spotted Eagle,
+  c: 
+  s: Peregrine Falcon, Vulture, Osprey, Common Kestrel, Red-tailed Hawk, Andean Condor, California condor, Harpy eagle, Kite, Common Buzzard, Harrier, Turkey Vulture, Eurasian Sparrowhawk, Northern goshawk, Philippine Eagle, Merlin, Gyrfalcon, Red Kite, White-tailed Eagle, Harris's Hawk, Cooper's Hawk, Bearded vulture, Caracara, Steller’s Sea Eagle, African Fish Eagle, Eastern Imperial Eagle, Greater S
   g: Secretarybird
   r: Red-footed Falcon, King Vulture, African hawk-eagle, Lesser Fish Eagle, Brown Snake Eagle, Black-winged kite, Black Vulture, Eurasian Hobby, New Zealand Falcon, Crowned Eagle, Indian Vulture, Brown Falcon, Red-headed Vulture, Steppe eagle, White hawk, Wedge-tailed Eagle, European honey buzzard, Shor
   d(last): ' Harrier, Rufous-thighed Hawk, Pinsker's Hawk-Eagle, Jamaican caracara, Gracile Goshawk, Lesser Sundas goshawk, Masillaraptor, Breagyps, Pengana, Wingegyps, Bahaman Caracara, Titanohierax, Horusornis
 
-[n-marsupial] Name a marsupial  n=385 aliases=327  p:4 c:1 s:39 r:130 d:210 g:1
+[n-marsupial] Name a marsupial  n=385 aliases=327  p:4 c:0 s:40 r:130 d:210 g:1
   p: Kangaroo, Koala, Wombat, Opossum
-  c: Quokka
-  s: Tasmanian devil, Wallaby, Sugar glider, Bandicoot, Greater bilby, Thylacine, Quoll, Common brushtail possum, Tree-kangaroo, Wallaroo, Red kangaroo, Eastern grey kangaroo, Virginia opossum, Pademelon, Bettong, Potoroo, Cuscus, Antechinus, Honey possum, Monito del monte, Water opossum, Common opossum, Western grey kangaroo, Bennett's tree-kangaroo, Short-tailed opossum, Black-shouldered opossum, Gra
+  c: 
+  s: Tasmanian devil, Wallaby, Quokka, Sugar glider, Bandicoot, Greater bilby, Thylacine, Quoll, Common brushtail possum, Tree-kangaroo, Wallaroo, Red kangaroo, Eastern grey kangaroo, Virginia opossum, Pademelon, Bettong, Potoroo, Cuscus, Antechinus, Honey possum, Monito del monte, Water opossum, Common opossum, Western grey kangaroo, Bennett's tree-kangaroo, Short-tailed opossum, Black-shouldered opos
   g: Numbat
   r: Big-eared opossum, Agile wallaby, Eastern hare-wallaby, Nail-tail wallaby, Brush-tailed rock-wallaby, Western brush wallaby, Woolly opossum, Brown-eared woolly opossum, Mexican mouse opossum, Banded hare-wallaby, Grizzled tree-kangaroo, Northern red-sided opossum, Southern marsupial mole, Tasmanian 
   d(last): Pebas four-eyed opossum, Orange-headed Pilbara planigale, Cracking-clay Pilbara planigale, Barinya, Muribacinus, Maximucinus, Wabulacinus macknessi, Ngamalacinus, Wabulacinus, Arnhem Plateau planigale
 
-[n-rodent] Name a rodent  n=2372 aliases=2046  p:5 c:1 s:37 r:160 d:2168 g:1
+[n-rodent] Name a rodent  n=2372 aliases=2046  p:5 c:0 s:38 r:160 d:2168 g:1
   p: Mouse, Rat, Squirrel, Hamster, Beaver
-  c: Capybara
-  s: Guinea pig, Gerbil, Chipmunk, Porcupine, Chinchilla, Prairie dog, Groundhog, Gopher, Vole, Lemming, Muskrat, Dormouse, Jerboa, Marmot, Degu, Agouti, Coypu, Flying squirrel, Red squirrel, Eastern gray squirrel, Brown rat, House mouse, Black rat, Kangaroo rat, Mara, Springhare, Wood mouse, Rice-field Rat, Pack rat, Summit rat, Large Japanese field mouse, Korean field mouse, Small Japanese field mous
+  c: 
+  s: Guinea pig, Gerbil, Chipmunk, Porcupine, Capybara, Chinchilla, Prairie dog, Groundhog, Gopher, Vole, Lemming, Muskrat, Dormouse, Jerboa, Marmot, Degu, Agouti, Coypu, Flying squirrel, Red squirrel, Eastern gray squirrel, Brown rat, House mouse, Black rat, Kangaroo rat, Mara, Springhare, Wood mouse, Rice-field Rat, Pack rat, Summit rat, Large Japanese field mouse, Korean field mouse, Small Japanese 
   g: Naked mole-rat
   r: Greater cane rat, Little Indian field mouse, Japanese squirrel, Indian giant squirrel, Black giant squirrel, Southern flying squirrel, African Grass Rat, Central rock rat, Canadian beaver, Cotton rat, Old World flying squirrel, American red squirrel, Fox squirrel, Taiwan Field Mouse, Ward's Field Mo
   d(last): t's guiara, Minorcan giant dormouse, Epixerus ebii wilsoni, Mishmi giant flying squirrel, Mount Gaoligong flying squirrel, Chingawa forest rat, Wagnerís gerbil, Migmacastor, Makundi's brush-furred rat
 
-[n-penguin] Name a penguin species  n=28 aliases=65  p:2 c:1 s:5 r:10 d:9 g:1
+[n-penguin] Name a penguin species  n=28 aliases=65  p:2 c:0 s:6 r:10 d:9 g:1
   p: Emperor Penguin, King Penguin
-  c: Macaroni Penguin
-  s: Adelie penguin, Gentoo Penguin, Chinstrap Penguin, African Penguin, Southern Rockhopper Penguin
+  c: 
+  s: Adelie penguin, Gentoo Penguin, Chinstrap Penguin, Macaroni Penguin, African Penguin, Southern Rockhopper Penguin
   g: Little Penguin
   r: Humboldt Penguin, Galápagos Penguin, Magellanic Penguin, Yellow-eyed Penguin, Royal Penguin, Fiordland Penguin, Snares Penguin, Erect-crested penguin, Banded penguin, Crested penguin
   d(last): Chatham Penguin, Hunter Island penguin, Northern rockhopper penguin, Southeastern gentoo penguin, Icadyptes, Waitaha Penguin, Anthropodyptes, Inguza, Palaeospheniscus biloculatus
@@ -334,10 +334,10 @@
   r: Marsh frog, Giant leaf frog, Desert rain frog, Mediterranean tree frog, Water-holding frog, Common Chinese tree frog, Cape Rain Frog, Southern cricket frog, Edible frog, Cuban tree frog, Magnificent Tree Frog, Spencer's River Tree Frog, Italian pool frog, African reed frog, California tree frog, Cra
   d(last): Kimberley rockhole frog, "Bufo" scorteccii, Leptobrachella applebyi, Nyctimantis arapapa, Minervarya asmati, Chalcorana mocquardi, Noblella chirihampatu, Nyctimystes oktediensis, Cochranella tangarana
 
-[n-deer] Name a member of the deer family  n=69 aliases=116  p:5 c:1 s:15 r:23 d:24 g:1
+[n-deer] Name a member of the deer family  n=69 aliases=116  p:5 c:0 s:16 r:23 d:24 g:1
   p: Reindeer, Moose, Elk, White-tailed deer, Red deer
-  c: Muntjac
-  s: Mule deer, Roe deer, European fallow deer, Sika deer, Water deer, Chital, Père David's deer, Sambar deer, Irish elk, Barasingha, Marsh deer, Tufted deer, Hog deer, Southern red muntjac, Siberian Roe Deer
+  c: 
+  s: Mule deer, Roe deer, European fallow deer, Muntjac, Sika deer, Water deer, Chital, Père David's deer, Sambar deer, Irish elk, Barasingha, Marsh deer, Tufted deer, Hog deer, Southern red muntjac, Siberian Roe Deer
   g: Pudú
   r: Reeves's muntjac, Little red brocket, Giant muntjac, Leaf muntjac, Hairy-fronted muntjac, Persian fallow deer, Small red brocket, Philippine deer, Central American red brocket, Axis, Eld's deer, Caribou, Northern red muntjac, Pampas deer, Roosevelt's muntjac, South Andean deer, Fair brocket, Central
   d(last): Calamian deer, Sumatran muntjac, Taruca, Bornean yellow muntjac, Indochinese hog deer, Chunyi, Gongshan muntjac, Hippocamelus, Pu Hoat muntjac, Northern pudu, Malabar red muntjak, Cervalces carnutorum
@@ -350,34 +350,34 @@
   r: Galician Blond, Latvian blue, Welsh Black, Krishna Valley cattle, Kerry cattle, Blonde d'Aquitaine, Sussex cattle, Afrikaner cattle, Japanese Polled, Russian Black Pied, Red Sindhi cattle, N'Dama, English Longhorn, Gyr Cattle, Lithuanian Red, Swedish Red Polled, South Devon cattle, Belgian Red, Esto
   d(last): eh, Sarlabot, Garvonesa, Raramuri Criollo cattle, Berrenda cattle, Vogelsberger Rind, Fémeline, Pie rouge de Carhaix, Cheurfa cattle, Morucho-Castellana Breed, Pasundan cattle, Poda Thurpu, Meetei San
 
-[n-duck] Name a duck, goose or swan  n=211 aliases=178  p:8 c:1 s:34 r:72 d:95 g:1
+[n-duck] Name a duck, goose or swan  n=211 aliases=178  p:8 c:0 s:35 r:72 d:95 g:1
   p: Duck, Goose, Swan, Mallard, Canada Goose, Mute Swan, Black Swan, Wood duck
-  c: Mandarin Duck
-  s: Muscovy Duck, Trumpeter Swan, Snow goose, Northern Pintail, Northern Shoveler, Bufflehead, Canvasback, Egyptian Goose, Greylag Goose, Barnacle goose, Whooper Swan, Tundra swan, Nene, Ruddy Duck, Harlequin Duck, Long-tailed Duck, Smew, Common Goldeneye, Eurasian Teal, Eurasian Wigeon, Bar-headed goose, White-headed Duck, Swan Goose, Emperor Goose, American Black Duck, Blue Duck, Ross's goose, Great
+  c: 
+  s: Mandarin Duck, Muscovy Duck, Trumpeter Swan, Snow goose, Northern Pintail, Northern Shoveler, Bufflehead, Canvasback, Egyptian Goose, Greylag Goose, Barnacle goose, Whooper Swan, Tundra swan, Nene, Ruddy Duck, Harlequin Duck, Long-tailed Duck, Smew, Common Goldeneye, Eurasian Teal, Eurasian Wigeon, Bar-headed goose, White-headed Duck, Swan Goose, Emperor Goose, American Black Duck, Blue Duck, Ross
   g: Common Eider
   r: White-winged Duck, Spur-winged Goose, Lesser white-fronted goose, Cape Barren goose, Lesser Whistling Duck, Tufted Duck, Australian Wood Duck, Red-breasted Goose, Black-headed Duck, Blue-winged Goose, White-faced Whistling Duck, Teal, Taiga bean goose, Torrent Duck, Lake Duck, Whistling duck, Anas, 
   d(last): k, Small-billed Moa-nalo, Turtle-jawed Moa-nalo, Shelduck, Maui Nui Large-billed Moa-nalo, Stejneger's Scoter, O'ahu Moa-nalo, Malagasy shelduck, Finsch's Duck, Chendytes, Malagasy Sheldgoose, Geochen
 
-[n-bird] Name a bird  n=11238 aliases=11727  p:8 c:1 s:36 r:160 d:11032 g:1
+[n-bird] Name a bird  n=11238 aliases=11727  p:8 c:0 s:37 r:160 d:11032 g:1
   p: Eagle, Owl, Parrot, Penguin, Robin, Crow, Pigeon, Flamingo
-  c: Dodo
-  s: Ostrich, Hawk, Bald eagle, Hummingbird, Peacock, Blue jay, Cardinal, Swan, Duck, Seagull, Sparrow, Woodpecker, Toucan, Pelican, Falcon, Vulture, Parakeet, Turkey, Emu, Kiwi, Raven, Goose, Stork, Heron, Kingfisher, Magpie, Canary, Dove, Starling, Finch, Swallow, Puffin, Albatross, Cockatoo, Macaw, Condor
+  c: 
+  s: Ostrich, Hawk, Bald eagle, Hummingbird, Peacock, Blue jay, Cardinal, Swan, Duck, Seagull, Sparrow, Woodpecker, Toucan, Pelican, Falcon, Vulture, Parakeet, Turkey, Emu, Kiwi, Raven, Goose, Stork, Heron, Kingfisher, Magpie, Canary, Dove, Starling, Finch, Swallow, Puffin, Albatross, Cockatoo, Macaw, Condor, Dodo
   g: Shoebill
   r: Roadrunner, Bluebird, Mockingbird, Wren, Nightingale, Peregrine falcon, Chicken, Kookaburra, Lyrebird, Cassowary, Hornbill, Crane, Ibis, European robin, Golden eagle, Sand martin, Western house martin, Common swift, Common crane, Water rail, Little owl, Wild turkey, European roller, Black swan, Rock
   d(last): parakeet, Barusan bulbul, Malaita cicadabird, Malayan forktail, Northern forktail, Oʻahu nukupuʻu, Vella Lavella monarch, Western whipbird, Southeastern beardless tyrannulet, Western mountain greenbul
 
-[n-butterfly] Name a butterfly  n=738 aliases=415  p:7 c:1 s:35 r:160 d:534 g:1
+[n-butterfly] Name a butterfly  n=738 aliases=415  p:7 c:0 s:36 r:160 d:534 g:1
   p: Monarch butterfly, Painted lady, Swallowtail, Red admiral, Peacock butterfly, Cabbage white, Viceroy
-  c: Blue morpho
-  s: Common brimstone, Eastern tiger swallowtail, Mourning cloak, Queen Alexandra's birdwing, Small tortoiseshell, Comma, Orange tip, Owl butterfly, Common blue, Holly blue, Purple emperor, Speckled Wood, Meadow brown, Gatekeeper, Zebra longwing, Gulf fritillary, Common buckeye, Question mark, Apollo, Large white, Small copper, Large blue, Map, Large copper, Small blue, Large wall brown, Small Heath, P
+  c: 
+  s: Blue morpho, Common brimstone, Eastern tiger swallowtail, Mourning cloak, Queen Alexandra's birdwing, Small tortoiseshell, Comma, Orange tip, Owl butterfly, Common blue, Holly blue, Purple emperor, Speckled Wood, Meadow brown, Gatekeeper, Zebra longwing, Gulf fritillary, Common buckeye, Question mark, Apollo, Large white, Small copper, Large blue, Map, Large copper, Small blue, Large wall brown, S
   g: Glasswing butterfly
   r: Short-tailed blue, Scarce large blue, Essex skipper, Idea, Australian painted lady, Purple-edged copper, Silver-studded blue, New Zealand red admiral, Olive skipper, Clouded apollo, Queen butterfly, West Coast lady, Canary Islands Large White, Adonis blue, Common imperial, Poplar admiral, Yellow adm
   d(last):  Timoconia melania, Toxidia parvula, Timoconia peron, Taguaiba fulginia, Potanthus flavus, Erebia neriene, Gegenes niso, Polytremis discreta, Chrysoritis irene, Carcharodus tripolinus, Spialia colotes
 
-[n-myth] Name a mythical creature  n=91 aliases=14  p:6 c:1 s:21 r:30 d:32 g:1
+[n-myth] Name a mythical creature  n=91 aliases=14  p:6 c:0 s:22 r:30 d:32 g:1
   p: Dragon, Unicorn, Phoenix, Mermaid, Vampire, Werewolf
-  c: Chupacabra
-  s: Griffin, Centaur, Pegasus, Bigfoot, Yeti, Kraken, Loch Ness Monster, Fairy, Minotaur, Cyclops, Hydra, Medusa, Troll, Goblin, Sphinx, Leprechaun, Basilisk, Chimera, Cerberus, Gargoyle, Banshee
+  c: 
+  s: Griffin, Centaur, Pegasus, Bigfoot, Yeti, Kraken, Loch Ness Monster, Fairy, Minotaur, Cyclops, Hydra, Medusa, Troll, Goblin, Sphinx, Leprechaun, Basilisk, Chimera, Cerberus, Gargoyle, Banshee, Chupacabra
   g: Kelpie
   r: Elf, Dwarf, Ogre, Gnome, Siren, Harpy, Satyr, Faun, Nymph, Zombie, Genie, Golem, Manticore, Wendigo, Kitsune, Selkie, Thunderbird, Mothman, Jersey Devil, Hippogriff, Wyvern, Cockatrice, Roc, Kappa, Tengu, Oni, Naga, Garuda, Qilin, Bunyip
   d(last): , Pixie, Brownie, Hobgoblin, Imp, Succubus, Ghoul, Wraith, Lamia, Gorgon, Scylla, Charybdis, Typhon, Nemean lion, Yowie, Baku, Rusalka, Domovoi, Firebird, Simurgh, Bennu, Ammit, Mokele-mbembe, Ogopogo
@@ -398,41 +398,41 @@
   r: Dolomite, Mudstone, Siltstone, Claystone, Chert, Travertine, Tufa, Soapstone, Serpentinite, Peridotite, Kimberlite, Pegmatite, Porphyry, Scoria, Komatiite, Anthracite, Lignite, Oil shale, Phyllite, Hornfels, Amphibolite, Eclogite, Migmatite
   d(last):  salt, Ironstone, Banded iron formation, Dunite, Syenite, Trachyte, Dacite, Phonolite, Greenstone, Larvikite, Anorthosite, Granodiorite, Tonalite, Diabase, Ignimbrite, Perlite, Marl, Laterite, Bauxite
 
-[w-ology] Name a word ending in -OLOGY  n=281 aliases=0  p:8 c:1 s:36 r:95 d:140 g:1
+[w-ology] Name a word ending in -OLOGY  n=281 aliases=0  p:8 c:0 s:37 r:95 d:140 g:1
   p: technology, psychology, biology, apology, ideology, theology, methodology, sociology
-  c: ornithology
+  c: 
   s: geology, ecology, terminology, mythology, anthropology, physiology, pathology, archaeology, anthology, morphology, biotechnology, astrology, oncology, epidemiology, microbiology, neurology, chronology, meteorology, topology, zoology, radiology, pharmacology, toxicology, immunology, cardiology, nanotechnology, criminology, cosmology, ontology, etymology, dermatology, ophthalmology, epistemology, gy
   g: oology
   r: entomology, paleontology, archeology, endocrinology, philology, homology, phenomenology, phonology, typology, pathophysiology, virology, cosmetology, hematology, etiology, histology, gastroenterology, neurobiology, ethnology, metrology, gerontology, anesthesiology, gynaecology, embryology, psychopat
   d(last): , roentgenology, antitechnology, biometeorology, cytotechnology, metapsychology, phytosociology, histophysiology, lepidopterology, micromorphology, glottochronology, immunohematology, micrometeorology
 
-[w-palindrome] Name a word that's spelled the same backwards (like LEVEL)  n=100 aliases=0  p:7 c:1 s:24 r:34 d:33 g:1
+[w-palindrome] Name a word that's spelled the same backwards (like LEVEL)  n=100 aliases=0  p:7 c:0 s:25 r:34 d:33 g:1
   p: did, mom, eye, wow, dad, pop, bob
-  c: racecar
-  s: sees, refer, mum, anna, stats, eve, huh, radar, noon, civic, gig, yay, ana, deed, heh, otto, poop, nun, pup, gag, sis, madam, aha, hah
+  c: 
+  s: sees, refer, mum, anna, stats, eve, huh, radar, noon, civic, gig, yay, ana, deed, heh, otto, poop, nun, pup, gag, sis, madam, aha, hah, racecar
   g: tattarrattat
   r: ala, pep, ava, nan, ama, sexes, rotor, peep, sos, pip, tat, solos, aba, pap, kayak, tot, abba, ere, aga, toot, tenet, dud, bib, tut, mem, bub, awa, tet, ewe, mim, kook, rotator, eke, sagas
   d(last): me, oho, vav, ulu, pullup, minim, shahs, reviver, seres, keek, alula, stets, marram, selles, semes, deked, deled, dewed, kaiak, sulus, torot, denned, hallah, terret, halalah, reifier, repaper, sememes
 
-[w-aeiou] Name a word that contains all five vowels (A, E, I, O and U)  n=2460 aliases=0  p:8 c:1 s:36 r:158 d:2256 g:1
+[w-aeiou] Name a word that contains all five vowels (A, E, I, O and U)  n=2460 aliases=0  p:8 c:0 s:37 r:158 d:2256 g:1
   p: education, authorities, educational, regulations, reputation, regulation, behaviour, dialogue
-  c: facetious
+  c: 
   s: boundaries, evaluation, communicate, revolutionary, simultaneously, encouraging, authorized, equation, speculation, automobile, documentation, automotive, evolutionary, telecommunications, equations, questionable, pneumonia, evacuation, homosexuality, discouraged, authorised, precautions, discourage, unauthorized, neurological, communicated, simultaneous, delusional, exhaustion, automobiles, docum
   g: sequoia
   r: miscellaneous, unconventional, precaution, authoritative, authorize, unavoidable, authentication, behaviours, persuasion, ultraviolet, outpatient, precarious, remuneration, euphoria, unprofessional, dialogues, gubernatorial, equatorial, cauliflower, revolutionaries, unintentionally, unquestionably, 
   d(last): einstitutionalization, deinstitutionalizations, dichlorodifluoromethane, overintellectualization, reinstitutionalizations, dichlorodifluoromethanes, overintellectualizations, immunoelectrophoretically
 
-[w-qnou] Name a word with a Q that isn't followed by a U  n=35 aliases=0  p:1 c:1 s:8 r:11 d:13 g:1
+[w-qnou] Name a word with a Q that isn't followed by a U  n=35 aliases=0  p:1 c:0 s:9 r:11 d:13 g:1
   p: iraqi
-  c: qi
-  s: qatari, burqa, niqab, qwerty, qigong, tranq, qat, suq
+  c: 
+  s: qi, qatari, burqa, niqab, qwerty, qigong, tranq, qat, suq
   g: qanat
   r: faqir, tranqs, qaid, qats, qoph, suqs, qaids, qophs, umiaq, buqsha, faqirs
   d(last): qanats, qindar, qintar, qiviut, sheqel, umiaqs, buqshas, qindars, qintars, qiviuts, qwertys, qindarka, sheqalim
 
-[w-doubles] Name a word with two different sets of double letters (like COFFEE)  n=3045 aliases=0  p:8 c:1 s:36 r:158 d:2841 g:1
+[w-doubles] Name a word with two different sets of double letters (like COFFEE)  n=3045 aliases=0  p:8 c:0 s:37 r:158 d:2841 g:1
   p: football, success, access, committee, successful, address, commission, committed
-  c: bookkeeper
+  c: 
   s: occurred, officially, assessment, happiness, successfully, illness, commissioner, essentially, occasionally, possession, aggressive, succeed, addressed, accidentally, additionally, accessible, unnecessary, annually, tattoo, classroom, succeeded, embarrassing, goodness, addresses, assess, addressing, accommodation, embarrassed, effectiveness, possess, goddess, accommodate, successor, occurring, suc
   g: woolly
   r: accessories, committees, balloon, assessed, aggression, accessed, committing, illegally, possessed, tattoos, successive, volleyball, roommate, commissions, willingness, assassination, possessions, oppression, assessments, occurrence, commissioners, embarrassment, successes, assessing, professionally
@@ -454,10 +454,10 @@
   r: commune, teaspoon, dune, raccoon, tycoon, tablespoon, goon, cocoon, strewn, toon, rune, loon, prune, saskatoon, swoon, harpoon, buffoon, baboon
   d(last): opportune, pontoon, hewn, bassoon, picayune, inopportune, lampoon, croon, impugn, festoon, attune, kroon, jejune, pantaloon, cardoon, galloon, contrabassoon
 
-[w-zz] Name a word containing ZZ  n=347 aliases=0  p:8 c:1 s:35 r:117 d:185 g:1
+[w-zz] Name a word containing ZZ  n=347 aliases=0  p:8 c:0 s:36 r:117 d:185 g:1
   p: pizza, jazz, buzz, puzzle, fuzzy, buzzing, puzzles, blizzard
-  c: pizzazz
-  s: dizzy, buzzer, dazzling, pizzas, muzzle, grizzly, puzzled, nozzle, paparazzi, grizzlies, piazza, drizzle, puzzling, sizzling, dizziness, fuzz, quizzes, buzzed, dazzle, jazzy, embezzlement, fizz, palazzo, pizzeria, buzzard, fizzy, sizzle, mezzanine, dazzled, nozzles, dizzying, snazzy, mezzo, buzzword, frizzy
+  c: 
+  s: dizzy, buzzer, dazzling, pizzas, muzzle, grizzly, puzzled, nozzle, paparazzi, grizzlies, piazza, drizzle, puzzling, sizzling, dizziness, fuzz, quizzes, buzzed, dazzle, jazzy, embezzlement, fizz, palazzo, pizzeria, buzzard, fizzy, sizzle, mezzanine, dazzled, nozzles, dizzying, snazzy, mezzo, buzzword, frizzy, pizzazz
   g: mozzarella
   r: blizzards, grizzled, embezzled, buzzards, embezzling, fizzle, whizz, fizzled, frazzled, guzzling, buzzwords, whizzing, huzzah, buzzes, frizz, jazzed, gizzard, dazzles, quizzing, drizzled, quizzed, sizzles, abuzz, drizzling, izzard, bedazzled, tizzy, nuzzle, terrazzo, muzzled, puzzler, sizzler, puzzl
   d(last): esses, outdazzling, puzzlements, bedazzlement, frizzinesses, puzzleheaded, quizzicality, razzmatazzes, bedazzlements, embezzlements, razzamatazzes, quizzicalities, puzzleheadedness, puzzleheadednesses
@@ -470,106 +470,106 @@
   r: firebirds, firebox, spitfires, firebase, firebombing, firelight, misfired, firebomb, firefights, misfires, firebug, rimfire, firebombed, firebombs, fireproofing, foxfire, unfired, firewater, firebrands, shellfire, brushfire, firebrick, fireclay, firehouses, firebreak, firestorms, fireweed, firer, fi
   d(last): d, fireguards, firelights, fireplaced, firepowers, fireproofs, firestones, firethorns, firewaters, retrofired, retrofires, shellfires, fireballers, fireballing, firefanging, counterfired, counterfires
 
-[w-novowel] Name a word with no A, E, I, O or U  n=101 aliases=0  p:7 c:1 s:23 r:34 d:35 g:1
+[w-novowel] Name a word with no A, E, I, O or U  n=101 aliases=0  p:7 c:0 s:24 r:34 d:35 g:1
   p: why, try, fly, dry, sky, cry, gym
-  c: rhythm
-  s: spy, shy, thy, myth, lynch, fry, sync, myths, hymn, gypsy, psych, rhythms, sly, synth, hymns, lymph, gyms, ply, cyst, wynn, crypt, pry, lynx
+  c: 
+  s: spy, shy, thy, myth, rhythm, lynch, fry, sync, myths, hymn, gypsy, psych, rhythms, sly, synth, hymns, lymph, gyms, ply, cyst, wynn, crypt, pry, lynx
   g: crwth
   r: syn, synths, cysts, nymph, wry, nymphs, pygmy, glyph, glyphs, myrrh, tryst, wyn, synch, spry, whys, flyby, sty, crypts, slyly, syncs, shyly, wryly, dryly, cwm, bys, gyp, hyp, sylph, wynd, trysts, drys, flybys, syzygy, wych
   d(last): hs, synchs, syph, ghyll, rynd, byrl, hyps, typp, typy, wyns, xyst, byrls, mythy, rynds, stymy, syphs, thymy, typps, wynds, xylyl, xysts, ghylls, glycyl, lymphs, myrrhs, spryly, sylphy, xylyls, glycyls
 
-[w-x] Name a word that starts with X  n=134 aliases=0  p:7 c:1 s:32 r:45 d:48 g:1
+[w-x] Name a word that starts with X  n=134 aliases=0  p:7 c:0 s:33 r:45 d:48 g:1
   p: xenophobia, xenophobic, xerox, xenon, xenia, xylem, xylene
-  c: xylophone
-  s: xylose, xylitol, xenophobes, xis, xanthan, xenophobe, xanthine, xenograft, xenobiotic, xeric, xenobiotics, xenografts, xylophones, xeroxed, xenoliths, xylan, xiphoid, xerography, xerophytic, xeroxes, xebec, xanthate, xerosis, xeroxing, xanthophyll, xylenes, xerographic, xyst, xenic, xerus, xylol, xylyl
+  c: 
+  s: xylophone, xylose, xylitol, xenophobes, xis, xanthan, xenophobe, xanthine, xenograft, xenobiotic, xeric, xenobiotics, xenografts, xylophones, xeroxed, xenoliths, xylan, xiphoid, xerography, xerophytic, xeroxes, xebec, xanthate, xerosis, xeroxing, xanthophyll, xylenes, xerographic, xyst, xenic, xerus, xylol, xylyl
   g: xenial
   r: xysti, xysts, xebecs, xenias, xenons, xylans, xylems, xyloid, xylols, xylyls, xyster, xystoi, xystos, xystus, xanthic, xanthin, xerarch, xeroses, xerotic, xeruses, xylidin, xyloses, xysters, xanthans, xanthein, xanthene, xanthins, xanthoma, xanthone, xanthous, xenogamy, xenogeny, xenolith, xerosere,
   d(last): lographies, xylophonists, xenodiagnoses, xenodiagnosis, xerophthalmia, xerophthalmic, xylographical, xenodiagnostic, xenophobically, xerophthalmias, xerographically, xeroradiography, xeroradiographies
 
-[w-reverse] Name a word that spells a different word backwards (like STRESSED → DESSERTS)  n=642 aliases=0  p:8 c:1 s:36 r:160 d:436 g:1
+[w-reverse] Name a word that spells a different word backwards (like STRESSED → DESSERTS)  n=642 aliases=0  p:8 c:0 s:37 r:160 d:436 g:1
   p: was, are, not, but, had, time, get, new
-  c: drawer
-  s: now, know, way, even, may, too, got, man, part, big, put, keep, let, god, top, live, bad, stop, war, per, pay, room, air, saw, six, son, meet, won, star, boy, eat, step, hey, led, dog, door
+  c: 
+  s: now, know, way, even, may, too, got, man, part, big, put, keep, let, god, top, live, bad, stop, war, per, pay, room, air, saw, six, son, meet, won, star, boy, eat, step, hey, led, dog, door, drawer
   g: diaper
   r: seven, bed, parts, ten, deep, sleep, gas, speed, sun, sports, sit, spot, lived, notes, bus, tom, smart, mid, draw, animal, bag, map, net, mad, evil, iron, lee, port, steel, ben, ray, flow, era, pool, saved, leg, sub, guns, snow, sat, don, tips, yard, golf, laid, tool, ban, tip, wet, deliver, raw, de
   d(last): s, gnus, gorp, mures, agas, regna, mool, strops, etic, wons, dups, noil, sorb, dahs, taws, tressed, obol, skees, spirts, hahs, sris, sned, demit, slipup, poons, serac, seracs, deil, guls, larum, leets
 
-[w-alpha] Name a word with 5+ letters whose letters are in alphabetical order (like FIRST)  n=191 aliases=0  p:7 c:1 s:36 r:65 d:81 g:1
+[w-alpha] Name a word with 5+ letters whose letters are in alphabetical order (like FIRST)  n=191 aliases=0  p:7 c:0 s:37 r:65 d:81 g:1
   p: below, access, allow, floor, effort, accept, begin
-  c: almost
-  s: cells, films, begins, empty, dirty, doors, bills, hills, ghost, boost, glory, billy, chips, forty, adopt, chill, accent, belly, floors, berry, beers, bells, abbey, fills, loops, alloy, benny, booty, deity, chilly, gloss, annoy, hoops, abbot, glossy, chills
+  c: 
+  s: almost, cells, films, begins, empty, dirty, doors, bills, hills, ghost, boost, glory, billy, chips, forty, adopt, chill, accent, belly, floors, berry, beers, bells, abbey, fills, loops, alloy, benny, booty, deity, chilly, gloss, annoy, hoops, abbot, glossy, chills
   g: chintz
   r: demos, chops, adept, biopsy, flops, cello, abort, floppy, lorry, derry, floss, moors, hilly, filly, footy, deems, aegis, gills, chino, hippy, ginny, bossy, chimp, choppy, chimps, afoot, horst, allot, bitty, bellow, beefy, beeps, chitty, adder, chins, adios, loopy, hoppy, gipsy, abhor, dilly, mossy, 
   d(last): hott, cloot, defis, deils, dorrs, dorty, firry, glops, glost, goops, gorsy, jotty, loppy, moory, adeems, afflux, begirt, beknot, blotty, chirrs, clotty, dehort, dekkos, fillos, floosy, hillos, beefily
 
-[w-oo] Name a word ending in OO  n=54 aliases=0  p:4 c:1 s:13 r:16 d:19 g:1
+[w-oo] Name a word ending in OO  n=54 aliases=0  p:4 c:0 s:14 r:16 d:19 g:1
   p: tattoo, yahoo, bamboo, shampoo
-  c: didgeridoo
-  s: waterloo, kangaroo, taboo, voodoo, cuckoo, shoo, igloo, wahoo, hoodoo, cockatoo, gentoo, peekaboo, kazoo
+  c: 
+  s: waterloo, kangaroo, taboo, voodoo, cuckoo, shoo, igloo, wahoo, hoodoo, cockatoo, gentoo, peekaboo, kazoo, didgeridoo
   g: hullabaloo
   r: boohoo, buckaroo, karoo, switcheroo, booboo, bugaboo, vindaloo, ballyhoo, wallaroo, skidoo, baboo, achoo, broo, callaloo, halloo, cockapoo
   d(last): jackaroo, burgoo, karroo, coocoo, bazoo, ahchoo, cashoo, holloo, hoopoo, koodoo, kerchoo, rubaboo, skiddoo, buckeroo, gardyloo, jackeroo, rubbaboo, wanderoo, didjeridoo
 
-[w-japanese] Name an English word that came from Japanese  n=160 aliases=0  p:8 c:1 s:35 r:53 d:62 g:1
+[w-japanese] Name an English word that came from Japanese  n=160 aliases=0  p:8 c:0 s:36 r:53 d:62 g:1
   p: sake, anime, manga, ninja, zen, sushi, samurai, soy
-  c: tycoon
-  s: typhoon, karate, tsunami, karaoke, obi, ramen, sakura, tofu, judo, puff-puff, emoji, sensei, napa cabbage, haiku, koi, sumo, dojo, kimono, origami, shogun, kamikaze, rickshaw, katana, senpai, bonsai, geisha, miso, wasabi, waka, noh, bento, aikido, matcha, otaku, baka
+  c: 
+  s: typhoon, karate, tsunami, karaoke, obi, ramen, sakura, tofu, judo, puff-puff, emoji, tycoon, sensei, napa cabbage, haiku, koi, sumo, dojo, kimono, origami, shogun, kamikaze, rickshaw, katana, senpai, bonsai, geisha, miso, wasabi, waka, noh, bento, aikido, matcha, otaku, baka
   g: honcho
   r: sudoku, koji, kaiju, shinto, nori, sashimi, kawaii, kabuki, futon, teriyaki, shinobi, akita, kendo, mikado, soba, tempura, kokoro, udon, koto, udo, mochi, yuzu, ginkgo, umami, sayonara, satsuma, seppuku, katsu, sumi-e, bokeh, torii, shiba inu, gaijin, tanka, shiatsu, shiitake, geta, edamame, kudzu, 
   d(last): , zori, urushiol, bonze, karoshi, taiyaki, genro, matsutake, ikigai, inro, kirigami, arame, skosh, hijiki, nasubi, shinro, kaikaku, zeitaku, kakemono, kakiemon, makimono, katsuobushi, hanahaki disease
 
-[w-hindi] Name an English word that came from Hindi or Urdu  n=61 aliases=0  p:4 c:1 s:14 r:20 d:21 g:1
+[w-hindi] Name an English word that came from Hindi or Urdu  n=61 aliases=0  p:4 c:0 s:15 r:20 d:21 g:1
   p: punch, yoga, jungle, curry
-  c: shampoo
-  s: karma, guru, avatar, typhoon, mantra, loot, thug, bazaar, nirvana, bungalow, pajamas, chai, cot, cheetah
+  c: 
+  s: karma, guru, avatar, typhoon, shampoo, mantra, loot, thug, bazaar, nirvana, bungalow, pajamas, chai, cot, cheetah
   g: cushy
   r: mogul, pundit, khaki, chit, juggernaut, pyjamas, masala, veranda, dinghy, bandana, chutney, ganja, maharaja, verandah, roti, bangle, yaar, dungarees, garam masala, aloo
   d(last): sepoy, blighty, purdah, gymkhana, pashmina, raita, pukka, chaat, jodhpurs, dacoit, cummerbund, kedgeree, dungaree, tickety-boo, dekko, gavial, teapoy, charpoy, chhatri, chowkat, jaconet
 
-[w-spanish] Name an English word that came from Spanish  n=232 aliases=0  p:7 c:1 s:36 r:79 d:108 g:1
+[w-spanish] Name an English word that came from Spanish  n=232 aliases=0  p:7 c:0 s:37 r:79 d:108 g:1
   p: chocolate, cargo, marijuana, tobacco, potato, hurricane, chile
-  c: siesta
-  s: sierra, cigarette, ranch, platinum, banana, canyon, plaza, breeze, cowboy, tomato, vanilla, tornado, jade, taco, mole, coca, tuna, ten-gallon hat, barbecue, mosquito, crimson, crusade, tango, mustang, cigar, savvy, comrade, adobe, salsa, mesa, canoe, tequila, rodeo, avocado, patio, shack
+  c: 
+  s: sierra, cigarette, ranch, platinum, banana, canyon, plaza, breeze, cowboy, tomato, vanilla, tornado, jade, taco, mole, coca, tuna, ten-gallon hat, barbecue, mosquito, crimson, crusade, tango, mustang, cigar, savvy, comrade, adobe, salsa, mesa, canoe, tequila, rodeo, avocado, patio, shack, siesta
   g: cockroach
   r: key, cafeteria, sherry, guerrilla, coyote, maroon, junta, fiesta, alligator, embargo, vigilante, macho, burrito, pueblo, puma, renegade, loco, playa, vertigo, politico, nada, chaps, pinto, chipotle, stampede, armada, jerky, hola, creole, corral, tortilla, bonanza, cannibal, silo, nacho, quinoa, el d
   d(last): ore, amole, turista, remuda, sapodilla, hoosegow, alidade, piragua, robalo, aludel, cedilla, vicugna, piccadill, descamisado, escopeteros, pronunciamento, cienega or cienaga, telenovela or telenovella
 
-[w-ghf] Name a word where GH sounds like F  n=41 aliases=0  p:2 c:1 s:10 r:13 d:14 g:1
+[w-ghf] Name a word where GH sounds like F  n=41 aliases=0  p:2 c:0 s:11 r:13 d:14 g:1
   p: enough, tough
-  c: laugh
-  s: laughing, rough, roughly, laughed, laughter, laughs, cough, tougher, toughest, coughing
+  c: 
+  s: laugh, laughing, rough, roughly, laughed, laughter, laughs, cough, tougher, toughest, coughing
   g: draught
   r: trough, toughness, laughable, slough, coughs, coughed, rougher, roughness, troughs, roughing, toughen, roughed, roughest
   d(last): draughts, toughened, roughshod, laughingstock, laughingly, toughening, roughnecks, sloughs, toughs, roughneck, toughie, toughens, toughed, sough
 
-[w-silentk] Name a word that starts with a silent K  n=73 aliases=0  p:5 c:1 s:17 r:25 d:24 g:1
+[w-silentk] Name a word that starts with a silent K  n=73 aliases=0  p:5 c:0 s:18 r:25 d:24 g:1
   p: know, known, knew, knows, knowledge
-  c: knight
-  s: knowing, knife, knock, knee, knocked, knees, knights, knocking, knives, knot, knit, knots, knockout, knocks, knowledgeable, knob, knowingly
+  c: 
+  s: knowing, knife, knock, knee, knight, knocked, knees, knights, knocking, knives, knot, knit, knots, knockout, knocks, knowledgeable, knob, knowingly
   g: knapsack
   r: knitting, kneeling, knuckles, knack, kneel, knuckle, knitted, knobs, knickers, knoll, knighthood, knotted, knighted, knelt, knockdown, knesset, knockouts, knits, knell, knead, knitwear, knotty, knave, kneecap, knockoff
   d(last): knightly, knacks, kneecaps, knifing, knitter, knobby, knockoffs, knower, knuckled, knaves, knifepoint, knowns, knickknacks, kneeing, knickerbockers, knowledgeably, knop, knapper, knickknack, knifelike
 
-[w-phobia] Name a phobia  n=133 aliases=176  p:8 c:1 s:31 r:44 d:48 g:1
+[w-phobia] Name a phobia  n=133 aliases=176  p:8 c:0 s:32 r:44 d:48 g:1
   p: Arachnophobia, Claustrophobia, Acrophobia, Agoraphobia, Trypophobia, Coulrophobia, Nyctophobia, Glossophobia
-  c: Hippopotomonstrosesquipedaliophobia
+  c: 
   s: Aquaphobia, Ophidiophobia, Triskaidekaphobia, Emetophobia, Mysophobia, Cynophobia, Thalassophobia, Technophobia, Necrophobia, Astraphobia, Hemophobia, Aerophobia, Entomophobia, Ornithophobia, Atychiphobia, Autophobia, Phobophobia, Neophobia, Tetraphobia, Algophobia, Ailurophobia, Hexakosioihexekontahexaphobia, Aporophobia, Gynophobia, Nosophobia, Phonophobia, Androphobia, Ablutophobia, Haphephobia
   g: Nomophobia
   r: Aichmophobia, Taphophobia, Philophobia, Genophobia, Anthropophobia, Radiophobia, Herpetophobia, Bibliophobia, Osmophobia, Panphobia, Gymnophobia, Hypnophobia, Oikophobia, Erotophobia, Pyrophobia, Gerontophobia, Scopophobia, Ergophobia, Amaxophobia, Gelotophobia, Gephyrophobia, Heliophobia, Apeiropho
   d(last): eroacrophobia, Lipophobia, Cephalgiaphobia, Genuphobia, Ligyrophobia, Alektorophobia, Nostophobia, Mechanophobia, Logophobia, Phallophobia, Kinesiophobia, Anuptophobia, Merinthophobia, Katsaridaphobia
 
-[w-catin] Name a word containing CAT (like LOCATION)  n=1723 aliases=0  p:8 c:1 s:36 r:159 d:1518 g:1
+[w-catin] Name a word containing CAT (like LOCATION)  n=1723 aliases=0  p:8 c:0 s:37 r:159 d:1518 g:1
   p: education, catch, located, application, communication, applications, educational, dedicated
-  c: catastrophe
+  c: 
   s: category, communications, catholic, complicated, locations, publication, vacation, indicate, indicated, categories, educated, certificate, publications, indicates, advocate, catching, communicate, cattle, classification, identification, medication, implications, indicating, indication, sophisticated, delicate, cathedral, scattered, complications, dedication, certification, locate, advocates, catch
   g: scatterbrain
   r: indicator, catalog, catalogue, notification, qualification, qualifications, catholics, allocated, indicators, educators, justification, modifications, telecommunications, catalyst, certificates, modification, communicating, medications, allocation, specification, verification, vocational, catering, 
   d(last): cation, overclassifications, overidentifications, polyesterifications, pseudosophisticated, transmogrifications, interstratifications, pseudosophistication, syncategorematically, pseudosophistications
 
-[w-graphy] Name a word ending in -GRAPHY  n=121 aliases=0  p:8 c:1 s:27 r:41 d:43 g:1
+[w-graphy] Name a word ending in -GRAPHY  n=121 aliases=0  p:8 c:0 s:28 r:41 d:43 g:1
   p: photography, geography, biography, bibliography, autobiography, choreography, topography, cinematography
-  c: calligraphy
-  s: tomography, discography, typography, chromatography, cryptography, iconography, oceanography, demography, ethnography, historiography, lithography, cartography, videography, mammography, stratigraphy, radiography, crystallography, angiography, telegraphy, filmography, biogeography, echocardiography, ultrasonography, holography, astrophotography, hagiography, hydrography
+  c: 
+  s: calligraphy, tomography, discography, typography, chromatography, cryptography, iconography, oceanography, demography, ethnography, historiography, lithography, cartography, videography, mammography, stratigraphy, radiography, crystallography, angiography, telegraphy, filmography, biogeography, echocardiography, ultrasonography, holography, astrophotography, hagiography, hydrography
   g: orthography
   r: sonography, electroencephalography, thermography, lexicography, photolithography, electromyography, epigraphy, stenography, electrocardiography, scintigraphy, biostratigraphy, scenography, cosmography, paleography, petrography, autoradiography, paleogeography, physiography, radiotelegraphy, orograph
   d(last): iography, microradiography, rechromatography, angiocardiography, chromolithography, phonocardiography, photofluorography, stereophotography, electrooculography, spectroheliography, electroretinography
@@ -582,10 +582,10 @@
   r: hematoxylin, hydroxyzine, heterodoxy, alkoxy, carboxypeptidase, hydroxyurea, hydroxylated, xylophones, oxygenating, hydroxylamine, oxygenates, deoxyribose, deoxygenation, hydroxyproline, oxygens, hexyl, xylan, oxygenator, tricarboxylic, oxymorons, carboxylates, oxytetracycline, ethoxy, carboxylation
   d(last): tracyclines, carboxypeptidases, deoxyribonuclease, dihydroxyacetones, deoxyribonucleases, hydroxytryptamines, deoxyribonucleotide, deoxyribonucleotides, carboxymethylcellulose, carboxymethylcelluloses
 
-[w-ium] Name a word ending in -IUM  n=360 aliases=0  p:8 c:1 s:34 r:122 d:194 g:1
+[w-ium] Name a word ending in -IUM  n=360 aliases=0  p:8 c:0 s:35 r:122 d:194 g:1
   p: stadium, medium, premium, sodium, uranium, calcium, aluminium, millennium
-  c: delirium
-  s: consortium, podium, symposium, equilibrium, potassium, lithium, aquarium, titanium, auditorium, magnesium, opium, helium, plutonium, gymnasium, palladium, chromium, atrium, condominium, moratorium, bacterium, compendium, ammonium, selenium, emporium, beryllium, cadmium, radium, sanatorium, thorium, crematorium, iridium, epithelium, planetarium, barium
+  c: 
+  s: consortium, podium, symposium, equilibrium, potassium, lithium, aquarium, titanium, auditorium, magnesium, opium, helium, plutonium, gymnasium, palladium, chromium, atrium, condominium, moratorium, bacterium, compendium, ammonium, delirium, selenium, emporium, beryllium, cadmium, radium, sanatorium, thorium, crematorium, iridium, epithelium, planetarium, barium
   g: pandemonium
   r: imperium, herbarium, tritium, deuterium, sanitarium, cranium, gallium, strontium, geranium, vanadium, tedium, rhodium, colloquium, clostridium, mycobacterium, polonium, cesium, plasmodium, mycelium, indium, zirconium, germanium, presidium, trillium, terrarium, niobium, neodymium, collegium, endothel
   d(last): nilquadium, decamethonium, hexamethonium, perichondrium, rutherfordium, zoosporangium, chondrocranium, megasporangium, radiostrontium, spermatogonium, archaebacterium, enterobacterium, microsporangium
@@ -622,18 +622,18 @@
   r: Spotlight, Moonlight, The Shape of Water, Green Book, Nomadland, CODA, Anora, Argo, The Artist, The Hurt Locker, Crash, Shakespeare in Love, The English Patient, Lawrence of Arabia, West Side Story, My Fair Lady, The Apartment, On the Waterfront, All About Eve, It Happened One Night, The Sting, Anni
   d(last): unty, Cavalcade, Grand Hotel, Cimarron, All Quiet on the Western Front, The Broadway Melody, Around the World in 80 Days, Gigi, The Greatest Show on Earth, All the King's Men, One Battle After Another
 
-[p-tswift] Name a Taylor Swift song  n=250 aliases=5  p:7 c:1 s:36 r:84 d:121 g:1
+[p-tswift] Name a Taylor Swift song  n=250 aliases=5  p:7 c:0 s:37 r:84 d:121 g:1
   p: Shake It Off, Love Story, Blank Space, You Belong with Me, Anti-Hero, Cruel Summer, We Are Never Ever Getting Back Together
-  c: All Too Well
-  s: Bad Blood, Style, Wildest Dreams, Look What You Made Me Do, 22, Delicate, Cardigan, Lover, Willow, Our Song, Teardrops on My Guitar, Fifteen, Mine, Red, I Knew You Were Trouble, Enchanted, Fearless, Back to December, Mean, Getaway Car, Karma, Fortnight, The Fate of Ophelia, Bejeweled, August, Exile, ME!, The Man, Paper Rings, End Game, ...Ready for It?, Champagne Problems, Midnight Rain, Lavender 
+  c: 
+  s: All Too Well, Bad Blood, Style, Wildest Dreams, Look What You Made Me Do, 22, Delicate, Cardigan, Lover, Willow, Our Song, Teardrops on My Guitar, Fifteen, Mine, Red, I Knew You Were Trouble, Enchanted, Fearless, Back to December, Mean, Getaway Car, Karma, Fortnight, The Fate of Ophelia, Bejeweled, August, Exile, ME!, The Man, Paper Rings, End Game, ...Ready for It?, Champagne Problems, Midnight R
   g: The Last Great American Dynasty
   r: The Story of Us, Out of the Woods, Change, White Horse, You Need to Calm Down, New Year's Day, The 1, Should've Said No, Eyes Open, Picture to Burn, Call It What You Want, Two Is Better Than One, Begin Again, Speak Now, Tim McGraw, Both of Us, Welcome to New York, Half of My Heart, I Knew It, I Knew
   d(last):  Together with a Smile, Dear Reader, Afterglow, Closure, Fresh Out the Slammer, Invisible, Bye Bye Baby, The Manuscript, Foolish One, Silent Night, SuperStar, Thug Story, Glitch, Untouchable, Evermore
 
-[p-beatles] Name a Beatles song  n=243 aliases=78  p:8 c:1 s:34 r:83 d:116 g:1
+[p-beatles] Name a Beatles song  n=243 aliases=78  p:8 c:0 s:35 r:83 d:116 g:1
   p: Hey Jude, Let It Be, Yesterday, Here Comes the Sun, Come Together, Yellow Submarine, Help!, All You Need Is Love
-  c: Eleanor Rigby
-  s: I Want To Hold Your Hand, Twist And Shout, A Hard Day's Night, Something, Penny Lane, Strawberry Fields Forever, Love Me Do, Can't Buy Me Love, She Loves You, Lucy in the Sky with Diamonds, Blackbird, In My Life, Get Back, A Day in the Life, Ob-La-Di Ob-La-Da, Paperback Writer, Ticket to Ride, With a Little Help from My Friends, Revolution, Helter Skelter, Now and Then, Please Please Me, From Me t
+  c: 
+  s: I Want To Hold Your Hand, Twist And Shout, Eleanor Rigby, A Hard Day's Night, Something, Penny Lane, Strawberry Fields Forever, Love Me Do, Can't Buy Me Love, She Loves You, Lucy in the Sky with Diamonds, Blackbird, In My Life, Get Back, A Day in the Life, Ob-La-Di Ob-La-Da, Paperback Writer, Ticket to Ride, With a Little Help from My Friends, Revolution, Helter Skelter, Now and Then, Please Pleas
   g: Octopus's Garden
   r: Hello, Goodbye, Girl, All My Loving, Michelle, I Want You (She's So Heavy), Nowhere Man, I Should Have Known Better, Here, There and Everywhere, While My Guitar Gently Weeps, Got to Get You into My Life, Getting Better, Drive My Car, Love You To, Do You Want to Know a Secret, Eight Days a Week, With
   d(last): es Fifth Christmas Record, Pantomime – Everywhere it's Christmas, I Need You/Dizzy Miss Lizzy, The Beatles Seventh Christmas Record, Maggie Mae, Roll Over Beethoven, Gnik Nus, Matchbox, Sie liebt dich
@@ -654,10 +654,10 @@
   r: Iron Man 3, Captain America: The First Avenger, Thor: Ragnarok, Doctor Strange, Spider-Man: Homecoming, Ant-Man, Avengers: Age of Ultron, Guardians of the Galaxy Vol. 2, Spider-Man: Far From Home, Deadpool & Wolverine, Black Widow, Thor: The Dark World, The Incredible Hulk
   d(last): r, Guardians of the Galaxy Vol. 3, Eternals, The Marvels, Ant-Man and the Wasp: Quantumania, Captain America: Brave New World, Thunderbolts*, The Fantastic Four: First Steps, Spider-Man: Brand New Day
 
-[p-pokemon] Name a Pokémon  n=1232 aliases=960  p:8 c:2 s:34 r:159 d:1028 g:1
+[p-pokemon] Name a Pokémon  n=1232 aliases=960  p:8 c:0 s:36 r:159 d:1028 g:1
   p: Pikachu, Mew, Mewtwo, Charizard, Eevee, Squirtle, Bulbasaur, Charmander
-  c: Ditto, Magikarp
-  s: Jigglypuff, Snorlax, Ho-Oh, Meowth, Mr. Mime, Blastoise, Raichu, Lucario, Venusaur, Dragonite, Jynx, Gyarados, Slowpoke, Persian, Gengar, Celebi, Pichu, Abra, Vaporeon, Arceus, Psyduck, Electrode, Alakazam, Gloom, Jolteon, Lugia, Lapras, Articuno, Vulpix, Charmeleon, Rattata, Pidgey, Totodile, Caterpie
+  c: 
+  s: Ditto, Jigglypuff, Magikarp, Snorlax, Ho-Oh, Meowth, Mr. Mime, Blastoise, Raichu, Lucario, Venusaur, Dragonite, Jynx, Gyarados, Slowpoke, Persian, Gengar, Celebi, Pichu, Abra, Vaporeon, Arceus, Psyduck, Electrode, Alakazam, Gloom, Jolteon, Lugia, Lapras, Articuno, Vulpix, Charmeleon, Rattata, Pidgey, Totodile, Caterpie
   g: Wobbuffet
   r: Flareon, Umbreon, Unown, Sandshrew, Kabuto, Cubone, Zapdos, Cyndaquil, Greninja, Ninetales, Espeon, Dratini, Chikorita, Entei, Dragonair, Togepi, Kadabra, Paras, Rayquaza, Haunter, Onix, Oddish, Blaziken, Ivysaur, Porygon, Gardevoir, Mime Jr., Weedle, Krabby, Arcanine, Seel, Butterfree, Pinsir, Kyog
   d(last): mage, Squawkabilly White Plumage, Ogerpon Hearthflame Mask, Ogerpon Cornerstone Mask, Ogerpon Teal Mask, Ogerpon Wellspring Mask, Terapagos Stellar Form, Terapagos Normal Form, Terapagos Terastal Form
@@ -710,10 +710,10 @@
   r: Cranium, Balderdash, Scattergories, Mahjong, Shogi, Xiangqi, Agricola, Terraforming Mars, Gloomhaven, Wingspan, Dixit, Small World, Puerto Rico, Power Grid, 7 Wonders, Root, Scythe, Twilight Imperium, Arkham Horror, Betrayal at House on the Hill, Kingdomino, Patchwork, Blokus, Rummikub, Hive, Pente,
   d(last): t nicht!, Layli Goobalay, Ashta Chamma, Shengguan Tu, Banqi, Kamisado, Ubongo, BattleLore, Um Reifenbreite, Goita, Djambi, Teeko, Bauernroulette, Ashtapada, Tenjiku shogi, Dream11, Lost Ruins of Arnak
 
-[p-cards] Name a card game  n=189 aliases=100  p:8 c:1 s:34 r:64 d:81 g:1
+[p-cards] Name a card game  n=189 aliases=100  p:8 c:0 s:35 r:64 d:81 g:1
   p: Poker, Uno, Solitaire, Go Fish, Blackjack, Crazy Eights, War, Old maid
-  c: Canasta
-  s: Rummy, Hearts, Spades, Gin rummy, Bridge, Euchre, Spit, Slapjack, Snap, Cribbage, Speed, Spoons, President, Texas hold 'em, Baccarat, Pinochle, Whist, Klondike, FreeCell, Spider Solitaire, Pyramid, Cheat, Concentration, Kings in the Corner, Phase 10, SKIP-BO, Exploding Kittens, Pig, Rook, Skat, Durak, Briscola, Scopa, Tarot
+  c: 
+  s: Rummy, Hearts, Spades, Gin rummy, Bridge, Euchre, Spit, Slapjack, Snap, Cribbage, Canasta, Speed, Spoons, President, Texas hold 'em, Baccarat, Pinochle, Whist, Klondike, FreeCell, Spider Solitaire, Pyramid, Cheat, Concentration, Kings in the Corner, Phase 10, SKIP-BO, Exploding Kittens, Pig, Rook, Skat, Durak, Briscola, Scopa, Tarot
   g: Egyptian Ratscrew
   r: Belote, Mau-Mau, Hanafuda, Oh, hell, Pitch, Bezique, Piquet, Écarté, Faro, Mus, Truco, Sheepshead, Schafkopf, Jass, Klaverjas, Tichu, Big Two, Dou dizhu, Golf, Nertz, Rummy 500, Contract bridge, Seven-card stud, Omaha hold 'em, Mao, Bastra, Tonk, Bourré, Black Lady, Magic: The Gathering, Take 5, Bla
   d(last): alli, Catan Card Game, Watten, Yaniv, Daifugō, Karnöffel, Buraco, Sedma, Uta-garuta, Yablon, Ligretto, Spellfire, Oicho-Kabu, Madiao, Tablanet, Aluette, Chinchón, Russian Schnapsen, Lorum, Zole, Pasur
@@ -726,10 +726,10 @@
   r: Herb Star, Mrs. Tentacles, Jeff Tentacles, Earl Cheeks, Very Old Man Jenkins Sr., Grandma Tentacles, Randy Cheeks, Perch Perkins, Old Man Jenkins' grandson, Grandpa Jenkins, Great Grandpa Jenkins, Nat Peterson, Princess Tulsa, Rosie Cheeks, Granny Cheeks, Primitive Sponge, Gordon Plankton, Chip Plan
   d(last): ne Puff, Chomp-Bot, Fentin Finkle, Cuttlefish, Jeff Tentacles Jr., The Tickler, Prisoner D, Krabzilla, Bikini Bottom Sanitation Police, Drifter, RoboKrabs, Dirty Dan, Bikini Bottom Barnacles, Sandroid
 
-[p-shakespeare] Name a play by Shakespeare  n=39 aliases=10  p:5 c:1 s:7 r:11 d:14 g:1
+[p-shakespeare] Name a play by Shakespeare  n=39 aliases=10  p:5 c:0 s:8 r:11 d:14 g:1
   p: Romeo and Juliet, Hamlet, Macbeth, A Midsummer Night's Dream, Othello
-  c: Titus Andronicus
-  s: King Lear, The Tempest, Julius Caesar, Much Ado About Nothing, The Merchant of Venice, Twelfth Night, The Taming of the Shrew
+  c: 
+  s: King Lear, The Tempest, Julius Caesar, Much Ado About Nothing, The Merchant of Venice, Twelfth Night, The Taming of the Shrew, Titus Andronicus
   g: The Winter's Tale
   r: As You Like It, Richard III, Antony and Cleopatra, Henry V, The Comedy of Errors, Henry IV, Part 1, Henry IV, Part 2, Richard II, Coriolanus, The Merry Wives of Windsor, Measure for Measure
   d(last): Two Gentlemen of Verona, Love's Labour's Lost, Timon of Athens, Pericles, Prince of Tyre, King John, Henry VI, Part 1, Henry VI, Part 2, Henry VI, Part 3, Henry VIII, The Two Noble Kinsmen, Edward III
@@ -790,26 +790,26 @@
   r: Frieren: Beyond Journey's End, The Promised Neverland, Vinland Saga, Made in Abyss, Re:Zero − Starting Life in Another World, Konosuba, Mushoku Tensei, That Time I Got Reincarnated as a Slime, Dr. Stone, Fire Force, Soul Eater, Hellsing, Trigun, Samurai Champloo, Berserk, Parasyte, Erased, Assassina
   d(last): rrior Baldios, Idolmaster: Xenoglossia, Ojarumaru, Genji Monogatari Sennenki, Astroganger, Ani*Kuri15, Otogi Manga Calendar, Glasslip, Pui Pui Molcar, Appare-Ranman!, Mayonaka Punch, Digimon Beatbreak
 
-[p-bond] Name a James Bond film  n=26 aliases=7  p:4 c:1 s:4 r:9 d:7 g:1
+[p-bond] Name a James Bond film  n=26 aliases=7  p:4 c:0 s:5 r:9 d:7 g:1
   p: Goldfinger, Casino Royale, Skyfall, Dr. No
-  c: Octopussy
-  s: GoldenEye, From Russia with Love, Thunderball, Live and Let Die
+  c: 
+  s: GoldenEye, From Russia with Love, Thunderball, Live and Let Die, Octopussy
   g: Never Say Never Again
   r: The Spy Who Loved Me, Moonraker, Spectre, Quantum of Solace, No Time to Die, You Only Live Twice, Die Another Day, The Man with the Golden Gun, Tomorrow Never Dies
   d(last): The World Is Not Enough, A View to a Kill, For Your Eyes Only, Licence to Kill, Diamonds Are Forever, On Her Majesty's Secret Service, The Living Daylights
 
-[f-cheese] Name a cheese  n=738 aliases=396  p:5 c:1 s:38 r:159 d:534 g:1
+[f-cheese] Name a cheese  n=738 aliases=396  p:5 c:0 s:39 r:159 d:534 g:1
   p: Cheddar, Mozzarella, Brie, Parmesan, Swiss cheese
-  c: Casu marzu
+  c: 
   s: Gouda, Feta, Camembert, Gruyère, Provolone, Ricotta, Blue cheese, American cheese, Monterey Jack, Colby, Pepper Jack, Cream cheese, Cottage cheese, Goat cheese, Mascarpone, Stilton, Roquefort, Gorgonzola, Emmental, Manchego, Havarti, Muenster, Edam, Pecorino Romano, Paneer, Burrata, Asiago, Fontina, Jarlsberg, Wensleydale, Red Leicester, Double Gloucester, Raclette, Taleggio, Comté, Port Salut, Li
   g: Halloumi
   r: Cotija, Oaxaca cheese, String cheese, Velveeta, Colby-Jack, Boursin, Babybel, Brunost, Caerphilly, Lancashire cheese, Cheshire cheese, Reblochon, Époisses, Pont-l'Évêque, Mimolette, Leerdammer, Danish Blue, Cambozola, Grana Padano, Scamorza, Stracchino, Robiola, Labneh, Quark, Tilsit, Kashkaval, Sir
   d(last): i cheese, Künefe peyniri, Warankasi, Provatura, Chällerhocker, Schnittkäse Bela Badia PAT, Galotyri, Poshekhonye cheese, Bucheron, Cooleeney Farmhouse Cheese, Vezzena, Sbirro, Palmito cheese, Mutschli
 
-[f-pasta] Name a pasta shape  n=252 aliases=186  p:8 c:1 s:34 r:86 d:122 g:1
+[f-pasta] Name a pasta shape  n=252 aliases=186  p:8 c:0 s:35 r:86 d:122 g:1
   p: Spaghetti, Penne, Macaroni, Fettuccine, Lasagna, Rigatoni, Linguine, Farfalle
-  c: Orecchiette
-  s: Fusilli, Ravioli, Tortellini, Rotini, Ziti, Orzo, Angel hair, Tagliatelle, Pappardelle, Gnocchi, Conchiglie, Shells, Cavatappi, Bucatini, Vermicelli, Capellini, Ditalini, Manicotti, Cannelloni, Rotelle, Gemelli, Campanelle, Cavatelli, Paccheri, Tortelloni, Agnolotti, Cappelletti, Mafaldine, Fregola, Stelline, Acini di pepe, Anelli, Strozzapreti, Trofie
+  c: 
+  s: Fusilli, Ravioli, Tortellini, Rotini, Ziti, Orzo, Angel hair, Tagliatelle, Pappardelle, Gnocchi, Orecchiette, Conchiglie, Shells, Cavatappi, Bucatini, Vermicelli, Capellini, Ditalini, Manicotti, Cannelloni, Rotelle, Gemelli, Campanelle, Cavatelli, Paccheri, Tortelloni, Agnolotti, Cappelletti, Mafaldine, Fregola, Stelline, Acini di pepe, Anelli, Strozzapreti, Trofie
   g: Radiatori
   r: Casarecce, Garganelli, Lumache, Mezze maniche, Pici, Bigoli, Tagliolini, Spaghettini, Bavette, Malloreddus, Corzetti, Sorprese, Calamarata, Elbow macaroni, Alphabet pasta, Ditali, Tubetti, Penne rigate, Ruote, Lasagnette, Fideo, Mostaccioli, Perciatelli, Scialatielli, Spring roll, Dim sum, Manti, Eg
   d(last): molinara, Parmatieddi, Conchiglioni, Crouzets, Patacucci, Strascinati, Tripolini, Linguettine, Ankake spaghetti, Doubao, Caccavelle, Lasagnotte, Danjiao, Curzoli, Strichetti, Šurlice, Pasta al zozzona
@@ -822,10 +822,10 @@
   r: Zopf, Fougasse, Pain de mie, Milk bread, Melonpan, Anpan, Baozi, Mantou, Scallion pancake, Simit, Pide, Lepinja, Khachapuri, Damper, Bannock, Crumpet, Hot cross bun, Teacake, Barmbrack, Cottage loaf, Bloomer, Farl, Pan de coco, Pão de queijo, Bammy, Johnnycake, Hushpuppy, Monkey bread, Zucchini brea
   d(last): dskubb, Belokranjska pogača, Trenza, Tiella, Komanmelna, Broa de Avintes, Cheesymite scroll, Fläskpannkaka, Calentita, Panbrioche, Pashti, Horsebread, Brunsli, Rieska, Pilipit, Mollete, Darnitsa bread
 
-[f-dumpling] Name a type of dumpling  n=137 aliases=91  p:7 c:1 s:32 r:47 d:49 g:1
+[f-dumpling] Name a type of dumpling  n=137 aliases=91  p:7 c:0 s:33 r:47 d:49 g:1
   p: Gyoza, Wonton, Ravioli, Pierogi, Potsticker, Jiaozi, Mandu
-  c: Xiaolongbao
-  s: Momo, Pelmeni, Gnocchi, Tortellini, Empanada, Samosa, Har gow, Siu mai, Baozi, Matzah ball, Knödel, Spätzle, Manti, Vareniki, Gnudi, Kreplach, Dumpling soup, Chicken and dumplings, Bánh bột lọc, Modak, Kozhukatta, Pitha, Takoyaki, Dango, Tangyuan, Zongzi, Wonton soup, Pastizzi, Kroppkaka, Pyzy, Halušky, Bryndzové halušky
+  c: 
+  s: Xiaolongbao, Momo, Pelmeni, Gnocchi, Tortellini, Empanada, Samosa, Har gow, Siu mai, Baozi, Matzah ball, Knödel, Spätzle, Manti, Vareniki, Gnudi, Kreplach, Dumpling soup, Chicken and dumplings, Bánh bột lọc, Modak, Kozhukatta, Pitha, Takoyaki, Dango, Tangyuan, Zongzi, Wonton soup, Pastizzi, Kroppkaka, Pyzy, Halušky, Bryndzové halušky
   g: Khinkali
   r: Germknödel, Kartoffelklöße, Maultaschen, Klepe, Chuchvara, Buuz, Khuushuur, Shishbarak, Kibbeh, Coxinha, Fufu, Banku, Kenkey, Apple dumpling, Gulab jamun, Shengjian mantou, Crystal dumpling, Soup dumpling, Ham sui gok, Cha siu bao, Momos, Rissole, Festival, Silesian dumplings, Choi pan, Quenelle, Al
   d(last): täerzelen, Sobagaki, Topfenknödel, Bramborový knedlík, Sanshoku Dango, Uroko dango, Midarashi dango, Myōga bochi, Doubao, Mirik meatball, Rempah udang, Danjiao, Grammelknödel, Frankenburger Bratknödel
@@ -838,34 +838,34 @@
   r: Cheeseburger, Bacon, egg and cheese sandwich, Veggie burger, Fried-brain sandwich, Chicago-style hot dog, Taco al pastor, Chicken burger, Fish finger sandwich, Denver sandwich, Peanut butter, banana and bacon sandwich, Tomato sandwich, Salisbury steak, Taco rice, Shawarma, Quarter Pounder, Tongue to
   d(last): harrón, Casse-croûte, Boerewors roll, Bocadillo de chorizo, Montadito, Pebete, McAfrika, Patso, Cudighi, McVeggie, X caboquinho, Jaffle, Slugburger, Broodje gezond, Panchuker, Morcipan, Gilgeori toast
 
-[f-fruit] Name a fruit  n=946 aliases=851  p:8 c:2 s:34 r:159 d:742 g:1
+[f-fruit] Name a fruit  n=946 aliases=851  p:8 c:0 s:36 r:159 d:742 g:1
   p: Apple, Banana, Orange, Strawberry, Grape, Watermelon, Pineapple, Mango
-  c: Dragon fruit, Durian
-  s: Blueberry, Peach, Pear, Cherry, Kiwi, Lemon, Raspberry, Plum, Coconut, Papaya, Pomegranate, Lime, Cantaloupe, Blackberry, Apricot, Grapefruit, Avocado, Fig, Tomato, Cranberry, Nectarine, Honeydew, Lychee, Passion fruit, Guava, Star fruit, Persimmon, Tangerine, Jackfruit, Date, Gooseberry, Rambutan, Mangosteen, Sweet orange
+  c: 
+  s: Blueberry, Peach, Pear, Cherry, Kiwi, Lemon, Raspberry, Plum, Coconut, Papaya, Pomegranate, Lime, Cantaloupe, Blackberry, Apricot, Grapefruit, Avocado, Fig, Tomato, Cranberry, Nectarine, Honeydew, Dragon fruit, Durian, Lychee, Passion fruit, Guava, Star fruit, Persimmon, Tangerine, Jackfruit, Date, Gooseberry, Rambutan, Mangosteen, Sweet orange
   g: Miracle fruit
   r: Wild cherry, Sugar-apple, Bird cherry, Water apple, Chinese date, Wild service tree fruit, Wood-apple, Russian olive, African oil palm fruit, Sour cherry, Black cherry, Rose hip, Japanese cherry, Wild strawberry, Spanish cherry, Blood orange, Vanilla, European crab apple, Sea coconut, European plum,
   d(last): u, Hassaku, Iyokan, Kabosu, Kawachi bankan, Kuchinotsu No.37, Sudachi, Tangor, Ilama, Artocarpus lowii, Bondon, Ficus carrii, Pingan, Asam kelubi, Bemange, Boquila, Keluak, Lardizabala, Yantok, Manoao
 
-[f-veg] Name a vegetable  n=298 aliases=521  p:8 c:1 s:34 r:101 d:153 g:1
+[f-veg] Name a vegetable  n=298 aliases=521  p:8 c:0 s:35 r:101 d:153 g:1
   p: Carrot, Broccoli, Potato, Lettuce, Spinach, Onion, Tomato, Cucumber
-  c: Kohlrabi
-  s: Bell pepper, Celery, Corn, Pea, Cabbage, Cauliflower, Zucchini, Eggplant, Kale, Asparagus, Brussels sprout, Green bean, Sweet potato, Radish, Beetroot, Turnip, Squash, Pumpkin, Garlic, Leek, Artichoke, Okra, Parsnip, Bok choy, Swiss chard, Arugula, Rutabaga, Fennel, Watercress, Endive, Ginger, Chili pepper, Pepper, Lotus root
+  c: 
+  s: Bell pepper, Celery, Corn, Pea, Cabbage, Cauliflower, Zucchini, Eggplant, Kale, Asparagus, Brussels sprout, Green bean, Sweet potato, Radish, Beetroot, Turnip, Squash, Pumpkin, Garlic, Leek, Artichoke, Okra, Parsnip, Kohlrabi, Bok choy, Swiss chard, Arugula, Rutabaga, Fennel, Watercress, Endive, Ginger, Chili pepper, Pepper, Lotus root
   g: Romanesco
   r: Common bean, Chinese ginger, Corn salad, Ti, Soybean, Shepherd's purse, Runner bean, Horse gram, Fat hen, Welsh onion, Hamburg parsley, Mustard, Bitter melon, Dill, Bamboo shoot, Water spinach, Papaya, Peas, Sea beans, Spring onion, Blue pea, Turmeric, Taro, Indian pea, Heart of palm, Water chestnut
   d(last): a Leone bologi, Ogonori, Landang, Brooklime, Paracress, Sculpit, Himbabao, Loroco, Ricebean, Tepary bean, Arracacha, Arrowleaf elephant ear, Lengkuas, Mashua, Scorzonera, Skirret, Ulluco, Aonori, Gusô
 
-[f-spice] Name a herb or spice  n=213 aliases=297  p:8 c:1 s:35 r:71 d:97 g:1
+[f-spice] Name a herb or spice  n=213 aliases=297  p:8 c:0 s:36 r:71 d:97 g:1
   p: Black pepper, Cinnamon, Basil, Oregano, Paprika, Cumin, Turmeric, Ginger
-  c: Saffron
-  s: Garlic, Nutmeg, Rosemary, Thyme, Parsley, Mint, Vanilla, Chili pepper, Cayenne pepper, Clove, Dill, Sage, Coriander, Cardamom, Bay leaf, Chives, Tarragon, Fennel, Allspice, Star anise, Anise, Marjoram, Mustard, Fenugreek, Lemongrass, Sumac, Caraway, Juniper berry, Wasabi, Horseradish, Lavender, Sweet Basil, Salt, Mustard, brown, Mustard, white
+  c: 
+  s: Garlic, Nutmeg, Rosemary, Thyme, Parsley, Mint, Saffron, Vanilla, Chili pepper, Cayenne pepper, Clove, Dill, Sage, Coriander, Cardamom, Bay leaf, Chives, Tarragon, Fennel, Allspice, Star anise, Anise, Marjoram, Mustard, Fenugreek, Lemongrass, Sumac, Caraway, Juniper berry, Wasabi, Horseradish, Lavender, Sweet Basil, Salt, Mustard, brown, Mustard, white
   g: Grains of paradise
   r: Long pepper, Lemon balm, Curry leaf, Peppermint, Holy basil, Chili powder, California bay laurel, Angelica, Thymus, Lemon Basil, Chicory, Green cardamom, Celery, Poppy seed, Cloves, Winter savory, Lemon thyme, Safflower, Nigella sativa, Borage, Mustard seed, Jalapeño, Kaffir lime, Thai basil, Vietna
   d(last):  Wattleseed, Jakhya, Cinnamomum burmannii, Canella winterana, Golpar, Pangium edule, Ceratonia siliqua, Ricinodendron heudelotii, Paracress, Schinus terebinthifolius, Kkaennip, Voatsiperifery, Zedoary
 
-[f-apple] Name a variety of apple  n=2101 aliases=393  p:8 c:1 s:34 r:160 d:1897 g:1
+[f-apple] Name a variety of apple  n=2101 aliases=393  p:8 c:0 s:35 r:160 d:1897 g:1
   p: Granny Smith, Honeycrisp, Gala, Fuji, Red Delicious, Golden Delicious, Pink Lady, McIntosh
-  c: Cosmic Crisp
-  s: Braeburn, Jazz, Envy, Ambrosia, Jonagold, Jonathan, Empire, Cortland, Rome, Macoun, SweeTango, Opal, Bramley, Pink Pearl, Crispin, Mutsu, Northern Spy, Winesap, Stayman, Gravenstein, Pippin, Newtown Pippin, Baldwin, Rhode Island Greening, Arkansas Black, Snow Sweet, Zestar, Paula Red, Ginger Gold, Lady Alice, Kanzi, Rubens, Cripps Pink, Royal Gala
+  c: 
+  s: Braeburn, Jazz, Envy, Ambrosia, Cosmic Crisp, Jonagold, Jonathan, Empire, Cortland, Rome, Macoun, SweeTango, Opal, Bramley, Pink Pearl, Crispin, Mutsu, Northern Spy, Winesap, Stayman, Gravenstein, Pippin, Newtown Pippin, Baldwin, Rhode Island Greening, Arkansas Black, Snow Sweet, Zestar, Paula Red, Ginger Gold, Lady Alice, Kanzi, Rubens, Cripps Pink, Royal Gala
   g: Cox's Orange Pippin
   r: Discovery, Egremont Russet, Russet, Worcester Pearmain, Spartan, Ida Red, Elstar, Boskoop, Golden Russet, Esopus Spitzenburg, Roxbury Russet, Calville Blanc d'Hiver, Lady apple, Snapdragon, Rave, EverCrisp, Autumn Glory, Kiku, Sekai Ichi, Orin, Jonagored, Topaz, Pinova, Ariane, Smitten, Koru, Wild T
   d(last): elle Flavoise, Bellefleur Kitaika, Belledge Pippin, Benseman's Seedling, Bereczki Mate, Beregi Sovari, Betty Geeson, Beurriere, Bielaar, Bietigheimer, Blackjon, Blahova Reneta, Blandurette, Blaxtayman
@@ -886,18 +886,18 @@
   r: Floating island, Fried ice cream, Custard, Ice cream cake, Chocolate ice cream, Yorkshire pudding, Gelatin dessert, Oreo, Shaved ice, Chocolate chip cookie, Cracker, Pastry cream, Apple cake, Haggis, Bavarian cream, Rum baba, Spotted dick, Green tea ice cream, Mango sticky rice, Halo-halo, Dulce de 
   d(last): rola, Sholezard, Panpepato, Jeonbok-juk, Bülbülyuvası, Şambali, Manjar blanco, Serradura, Nauryz kozhe, Getuk, Hoşaf, Hertzoggie, Amlu, Espasol, Ekmek kadayıfı, Carac, Springerle, Apfelküchle, Plombir
 
-[f-soup] Name a soup  n=443 aliases=372  p:8 c:1 s:34 r:151 d:248 g:1
+[f-soup] Name a soup  n=443 aliases=372  p:8 c:0 s:35 r:151 d:248 g:1
   p: Chicken noodle soup, Tomato soup, Minestrone, Clam chowder, French onion soup, Chicken soup, Miso soup, Ramen
-  c: Gazpacho
-  s: Pho, Borscht, Lentil soup, Split pea soup, Mushroom soup, Potato soup, Butternut squash soup, Vegetable soup, Beef stew, Gumbo, Chili, Tom yum, Hot and sour soup, Egg drop soup, Wonton soup, Bisque, Lobster bisque, Matzo ball soup, Mulligatawny, Bouillabaisse, Goulash, Pozole, Laksa, Cock-a-leekie, Leek and potato soup, Avgolemono, Tortilla soup, Menudo, Callaloo, Caldo verde, Cream of mushroom so
+  c: 
+  s: Pho, Gazpacho, Borscht, Lentil soup, Split pea soup, Mushroom soup, Potato soup, Butternut squash soup, Vegetable soup, Beef stew, Gumbo, Chili, Tom yum, Hot and sour soup, Egg drop soup, Wonton soup, Bisque, Lobster bisque, Matzo ball soup, Mulligatawny, Bouillabaisse, Goulash, Pozole, Laksa, Cock-a-leekie, Leek and potato soup, Avgolemono, Tortilla soup, Menudo, Callaloo, Caldo verde, Cream of m
   g: Bird's nest soup
   r: Shark Fin Soup, Cabbage soup, Pumpkin soup, Carrot soup, Turtle soup, Sour rye soup, Instant soup, Peanut soup, Rose hip soup, Fisherman's soup, Noodle soup, Pot-au-feu, Oden, Chowder, Sorrel soup, Bread soup, Palm nut soup, Garlic soup, Sour cherry soup, Tom kha kai, Cream of asparagus soup, Soto, 
   d(last): lo, Potée bourguignonne, Kiszczonka, Porra antequerana, Psarosoupa, Sungeoguk, Gopchang jeongol, Wintermelon soup, Borscht with uszka, Brenebon, Kapurung, Molagoottal, Suiton, Nilaga, Ofe Ujuju, Okoho
 
-[f-sauce] Name a sauce  n=230 aliases=206  p:8 c:1 s:34 r:78 d:108 g:1
+[f-sauce] Name a sauce  n=230 aliases=206  p:8 c:0 s:35 r:78 d:108 g:1
   p: Ketchup, Mayonnaise, Barbecue sauce, Soy sauce, Mustard, Hot sauce, Ranch dressing, Salsa
-  c: Worcestershire sauce
-  s: Gravy, Tomato sauce, Pesto, Alfredo sauce, Hollandaise sauce, Béchamel, Sriracha, Tabasco sauce, Teriyaki sauce, Tartar sauce, Marinara sauce, Buffalo sauce, Sweet chili sauce, Hoisin sauce, Fish sauce, Oyster sauce, Tzatziki, Aioli, Guacamole, Cranberry sauce, Apple sauce, Bolognese sauce, Thousand Island dressing, Cocktail sauce, Béarnaise sauce, Mint sauce, Brown sauce, Peri-peri, Tahini, Mole,
+  c: 
+  s: Gravy, Tomato sauce, Pesto, Alfredo sauce, Hollandaise sauce, Béchamel, Sriracha, Tabasco sauce, Worcestershire sauce, Teriyaki sauce, Tartar sauce, Marinara sauce, Buffalo sauce, Sweet chili sauce, Hoisin sauce, Fish sauce, Oyster sauce, Tzatziki, Aioli, Guacamole, Cranberry sauce, Apple sauce, Bolognese sauce, Thousand Island dressing, Cocktail sauce, Béarnaise sauce, Mint sauce, Brown sauce, Pe
   g: Chimichurri
   r: Banana ketchup, Chili sauce, Chutney, Pinđur, Bread sauce, HP Sauce, Ghee, Relish, Fruit butter, Chili oil, Suprême sauce, Russian dressing, Vinaigrette, Sauce Robert, Pico de gallo, Italian dressing, Mushroom sauce, Cumberland sauce, Coffee sauce, Fruit curd, Mojo, Indonesian peanut sauces, Chateau
   d(last): , Sauce Périgueux, Sauce poivrade, Ezme, Pilpelchuma, Xató, Joppie sauce, Ajoarriero, Sukalki, Pissalat, Almodrote, Derssa, Shottsuru, Eromba, Mast o khiar, Nam phrik num, Bostongurka, Haydari, Pipián
@@ -918,10 +918,10 @@
   r: Picnic, Topic, Fry's Turkish Delight, Ritter Sport, Milka, Flake, Kinder Chocolate, Coffee Crisp, Dove, Wonka bar, Feastables, Zero bar, Star Bar, Prince Polo, Bar One, Turtles, Sport slice, Cat tongues, Symphony (candy), Carlos V chocolate bar, Animal Bar, Nerds And Monsters & Sonic X, Nero, Túró R
   d(last): r, Japp, Pesek Zman, Cadbury Snowflake, Da-Capo, Princessa, Freia Melkesjokolade, Sin Parar, Flyte, Kif Kef, Bournville, Mekupelet, Crispo, Yogurette, Crachi, NutRageous, Gullbrød, Mokkatrøffel, Egozi
 
-[f-cereal] Name a breakfast cereal  n=43 aliases=13  p:5 c:1 s:8 r:14 d:14 g:1
+[f-cereal] Name a breakfast cereal  n=43 aliases=13  p:5 c:0 s:9 r:14 d:14 g:1
   p: Cheerios, Frosted Flakes, Lucky Charms, Froot Loops, Corn Flakes
-  c: Grape-Nuts
-  s: Cinnamon Toast Crunch, Cap'n Crunch, Rice Krispies, Honey Nut Cheerios, Cocoa Puffs, Special K, Raisin Bran, Frosted Mini-Wheats
+  c: 
+  s: Cinnamon Toast Crunch, Cap'n Crunch, Rice Krispies, Honey Nut Cheerios, Cocoa Puffs, Special K, Raisin Bran, Frosted Mini-Wheats, Grape-Nuts
   g: Boo Berry
   r: Apple Jacks, Trix, Fruity Pebbles, Cocoa Pebbles, Golden Grahams, Honey Bunches of Oats, Wheaties, Kix, Chex, Reese's Puffs, Count Chocula, Shredded Wheat, Weetabix, Coco Pops
   d(last): Crunchy Nut, Life, Corn Pops, Golden Crisp, Honey Smacks, Cookie Crisp, Franken Berry, Granola, Muesli, Oatmeal, Porridge, All-Bran, Weet-Bix, Crispix
@@ -934,10 +934,10 @@
   r: Freddy's, Hungry Jack's, Quick, Captain D's, Nathan's Famous, Buffalo Wild Wings, Cook Out, Harvey's, Johnny Rockets, MOS Burger, Mister Donut, Lee's Sandwiches, First Kitchen, Gong Cha, Mr. Sub, Penn Station, Back Yard Burgers, Max Hamburgers, Red Rooster, Chicken Republic, Krispy Kreme, Roy Rogers
   d(last): es, TacoTime, Mie Gacoan, Herfy, Goralı, Pizzabakeren, Eggslut, Pasibus, Gindaco, Mostaza, BurgerIM, BurgerFuel, Bageterie Boulevard, Puzata Hata, Restoran Sederhana, Richeese Factory, Friends & Brgrs
 
-[f-soda] Name a soft drink  n=69 aliases=10  p:5 c:1 s:16 r:22 d:24 g:1
+[f-soda] Name a soft drink  n=69 aliases=10  p:5 c:0 s:17 r:22 d:24 g:1
   p: Coca-Cola, Pepsi, Sprite, Dr Pepper, Fanta
-  c: Irn-Bru
-  s: Mountain Dew, 7 Up, Root beer, Ginger ale, Diet Coke, Coke Zero, Canada Dry, A&W Root Beer, Crush, Sunkist, Mug Root Beer, Barq's, Squirt, Fresca, Cream soda, Tango
+  c: 
+  s: Mountain Dew, 7 Up, Root beer, Ginger ale, Diet Coke, Coke Zero, Canada Dry, A&W Root Beer, Crush, Sunkist, Mug Root Beer, Barq's, Squirt, Fresca, Cream soda, Irn-Bru, Tango
   g: Inca Kola
   r: Big Red, Faygo, Jarritos, Vimto, Dr. Brown's, RC Cola, Shasta, Sierra Mist, Starry, Surge, Tab, Moxie, Sun Drop, Cheerwine, Mello Yello, Orangina, Schweppes, Lilt, Ramune, Mirinda, Pepsi Max, Diet Pepsi
   d(last): Poppi, Jones Soda, Stewart's, IBC Root Beer, Bundaberg, Ting, Kola Champagne, Guaraná Antarctica, Mezzo Mix, Afri-Cola, Club-Mate, Almdudler, Appletiser, Kinnie, Thums Up, Limca, Mountain Dew Code Red
@@ -966,26 +966,26 @@
   r: Rice and curry, Puffed rice cake, Loco moco, Sarma, Dal bhat, Kheer, Kimchi fried rice, Ló͘-bah-pn̄g, Tendon, Rice and peas, Lo mai gai, Puto, Taco rice, Instant rice, Banana leaf rice, Khao phat, Hyderabadi biryani, Pongal, Ci fan tuan, Kusa mochi, Red bean rice, Daifuku, Sticky rice in bamboo, Yan
   d(last): hol, Arroz zambito, Bubur kampiun, Chukuchuk, Putugal, Dhakane, Doclang, Ketupat kandangan, Moro de guandules, Kanji rumbi, Mutabbaq Samak, Mahmous, Ikomochi, Jangguk-juk, Yeotgangjeong, Nanakusa-gayu
 
-[f-potato] Name a potato dish  n=221 aliases=138  p:8 c:1 s:34 r:75 d:102 g:1
+[f-potato] Name a potato dish  n=221 aliases=138  p:8 c:0 s:35 r:75 d:102 g:1
   p: French fries, Mashed potatoes, Baked potato, Hash browns, Potato chips, Tater Tots, Potato salad, Scalloped potatoes
-  c: Poutine
-  s: Gnocchi, Latkes, Rösti, Shepherd's pie, Potato wedges, Curly fries, Twice-baked potato, Home fries, Bubble and squeak, Colcannon, Pierogi, Aloo gobi, Patatas bravas, Gratin dauphinois, Duchess potatoes, Boxty, Knish, Samosa, Vichyssoise, Spanish omelette, Potato soup, Fish and chips, Roast potatoes, Potato pancake, Pommes Anna, Aligot, Champ, Kugel, Cottage pie, Sunday roast, Karelian pasty, Roast
+  c: 
+  s: Gnocchi, Latkes, Poutine, Rösti, Shepherd's pie, Potato wedges, Curly fries, Twice-baked potato, Home fries, Bubble and squeak, Colcannon, Pierogi, Aloo gobi, Patatas bravas, Gratin dauphinois, Duchess potatoes, Boxty, Knish, Samosa, Vichyssoise, Spanish omelette, Potato soup, Fish and chips, Roast potatoes, Potato pancake, Pommes Anna, Aligot, Champ, Kugel, Cottage pie, Sunday roast, Karelian pas
   g: Hasselback potatoes
   r: Alu chat, Coddle, Himmel und Erde, Dum Aloo, Funeral potatoes, Manis, Moules-frites, Lefse, Silesian dumplings, Bonda, Potato cake, Potato waffle, Fried potatoes, Aloo paratha, Batata vada, Tornado potato, Aloo pie, Lancashire hotpot, Aloo mutter, Black noodles, Pommes dauphine, Potato babka, Potato
   d(last): lampatata, Patatas alioli, Potato pyzy, Estofinade, Farcidure, Mermez, Morcilla patatera, Mounassou, Kluchy połom bite, Prażonki, Cream korokke, Boh puniaram, Ulaniv-style potatoes, Bramborový knedlík
 
-[f-citrus] Name a citrus fruit  n=56 aliases=75  p:4 c:1 s:12 r:18 d:20 g:1
+[f-citrus] Name a citrus fruit  n=56 aliases=75  p:4 c:0 s:13 r:18 d:20 g:1
   p: Orange, Lemon, Lime, Grapefruit
-  c: Yuzu
-  s: Tangerine, Clementine, Mandarin orange, Kumquat, Pomelo, Blood orange, Key lime, Satsuma, Citron, Meyer lemon, Bergamot orange, Ugli fruit
+  c: 
+  s: Tangerine, Clementine, Mandarin orange, Kumquat, Yuzu, Pomelo, Blood orange, Key lime, Satsuma, Citron, Meyer lemon, Bergamot orange, Ugli fruit
   g: Buddha's hand
   r: Finger lime, Calamansi, Kaffir lime, Navel orange, Tangelo, Sudachi, Dekopon, Bitter orange, Persian lime, Sweet lime, Rough lemon, Cherry Orange, Australian lime, Trifoliate orange, Rangpur, Koji orange, Lumia, Cold-hardy citrus
   d(last): ruit, Jabara, Kabosu, Florentine citron, Hyuganatsu, Amanatsu, Daidai, Hassaku, Citrange, Citrangequat, Ponkan, Micrantha, Byeonggyul, Shangjuan, Orangelo, Ōgonkan, Sanbokan, Citrumelo, Volkamer lemon
 
-[f-nut] Name a nut  n=71 aliases=89  p:5 c:1 s:15 r:24 d:25 g:1
+[f-nut] Name a nut  n=71 aliases=89  p:5 c:0 s:16 r:24 d:25 g:1
   p: Peanut, Almond, Walnut, Cashew, Pecan
-  c: Macadamia
-  s: Pistachio, Hazelnut, Brazil nut, Pine nut, Chestnut, Coconut, Acorn, Candlenut, Areca nut, Ginkgo nut, Beech, Butternut, Hickory nut, Tiger nut, Pili nut
+  c: 
+  s: Pistachio, Hazelnut, Macadamia, Brazil nut, Pine nut, Chestnut, Coconut, Acorn, Candlenut, Areca nut, Ginkgo nut, Beech, Butternut, Hickory nut, Tiger nut, Pili nut
   g: Kola nut
   r: Monkey-puzzle nut, Bunya nut, Kukui nut, Mongongo, Marula, Shea nut, Water chestnut, Palm nuts, English walnut, Yellow walnut, Bread nuts, Paradise nut, Jelly palm nut, Chilean hazel, Guinea peanut, California nutmeg tree, Johnstone River almond, Araucaria, Paraná pine nut, Japanese nutmeg-yew, Gabo
   d(last): o pinyon, Mexican pinyon, Single-leaf pinyon, Breadnut, Irvingia, Panda oleosa, Wild karuka, Castanea, Shagbark hickory, Sacha inchi, Red bopple nut, Shellbark hickory, Ogbono nut, Pekea nut, Heartnut
@@ -998,10 +998,10 @@
   r: Cotechino, Soppressata, Lap cheong, Sai ua, Boerewors, Droëwors, Kishka, Krakowska, White pudding, Saveloy, Lorne sausage, Loukaniko, Klobása, Kranjska klobasa, Ćevapi, Kolbász, Lebanon bologna, Goetta, Scrapple, Boudin blanc, Andouillette, Morteau sausage, Diot, Chinese sausage, Longganisa, Head ch
   d(last): ur, Tlačenka, Makanek, Panhas, Mazzafegato, Żymlok, Hongchang, Rohwurst, Chả rươi, Thüringer Rotwurst, Saucisse aux choux, Waldviertler, Cachir, Androlla, Salampatata, Chosco, Würstel, Salame ticinese
 
-[s-element] Name a chemical element  n=118 aliases=182  p:9 c:2 s:27 r:38 d:41 g:1
+[s-element] Name a chemical element  n=118 aliases=182  p:9 c:0 s:29 r:38 d:41 g:1
   p: Gold, Iron, Silver, Copper, Carbon, Oxygen, Lead, Hydrogen, Helium
-  c: Tungsten, Oganesson
-  s: Tin, Mercury, Aluminium, Nitrogen, Sodium, Silicon, Calcium, Lithium, Sulfur, Zinc, Uranium, Neon, Potassium, Magnesium, Platinum, Nickel, Chlorine, Titanium, Phosphorus, Beryllium, Cobalt, Iodine, Arsenic, Boron, Chromium, Argon, Manganese
+  c: 
+  s: Tin, Mercury, Aluminium, Nitrogen, Sodium, Silicon, Calcium, Lithium, Sulfur, Zinc, Uranium, Neon, Potassium, Magnesium, Platinum, Nickel, Chlorine, Titanium, Phosphorus, Beryllium, Cobalt, Iodine, Arsenic, Boron, Chromium, Argon, Manganese, Tungsten, Oganesson
   g: Yttrium
   r: Fluorine, Selenium, Krypton, Radium, Radon, Plutonium, Barium, Cadmium, Xenon, Gallium, Vanadium, Palladium, Strontium, Bromine, Iridium, Bismuth, Antimony, Molybdenum, Germanium, Polonium, Thorium, Caesium, Rubidium, Niobium, Tantalum, Rhodium, Scandium, Zirconium, Indium, Tellurium, Osmium, Franci
   d(last): , Dubnium, Fermium, Holmium, Berkelium, Bohrium, Meitnerium, Lawrencium, Thulium, Nobelium, Mendelevium, Darmstadtium, Roentgenium, Copernicium, Nihonium, Moscovium, Livermorium, Flerovium, Tennessine
@@ -1014,10 +1014,10 @@
   r: Potassium, Uranium, Phosphorus, Fluorine, Iodine
   d(last): Boron, Vanadium, Yttrium
 
-[s-moon] Name a moon in our Solar System  n=179 aliases=179  p:8 c:1 s:34 r:61 d:74 g:1
+[s-moon] Name a moon in our Solar System  n=179 aliases=179  p:8 c:0 s:35 r:61 d:74 g:1
   p: Moon, Titan, Europa, Io, Ganymede, Callisto, Phobos, Deimos
-  c: Charon
-  s: Triton, Enceladus, Mimas, Oberon, Titania, Rhea, Iapetus, Dione, Tethys, Hyperion, Phoebe, Ariel, Umbriel, Proteus, Nereid, Amalthea, Pan, Atlas, Prometheus, Pandora, Janus, Epimetheus, Nix, Hydra, Kerberos, Styx, Puck, Dysnomia, Himalia, Metis, Thebe, Adrastea, Calypso, Telesto
+  c: 
+  s: Triton, Enceladus, Charon, Mimas, Oberon, Titania, Rhea, Iapetus, Dione, Tethys, Hyperion, Phoebe, Ariel, Umbriel, Proteus, Nereid, Amalthea, Pan, Atlas, Prometheus, Pandora, Janus, Epimetheus, Nix, Hydra, Kerberos, Styx, Puck, Dysnomia, Himalia, Metis, Thebe, Adrastea, Calypso, Telesto
   g: Miranda
   r: Juliet, Ophelia, Larissa, Helene, Leda, Dia, Belinda, Cordelia, Portia, Rosalind, Bianca, Galatea, Kale, Cupid, Naiad, Cressida, Desdemona, Francisco, Margaret, Thalassa, Despina, Sao, Sinope, Elara, Carme, Daphnis, Pasiphae, Ferdinand, Kore, Carpo, Ananke, Mab, Caliban, Prospero, Black Knight satel
   d(last): Hyrrokkin, Tarvos, Farbauti, Tarqeq, Greip, Siarnaq, Mundilfari, Suttungr, Bestla, Thrymr, Fornjot, Jarnsaxa, Bergelmir, Valetudo, Gridr, Eggther, Gunnlod, Geirrod, Angrboda, Skrymir, Alvaldi, Thiazzi
@@ -1030,42 +1030,42 @@
   r: Centaurus, Leo Minor, Crater, Carina, Sculptor, Auriga, Canis Minor, Lynx, Ophiuchus, Capricornus, Boötes, Lepus, Cetus, Vela, Indus, Cepheus, Dorado, Norma, Eridanus, Apus, Caelum, Corona Australis, Delphinus, Corvus, Columba, Triangulum, Fornax, Hydrus
   d(last): Reticulum, Puppis, Musca, Grus, Canes Venatici, Pavo, Pyxis, Piscis Austrinus, Pictor, Chamaeleon, Sextans, Volans, Horologium, Triangulum Australe, Tucana, Octans, Microscopium, Telescopium, Circinus
 
-[s-bone] Name a bone in the human body  n=71 aliases=109  p:6 c:1 s:14 r:24 d:25 g:1
+[s-bone] Name a bone in the human body  n=71 aliases=109  p:6 c:0 s:15 r:24 d:25 g:1
   p: Femur, Skull, Rib, Tibia, Fibula, Patella
-  c: Stapes
-  s: Humerus, Radius, Ulna, Clavicle, Pelvis, Scapula, Sternum, Mandible, Vertebra, Coccyx, Sacrum, Maxilla, Incus, Malleus
+  c: 
+  s: Humerus, Radius, Ulna, Clavicle, Pelvis, Scapula, Sternum, Mandible, Vertebra, Stapes, Coccyx, Sacrum, Maxilla, Incus, Malleus
   g: Hyoid bone
   r: Talus, Calcaneus, Metacarpal, Metatarsal, Phalanx, Cranium, Atlas, Axis, Ilium, Ischium, Pubis, Scaphoid, Cuboid, Frontal bone, Parietal bone, Temporal bone, Occipital bone, Sphenoid bone, Ethmoid bone, Zygomatic bone, Nasal bone, Lacrimal bone, Vomer, Hip bone
   d(last): e, Medial cuneiform bone, Trapezoid bone, Phalanges, Second metacarpal bone, Third metacarpal bone, Fourth metacarpal bone, Fifth metacarpal bone, Metatarsals, Metacarpals, Xiphoid process, Triquetrum
 
-[s-proglang] Name a programming language  n=371 aliases=317  p:8 c:1 s:34 r:126 d:201 g:1
+[s-proglang] Name a programming language  n=371 aliases=317  p:8 c:0 s:35 r:126 d:201 g:1
   p: Python, JavaScript, Java, C, HTML, SQL, Ruby, PHP
-  c: COBOL
-  s: Swift, Go, Rust, Kotlin, TypeScript, R, BASIC, Visual Basic, Perl, Lua, MATLAB, Assembly language, Fortran, Pascal, Lisp, Haskell, Scala, Objective-C, Dart, Julia, Bash, Elixir, Erlang, Clojure, F#, Prolog, Ada, Smalltalk, Logo, Delphi, Groovy, OCaml, Zig, Brainfuck
+  c: 
+  s: Swift, Go, Rust, Kotlin, TypeScript, R, BASIC, Visual Basic, Perl, Lua, MATLAB, Assembly language, COBOL, Fortran, Pascal, Lisp, Haskell, Scala, Objective-C, Dart, Julia, Bash, Elixir, Erlang, Clojure, F#, Prolog, Ada, Smalltalk, Logo, Delphi, Groovy, OCaml, Zig, Brainfuck
   g: Scratch
   r: Cascading Style Sheets, D, Visual Basic .NET, B, Forth, Visual Basic Script, Visual Basic for Applications, TeX, Make, ABC, Processing, PL/I, Maple, GNU Octave, G-code, ML, ALGOL, AWK, APL, PowerShell, Tcl, Common Lisp, ActionScript, Sed, Mathematica, Turbo Pascal, PL/SQL, J, Object Pascal, C shell,
   d(last): ripter, ISWIM, DataFlex, Yorick, RPL, ColdFusion Markup Language, Incr Tcl, mIRC scripting language, Rapira, GPSS, XACML, TTCN, Cilk, Ratfor, IDEF1X, MBASIC, REALBasic, WMLScript, Nemerle, LotusScript
 
-[s-font] Name a font  n=209 aliases=68  p:8 c:2 s:34 r:70 d:94 g:1
+[s-font] Name a font  n=209 aliases=68  p:8 c:0 s:36 r:70 d:94 g:1
   p: Arial, Times New Roman, Comic Sans MS, Helvetica, Calibri, Verdana, Georgia, Courier New
-  c: Papyrus, Wingdings
-  s: Garamond, Futura, Cambria, Tahoma, Impact, Gill Sans, Baskerville, Palatino, Century Gothic, Trebuchet MS, Roboto, Open Sans, Lato, Montserrat, Segoe UI, Franklin Gothic, Bodoni, Rockwell, Didot, Avenir, Frutiger, Univers, Myriad, Minion, Book Antiqua, Lucida Console, Lucida Grande, Consolas, Menlo, Monaco, Courier, Optima, Akzidenz-Grotesk, Clarendon
+  c: 
+  s: Garamond, Futura, Cambria, Tahoma, Impact, Papyrus, Wingdings, Gill Sans, Baskerville, Palatino, Century Gothic, Trebuchet MS, Roboto, Open Sans, Lato, Montserrat, Segoe UI, Franklin Gothic, Bodoni, Rockwell, Didot, Avenir, Frutiger, Univers, Myriad, Minion, Book Antiqua, Lucida Console, Lucida Grande, Consolas, Menlo, Monaco, Courier, Optima, Akzidenz-Grotesk, Clarendon
   g: Johnston
   r: Caslon, Bembo, Gotham, Proxima Nova, Inter, Source Sans Pro, Noto Sans, Ubuntu, San Francisco, Comic Neue, Brush Script, Copperplate Gothic, Trajan, Transport, Clearview, Highway Gothic, DIN, Fraktur, Old English Text MT, Lobster, Pacifico, Bebas Neue, Raleway, Poppins, Playfair Display, Merriweathe
   d(last): Bauer Bodoni, Wingdings 2, Wingdings 3, Seoul Hangang font, Neuland, Breitkopf Fraktur, DFKai-SB font, FF Kievit, Karrik, Kuenstler Script, Benguiat Gothic, Bahnschrift, Sans forgetica, Amar Nastaleeq
 
-[s-car] Name a car brand  n=292 aliases=277  p:8 c:1 s:35 r:98 d:149 g:1
+[s-car] Name a car brand  n=292 aliases=277  p:8 c:0 s:36 r:98 d:149 g:1
   p: Toyota, Ford, Honda, BMW, Tesla, Chevrolet, Mercedes-Benz, Volkswagen
-  c: Lamborghini
-  s: Audi, Nissan, Hyundai, Kia, Jeep, Subaru, Mazda, Lexus, Porsche, Ferrari, Dodge, Volvo, Cadillac, GMC, Ram, Buick, Lincoln, Chrysler, Acura, Infiniti, Jaguar, Land Rover, Mini, Fiat, Alfa Romeo, Maserati, Bentley, Rolls-Royce, Aston Martin, McLaren, Bugatti, Peugeot, Renault, Citroën, Škoda
+  c: 
+  s: Audi, Nissan, Hyundai, Kia, Jeep, Subaru, Mazda, Lexus, Porsche, Ferrari, Lamborghini, Dodge, Volvo, Cadillac, GMC, Ram, Buick, Lincoln, Chrysler, Acura, Infiniti, Jaguar, Land Rover, Mini, Fiat, Alfa Romeo, Maserati, Bentley, Rolls-Royce, Aston Martin, McLaren, Bugatti, Peugeot, Renault, Citroën, Škoda
   g: Koenigsegg
   r: SEAT, Opel, Vauxhall, Mitsubishi, Suzuki, Genesis, Polestar, Rivian, Lucid, Pontiac, Saturn, Oldsmobile, Plymouth, Hummer, Saab, Lotus, Pagani, BYD, Geely, Tata, Mahindra, Maruti Suzuki, Dacia, Lada, Holden, Smart, Cupra, DS, Lancia, Abarth, MG, Rover, Triumph, Austin, Morris, Daewoo, SsangYong, Pro
   d(last): zhets, Omoda, Jaecoo, Baojun, Trumpchi, Arcfox, Zhiguli, Busscar, Troller Veículos Especiais, Fangchengbao, FSR Tarpan, Landwind, HiPhi, Luxeed, Everus, Maextro, Kaiyi Auto, Panther Westwinds, Stelato
 
-[s-length] Name a unit of length  n=118 aliases=140  p:8 c:1 s:26 r:40 d:42 g:1
+[s-length] Name a unit of length  n=118 aliases=140  p:8 c:0 s:27 r:40 d:42 g:1
   p: Metre, Kilometre, Centimetre, Millimetre, Inch, Foot, Yard, Mile
-  c: Light-year
-  s: Nautical mile, Micrometre, Nanometre, Astronomical unit, Parsec, Furlong, Fathom, League, Ångström, Hand, Chain, Rod, Cubit, Decimetre, Picometre, Femtometre, Point, Span, Light-second, Planck length, Mil, Pica, Verst, Li, Solar radius, Line
+  c: 
+  s: Light-year, Nautical mile, Micrometre, Nanometre, Astronomical unit, Parsec, Furlong, Fathom, League, Ångström, Hand, Chain, Rod, Cubit, Decimetre, Picometre, Femtometre, Point, Span, Light-second, Planck length, Mil, Pica, Verst, Li, Solar radius, Line
   g: Smoot
   r: Light-minute, American wire gauge, X unit, Link, Palm, Bohr radius, Light-day, Lunar distance, Step, Light-hour, Rack unit, River mile, Finger, Stadion, Cicero, Thousandth of an inch, Light-week, French gauge, Chi, Light-month, Ken, Jupiter radius, Ell, Yojana, Scandinavian mile, International mile,
   d(last): ttametre, Calibre, Vershok, Kos, Milia passuum, Myriametre, Arpent, Pous, Vara, Schoenus, Tochka, Gradus, Twip, Uncia, Siriometre, Megaparsec, Qasaba, Orgyia, Hvat, Borgis, Kiloparsec, Lachter, Aṅgula
@@ -1078,10 +1078,10 @@
   r: Norwegian krone, Rupiah, Belarusian ruble, Cuban peso, Renminbi, Sri Lankan rupee, Albanian lek, Colombian peso, New shekel, Romanian leu, Liberian dollar, Uzbek som, Kyrgyz som, Swedish krona, Ugandan shilling, Iranian rial, South Sudanese pound, Zimbabwean dollar, Leone, Iraqi dinar, Jamaican doll
   d(last): guese Guinean escudo, Sammarinese lira, Brazilian cruzado, Tajikistani ruble, Ukrainian karbovanets, Latvian rublis, Guinean syli, Lithuanian talonas, Brazilian cruzado novo, Equatorial Guinean ekwele
 
-[s-language] Name a language  n=186 aliases=680  p:8 c:1 s:36 r:61 d:79 g:1
+[s-language] Name a language  n=186 aliases=680  p:8 c:0 s:37 r:61 d:79 g:1
   p: English, French, German, Russian, Spanish, Japanese, Italian, Chinese
-  c: Esperanto
-  s: Latin, Arabic, Dutch, Polish, Portuguese, Swedish, Turkish, Korean, Ukrainian, Hebrew, Persian, Czech, Irish, Hindi, Danish, Finnish, Norwegian, Hungarian, Romanian, Bulgarian, Indonesian, Catalan, Sanskrit, Thai, Urdu, Welsh, Croatian, Armenian, Tamil, Vietnamese, Serbian, Georgian, Icelandic, Kurdish language, Albanian, Lithuanian
+  c: 
+  s: Latin, Arabic, Dutch, Polish, Portuguese, Swedish, Turkish, Korean, Ukrainian, Hebrew, Persian, Czech, Irish, Hindi, Danish, Finnish, Norwegian, Hungarian, Romanian, Bulgarian, Indonesian, Catalan, Sanskrit, Thai, Urdu, Welsh, Croatian, Armenian, Tamil, Vietnamese, Serbian, Georgian, Icelandic, Kurdish language, Albanian, Lithuanian, Esperanto
   g: Basque
   r: Malay, Estonian, Slovak, Swahili, Bangla, Latvian, Afrikaans, Telugu, Punjabi, Macedonian, Yiddish, Bosnian, Scottish Gaelic, Kazakh, Azerbaijani, Belarusian, Burmese, Mongolian, Tibetan, Maltese, Somali, Māori, Zulu, Breton, Cornish, Nepali, Uzbek, Khmer, Lao, Tatar, Kyrgyz, Marathi, Malayalam, Kan
   d(last): outhern Ndebele, Lingala, Northern Ndebele, Limburgish, Ojibwe, Bokmål, Marshallese, Herero, Chewa, Kirundi, Luba-Katanga, Kanuri, Luganda, Bislama, Hiri Motu, Gikuyu, Iñupiaq, Ndonga, Nuosu, Kwanyama
@@ -1102,10 +1102,10 @@
   r: Tianwen-1, Chang'e 4, Chang'e 5, Chang'e 6, JUICE, Europa Clipper, Psyche, Lucy, DART, BepiColombo, Solar Orbiter, InSight, Phoenix, Huygens, Philae, Akatsuki, Hope, Mars Pathfinder, Mars Climate Orbiter, Beagle 2, Surveyor 1, Ranger 7, Pioneer Venus, NEAR Shoemaker, Deep Space 1, Genesis, Luna 1, L
   d(last): eptor, Luna E-8 No.201, Mars 2M No.522, Luna E-8-5M No.412, Europa Orbiter, Queqiao-1, Uranus Orbiter and Probe, Venera 2MV-1 No.2, Venera 2MV-2 No.1, Mars 2MV-4 No.1, Jupiter Europa Orbiter, EQUULEUS
 
-[s-browser] Name a web browser  n=130 aliases=144  p:8 c:1 s:29 r:44 d:47 g:1
+[s-browser] Name a web browser  n=130 aliases=144  p:8 c:0 s:30 r:44 d:47 g:1
   p: Google Chrome, Safari, Mozilla Firefox, Microsoft Edge, Internet Explorer, Opera, Brave, Netscape Navigator
-  c: Lynx
-  s: Vivaldi, DuckDuckGo, Tor Browser, Arc, Samsung Browser, Chromium, Opera GX, Opera Mini, UC Browser, Mosaic, Pale Moon, Waterfox, Maxthon, SeaMonkey, Konqueror, Puffin, Dolphin Browser, Yandex Browser, Silk, Epiphany, Midori, Flock, Links, Windows Internet Explorer 8, Opera Mobile, Firefox for Android, Windows Internet Explorer 9, Internet Explorer 10, Camino
+  c: 
+  s: Vivaldi, DuckDuckGo, Tor Browser, Arc, Samsung Browser, Chromium, Opera GX, Opera Mini, UC Browser, Mosaic, Pale Moon, Waterfox, Lynx, Maxthon, SeaMonkey, Konqueror, Puffin, Dolphin Browser, Yandex Browser, Silk, Epiphany, Midori, Flock, Links, Windows Internet Explorer 8, Opera Mobile, Firefox for Android, Windows Internet Explorer 9, Internet Explorer 10, Camino
   g: WorldWideWeb
   r: Windows Internet Explorer 7, Huggle, Internet Explorer 11, Microsoft Internet Explorer 6, Internet Explorer Mobile, Ecosia, Dillo, Firefox Focus, Avant Browser, Qwant, Nintendo DS Browser, GNU IceCat, Internet Explorer 5, W3C Amaya, Galeon, Internet Explorer 1, Firefox 4, Arora, Microsoft Internet E
   d(last): r, Firefox 5, QQ browser, Emacs Web Wowser, Firefox Lite, MacWWW, Ghostzilla, PirateBrowser, Basilisk, AT&T Pogo, Oregano, CoolNovo, IEs4Linux, Comodo IceDragon, PhantomJS, Browsh, Oracle PowerBrowser
@@ -1118,10 +1118,10 @@
   r: Palm OS, Sailfish OS, Firefox OS, watchOS, tvOS, visionOS, Wear OS, Fire OS, Haiku, OS/2, AmigaOS, RISC OS, Classic Mac OS, NeXTSTEP, Plan 9, MINIX, TempleOS, ReactOS, QNX, VxWorks, FreeRTOS, Zephyr, Z/OS, OpenVMS, CP/M, Multics, Fuchsia, SteamOS, Raspberry Pi OS, Xubuntu, Kubuntu, Lubuntu, Zorin OS
   d(last): Mosix, Vyatta, MkLinux, YOPER, Korora, OPNsense, Darik's Boot and Nuke, GeeXboX, RTEMS, LXLE Linux, Grml, Finnix, IPFire, Asianux, IPCop, UNICOS, Pinguy OS, Libranet, Fuduntu, Funtoo Linux, AsteroidOS
 
-[s-polygon] Name a polygon (a flat shape with straight sides)  n=116 aliases=158  p:8 c:1 s:26 r:39 d:41 g:1
+[s-polygon] Name a polygon (a flat shape with straight sides)  n=116 aliases=158  p:8 c:0 s:27 r:39 d:41 g:1
   p: Triangle, Square, Rectangle, Pentagon, Hexagon, Octagon, Rhombus, Trapezoid
-  c: Dodecagon
-  s: Parallelogram, Kite, Quadrilateral, Heptagon, Decagon, Nonagon, Equilateral triangle, Isosceles triangle, Right triangle, Scalene triangle, Hendecagon, Icosagon, Pentagram, Hexagram, Octagram, Chiliagon, Myriagon, Googolgon, Tridecagon, Tetradecagon, Pentadecagon, Hexadecagon, Heptadecagon, Octadecagon, Enneadecagon, Triacontagon
+  c: 
+  s: Parallelogram, Kite, Quadrilateral, Heptagon, Decagon, Nonagon, Dodecagon, Equilateral triangle, Isosceles triangle, Right triangle, Scalene triangle, Hendecagon, Icosagon, Pentagram, Hexagram, Octagram, Chiliagon, Myriagon, Googolgon, Tridecagon, Tetradecagon, Pentadecagon, Hexadecagon, Heptadecagon, Octadecagon, Enneadecagon, Triacontagon
   g: Apeirogon
   r: Digon, Monogon, 65537-gon, 257-gon, Golden triangle, Regular polygon, Kepler triangle, Acute triangle, Regular star polygon, Cyclic quadrilateral, Convex polygon, Simple polygon, Five-pointed star, Pedal triangle, Obtuse triangle, Tangential quadrilateral, Concave polygon, Equilateral polygon, Right
   d(last): gram, Nonomino, Heptomino, Octomino, Icosidigon, Bicentric polygon, Equidiagonal quadrilateral, Polyiamond, Regular heptadecagon, Extouch triangle, Golygon, 4294967295-gon, Van Arkel–Ketelaar triangle
@@ -1134,10 +1134,10 @@
   r: Asperitas, Morning Glory cloud, Fallstreak hole, Polar stratospheric cloud, Pyrocumulonimbus cloud, Kelvin–Helmholtz cloud, Cumulus congestus, Mist, Ice fog, Sea smoke, Lenticular cloud, Cumulus humilis cloud, Helm Wind, Wave cloud, Condensation cloud, Cumulonimbus calvus, Flammagenitus, Cirrus unci
   d(last): s, Garúa, Fibratus, Altocumulus stratiformis, Cirrocumulus stratiformis, Duplicatus, Floccus, Cirrocumulus floccus, Lacunosus, Cirrocumulus lenticularis, Stratocumulus castellanus, Uncinus, Camanchaca
 
-[s-social] Name a social media platform  n=166 aliases=152  p:8 c:1 s:34 r:56 d:66 g:1
+[s-social] Name a social media platform  n=166 aliases=152  p:8 c:0 s:35 r:56 d:66 g:1
   p: Instagram, TikTok, Facebook, Snapchat, YouTube, X, Reddit, Pinterest
-  c: Myspace
-  s: LinkedIn, Discord, WhatsApp, Tumblr, Threads, Bluesky, Twitch, BeReal, Telegram, WeChat, Weibo, Douyin, Google+, Mastodon, Quora, Clubhouse, Periscope, Friendster, Bebo, Orkut, Xanga, LiveJournal, Hi5, Flickr, Vimeo, Truth Social, Parler, Gab, Nextdoor, Yik Yak, Kik, LINE, Viber, KakaoTalk
+  c: 
+  s: LinkedIn, Discord, WhatsApp, Tumblr, Threads, Bluesky, Twitch, BeReal, Telegram, WeChat, Weibo, Douyin, Myspace, Google+, Mastodon, Quora, Clubhouse, Periscope, Friendster, Bebo, Orkut, Xanga, LiveJournal, Hi5, Flickr, Vimeo, Truth Social, Parler, Gab, Nextdoor, Yik Yak, Kik, LINE, Viber, KakaoTalk
   g: Vine
   r: VK, Odnoklassniki, Xiaohongshu, Bilibili, Kuaishou, Lemon8, Letterboxd, Goodreads, Strava, Untappd, DeviantArt, Behance, Dribbble, Medium, Substack, Patreon, OnlyFans, Rumble, Kick, Habbo, Club Penguin, Neopets, Second Life, Path, Ello, Peach, Diaspora*, Minds, MeWe, Poparazzi, Dispo, Cara, Vero, Hi
   d(last): Miitomo, Wiser.org, Qzone, Gettr, Pleroma, Ekşi Sözlük, SixDegrees, Anobii, WhoSampled, Hyves, JDN Viadeo, Taimi, Flixster, Brainly, Ameba, Cloob, Dzen, Hily, Skyrock, ShareChat, OpenFeint, UpScrolled
@@ -1150,10 +1150,10 @@
   r: Toncoin, Sui, Aave, IOTA, Nano, Bitcoin Gold, Chia, Diem, Petro, Nxt, Firo, Verge, BTC-e, NEO, Primecoin, Bitcoin SV, BTCC, Zerocoin, Gemini, Gridcoin, Pump.fun, NEM, Auroracoin, Gate.com, Gram, UpBit, Vertcoin, AmbaCoin, MobileCoin, Bitvavo, $LIBRA, 1inch, World Liberty Financial, Titcoin, Basic At
   d(last): P, Coinsquare, MazaCoin, SolarCoin, Coincheck, Burstcoin, Bitkub, Everscale, Nexo, Decred, Cryptopia, JPEX, EtherRock, FairCoin, Wirex Limited, KodakCoin, Bitso, WhopperCoin, Thodex, WhiteBIT, CoinJar
 
-[s-instrument] Name a musical instrument  n=1151 aliases=1186  p:8 c:2 s:34 r:159 d:947 g:1
+[s-instrument] Name a musical instrument  n=1151 aliases=1186  p:8 c:0 s:36 r:159 d:947 g:1
   p: Piano, Guitar, Violin, Drums, Flute, Trumpet, Saxophone, Cello
-  c: Kazoo, Theremin
-  s: Clarinet, Bass guitar, Harp, Ukulele, Trombone, Tuba, Oboe, Banjo, Harmonica, Accordion, Viola, Double bass, French horn, Xylophone, Triangle, Tambourine, Bagpipes, Recorder, Organ, Keyboard, Bassoon, Sitar, Mandolin, Harpsichord, Cymbal, Glockenspiel, Marimba, Bongo drum, Didgeridoo, Synthesizer, Electric guitar, Piccolo, Cowbell, Steelpan
+  c: 
+  s: Clarinet, Bass guitar, Harp, Ukulele, Trombone, Tuba, Oboe, Banjo, Harmonica, Accordion, Viola, Double bass, French horn, Xylophone, Triangle, Tambourine, Bagpipes, Recorder, Organ, Keyboard, Bassoon, Kazoo, Theremin, Sitar, Mandolin, Harpsichord, Cymbal, Glockenspiel, Marimba, Bongo drum, Didgeridoo, Synthesizer, Electric guitar, Piccolo, Cowbell, Steelpan
   g: Hurdy-gurdy
   r: Lute, Lyre, Bugle, Cornet, Timpani, Snare drum, Bass drum, Djembe, Castanets, Maracas, Pipe organ, Mechanical music box, Hang, Gong, Jew's harp, Tin whistle, Pan flute, Hi-hat, Anvil, Singing Bowl, Baritone voice, Post horn, Wooden fish, Serpent, Talking drum, Portuguese guitar, Wood block, Pocket c
   d(last): et, Hosaphone, Kaba gaida, Kalaleng, Loophonium, Nguru, Rosem, Steerhorn, Truba, Tumpong, Volynka, Zubivka, Carimba, Chanzy, Kulibit, Lokanga, Paqin, Piwancha, Soku, Viola de arame, Wheelharp, Zhengni
@@ -1174,34 +1174,34 @@
   r: David Politzer, Gerard 't Hooft, François Englert, Saul Perlmutter, Brian Schmidt, Adam Riess, Rainer Weiss, Barry Barish, Arthur Ashkin, Gérard Mourou, James Peebles, Michel Mayor, Didier Queloz, Reinhard Genzel, Syukuro Manabe, Klaus Hasselmann, Giorgio Parisi, Alain Aspect, John Clauser, Anton Ze
   d(last): nes, Georg Bednorz, J. Michael Kosterlitz, Ben Roy Mottelson, Herbert Kroemer, Theodor W. Hänsch, Serge Haroche, Toshihide Maskawa, Hans Georg Dehmelt, Douglas Osheroff, Michel Devoret, Francis Halzen
 
-[s-muscle] Name a muscle in the human body  n=255 aliases=107  p:8 c:1 s:34 r:87 d:124 g:1
+[s-muscle] Name a muscle in the human body  n=255 aliases=107  p:8 c:0 s:35 r:87 d:124 g:1
   p: Biceps, Triceps, Quadriceps, Hamstring, Deltoid, Pectoralis major, Abdominal muscles, Heart
-  c: Gluteus maximus
-  s: Trapezius, Latissimus dorsi, Calf muscle, Diaphragm, Gastrocnemius, Soleus, Rectus abdominis, External abdominal oblique, Tongue, Masseter, Sartorius, Rhomboid major, Serratus anterior, Rotator cuff, Hip flexors, Gluteus medius, Gluteus minimus, Iliopsoas, Tibialis anterior, Orbicularis oculi, Sternocleidomastoid, Brachialis, Brachioradialis, Adductor longus, Pectoralis minor, Erector spinae, Infr
+  c: 
+  s: Gluteus maximus, Trapezius, Latissimus dorsi, Calf muscle, Diaphragm, Gastrocnemius, Soleus, Rectus abdominis, External abdominal oblique, Tongue, Masseter, Sartorius, Rhomboid major, Serratus anterior, Rotator cuff, Hip flexors, Gluteus medius, Gluteus minimus, Iliopsoas, Tibialis anterior, Orbicularis oculi, Sternocleidomastoid, Brachialis, Brachioradialis, Adductor longus, Pectoralis minor, Ere
   g: Stapedius
   r: External anal sphincter, Superior longitudinal lingual, Inferior longitudinal lingual, Gracilis, Adductor magnus, External urethral sphincter, Rectus, superior, Rectus, inferior, Rectus, lateral, External intercostal, Internal intercostal, Abductor of fifth metatarsal, Rectus, medial, Deep transvers
   d(last): , Articularis genus, Semimembranosus, Pectineus, Fibularis tertius, Popliteus, Fibularis longus, Fibularis brevis, Lumbricals of the foot, Opponens digiti minimi muscle of foot, Terminologia Anatomica
 
-[s-sinunit] Name a unit of measurement named after a person  n=38 aliases=23  p:5 c:1 s:6 r:13 d:12 g:1
+[s-sinunit] Name a unit of measurement named after a person  n=38 aliases=23  p:5 c:0 s:7 r:13 d:12 g:1
   p: Newton, Watt, Volt, Kelvin, Degree Celsius
-  c: Tesla
-  s: Degree Fahrenheit, Ampere, Ohm, Joule, Hertz, Pascal
+  c: 
+  s: Degree Fahrenheit, Ampere, Ohm, Joule, Hertz, Pascal, Tesla
   g: Torr
   r: Coulomb, Farad, Henry, Weber, Siemens, Becquerel, Gray, Sievert, Gauss, Mach number, Decibel, Curie, Maxwell
   d(last): Gilbert, Stokes, Poise, Faraday, Rankine, Röntgen, Dalton, Ångström, Oersted, Debye, Smoot, Jansky
 
-[s-3letter] Name a part of the body with exactly three letters  n=18 aliases=0  p:5 c:1 s:4 r:3 d:4 g:1
+[s-3letter] Name a part of the body with exactly three letters  n=18 aliases=0  p:5 c:0 s:5 r:3 d:4 g:1
   p: Eye, Arm, Leg, Hip, Ear
-  c: Gut
-  s: Pit, Lap, Lip, Toe
+  c: 
+  s: Pit, Lap, Lip, Toe, Gut
   g: Lid
   r: Jaw, Gum, Abs
   d(last): Bum, Rib, Tum, Pec
 
-[h-president] Name a US president  n=45 aliases=203  p:5 c:1 s:9 r:15 d:14 g:1
+[h-president] Name a US president  n=45 aliases=203  p:5 c:0 s:10 r:15 d:14 g:1
   p: Donald Trump, George Washington, George W. Bush, Barack Obama, Abraham Lincoln
-  c: Millard Fillmore
-  s: Bill Clinton, John F. Kennedy, George H. W. Bush, Thomas Jefferson, Jimmy Carter, Joe Biden, John Adams, Ronald Reagan, Andrew Jackson
+  c: 
+  s: Bill Clinton, John F. Kennedy, George H. W. Bush, Thomas Jefferson, Jimmy Carter, Joe Biden, John Adams, Ronald Reagan, Andrew Jackson, Millard Fillmore
   g: Chester A. Arthur
   r: James Madison, Richard Nixon, Andrew Johnson, Harry S. Truman, Theodore Roosevelt, James Monroe, Gerald Ford, John Tyler, Dwight D. Eisenhower, Franklin Delano Roosevelt, John Quincy Adams, William Henry Harrison, Herbert Hoover, Lyndon B. Johnson, Woodrow Wilson
   d(last): t, Franklin Pierce, Ulysses S. Grant, James K. Polk, Warren G. Harding, Calvin Coolidge, Grover Cleveland, Zachary Taylor, Martin Van Buren, James Abram Garfield, Rutherford B. Hayes, William McKinley
@@ -1214,26 +1214,26 @@
   r: Henry Dunant, Bertha von Suttner, United Nations, European Union, International Committee of the Red Cross, Doctors Without Borders, Amnesty International, UNICEF, World Food Programme, Intergovernmental Panel on Climate Change, Nihon Hidankyo, International Red Cross and Red Crescent Movement, Inte
   d(last): John Mvumbi Luthuli, Ales Bialiatski, Pugwash Conferences on Science and World Affairs, Auguste Beernaert, Nathan Söderblom, Paul-Henri-Benjamin d'Estournelles de Constant, Ludwig Quidde, Léon Jouhaux
 
-[h-roman] Name a Roman emperor  n=105 aliases=386  p:7 c:1 s:23 r:36 d:37 g:1
+[h-roman] Name a Roman emperor  n=105 aliases=386  p:7 c:0 s:24 r:36 d:37 g:1
   p: Augustus, Nero, Caligula, Marcus Aurelius, Constantine the Great, Hadrian, Trajan
-  c: Commodus
-  s: Tiberius, Claudius, Vespasian, Titus, Domitian, Diocletian, Caracalla, Septimius Severus, Antoninus Pius, Nerva, Galba, Otho, Vitellius, Severus Alexander, Aurelian, Valerian, Gallienus, Julian, Theodosius I, Romulus Augustulus, Justinian I, Constantius II, Valentinian I
+  c: 
+  s: Tiberius, Claudius, Commodus, Vespasian, Titus, Domitian, Diocletian, Caracalla, Septimius Severus, Antoninus Pius, Nerva, Galba, Otho, Vitellius, Severus Alexander, Aurelian, Valerian, Gallienus, Julian, Theodosius I, Romulus Augustulus, Justinian I, Constantius II, Valentinian I
   g: Elagabalus
   r: Valens, Philip the Arab, Decius, Maximinus Thrax, Gordian III, Probus, Geta, Maurice, Constantine II, Theodosius II, Tacitus, Florian, Gordian I, Severus, Magnus Maximus, Licinius, Lucius Verus, Jovian, Marcus, Gordian II, Pertinax, Macrinus, Didius Julianus, Constantius Chlorus, Valerian II, Flaviu
   d(last): nianus, Vetranio, Regalianus, Ingenuus, Victorinus Junior, Pacatian, Macrianus Major, Silbannacus, Jotapianus, Sabinian, Sponsianus, Bonosus, Uranius, Sabinus Iulianus, Sebastianus, Flavius Severianus
 
-[h-greek] Name a Greek god or goddess  n=367 aliases=226  p:8 c:1 s:34 r:125 d:198 g:1
+[h-greek] Name a Greek god or goddess  n=367 aliases=226  p:8 c:0 s:35 r:125 d:198 g:1
   p: Zeus, Poseidon, Hades, Athena, Aphrodite, Apollo, Artemis, Hermes
-  c: Persephone
-  s: Ares, Hera, Dionysus, Demeter, Hephaestus, Hestia, Eros, Nike, Gaia, Cronus, Rhea, Prometheus, Atlas, Pan, Helios, Selene, Eos, Nemesis, Uranus, Hypnos, Thanatos, Nyx, Iris, Hebe, Tyche, Morpheus, Heracles, Asclepius, Themis, Leto, Oceanus, Tartarus, Chaos, Eris
+  c: 
+  s: Ares, Hera, Dionysus, Demeter, Hephaestus, Hestia, Persephone, Eros, Nike, Gaia, Cronus, Rhea, Prometheus, Atlas, Pan, Helios, Selene, Eos, Nemesis, Uranus, Hypnos, Thanatos, Nyx, Iris, Hebe, Tyche, Morpheus, Heracles, Asclepius, Themis, Leto, Oceanus, Tartarus, Chaos, Eris
   g: Hecate
   r: Mnemosyne, Aeolus, Triton, Amphitrite, Charon, Hymen, Phoebe, Daphne, Hyperion, Echo, Psyche, Styx, Calypso, Circe, Aether, Doris, Maia, Proteus, Scylla, Pontus, Atë, Echidna, Metis, Dike, Tethys, Chronos, Typhon, Asia, Pallas, Bia, Phobos, Harmonia, Callisto, Theia, Charybdis, Agave, Panacea, Cybel
   d(last): phne, Polyxo, Acaste, Anaideia, Kakia, Phthonus, Keltos, Penthus, Melaena, Sangarius, Anchiale, Alpos, Hippolytos, Kourotrophos, Meliboea, Cleocharia, Teledice, Hagno, Bolbe, Epiphron, Gelos, Cynosura
 
-[h-norse] Name a Norse god or goddess  n=65 aliases=78  p:4 c:1 s:15 r:22 d:22 g:1
+[h-norse] Name a Norse god or goddess  n=65 aliases=78  p:4 c:0 s:16 r:22 d:22 g:1
   p: Odin, Thor, Loki, Frigg
-  c: Freyja
-  s: Baldur, Freyr, Tyr, Hel, Njord, Bragi, Idun, Sif, Skaði, Víðarr, Váli, Ullr, Forseti, Höðr, Ægir
+  c: 
+  s: Freyja, Baldur, Freyr, Tyr, Hel, Njord, Bragi, Idun, Sif, Skaði, Víðarr, Váli, Ullr, Forseti, Höðr, Ægir
   g: Heimdall
   r: Rán, Sól, Máni, Mímir, Hœnir, Gerðr, Nanna, Jörð, Eir, Fulla, Sága, Vár, Vé, Vili, Móði, Magni, Óðr, Ríg, Vör, Syn, Kári, Gná
   d(last): Sigyn, Kvasir, Lóðurr, Meili, Hermod, Gefjon, Dellingr, Hlín, Snotra, Gaut, Lofn, Sjöfn, Njörun, Annar, Fjörgyn, Ilmr, Glenr, Fjörgynn, Nepr, Almáttki áss, Ingunar-Freyr, Sister-wife of Njörðr
@@ -1270,10 +1270,10 @@
   r: Stoke City, Queens Park Rangers, Sheffield United, Norwich City, Fulham, Oxford United, Bournemouth, Burnley, Tottenham Hotspur, Bristol City, Sheffield Wednesday, Wolverhampton Wanderers, Watford, Preston North End, Ipswich Town, Blackburn Rovers, Portsmouth, Bolton Wanderers, Bradford City, Middle
   d(last):  Carlisle United, Luton Town, Northampton Town, Barnsley, Brentford, Millwall, Oldham Athletic, Notts County, Grimsby Town, Leyton Orient, Brighton & Hove Albion, Accrington, Darwen, Glossop North End
 
-[h-olysport] Name a sport at the Olympics (summer or winter)  n=67 aliases=48  p:5 c:1 s:16 r:21 d:23 g:1
+[h-olysport] Name a sport at the Olympics (summer or winter)  n=67 aliases=48  p:5 c:0 s:17 r:21 d:23 g:1
   p: Swimming, Athletics, Gymnastics, Basketball, Football
-  c: Curling
-  s: Tennis, Volleyball, Boxing, Cycling, Diving, Fencing, Ice hockey, Figure skating, Judo, Rowing, Sailing, Shooting, Archery, Badminton, Table tennis, Weightlifting
+  c: 
+  s: Tennis, Volleyball, Boxing, Cycling, Diving, Fencing, Ice hockey, Figure skating, Judo, Rowing, Sailing, Shooting, Archery, Badminton, Table tennis, Weightlifting, Curling
   g: Skeleton
   r: Wrestling, Taekwondo, Handball, Hockey, Golf, Rugby sevens, Equestrian, Alpine skiing, Snowboarding, Speed skating, Bobsleigh, Luge, Biathlon, Ski jumping, Canoeing, Triathlon, Modern pentathlon, Skateboarding, Surfing, Sport climbing, Breaking
   d(last): ampoline gymnastics, Ski mountaineering, BMX, Marathon, Baseball, Softball, Greco-Roman wrestling, Snowboard cross, Breakdance, Skeet shooting, Bullseye shooting, Eventing, Cross-country equestrianism
@@ -1286,10 +1286,10 @@
   r: Nico Rosberg, James Hunt, Juan Manuel Fangio, Jackie Stewart, Mika Häkkinen, Damon Hill, Mario Andretti, Graham Hill, Jim Clark, Jacques Villeneuve, Nelson Piquet, Emerson Fittipaldi, Jack Brabham
   d(last): Alberto Ascari, Keke Rosberg, John Surtees, Jody Scheckter, Alan Jones, Phil Hill, Denny Hulme, Mike Hawthorn, Nino Farina, Niki pls, Giuseppe Farina, Andrea Kimi Antonelli
 
-[h-martial] Name a martial art  n=135 aliases=83  p:9 c:1 s:29 r:46 d:49 g:1
+[h-martial] Name a martial art  n=135 aliases=83  p:9 c:0 s:30 r:46 d:49 g:1
   p: Karate, Judo, Chinese martial arts, Sumo, Kung fu, Taekwondo, Muay Thai, Wing Chun, Jujutsu
-  c: Krav Maga
-  s: Aikido, Historical European martial arts, Kendo, Sambo, Brazilian jiu-jitsu, Tai chi chuan, Japanese martial arts, Wushu, Shaolin Kung Fu, Ninjutsu, Tricking, Jeet Kune Do, Hapkido, Arnis, Sanda, Northern Praying Mantis, Pankration, Full contact karate, Kenpo, Kun Khmer, Para judo, Kumite, Budō, Choy Li Fut, Iaido, Shoot boxing, Kyokushin kaikan, Kenjutsu, Chin Na
+  c: 
+  s: Aikido, Historical European martial arts, Kendo, Sambo, Brazilian jiu-jitsu, Krav Maga, Tai chi chuan, Japanese martial arts, Wushu, Shaolin Kung Fu, Ninjutsu, Tricking, Jeet Kune Do, Hapkido, Arnis, Sanda, Northern Praying Mantis, Pankration, Full contact karate, Kenpo, Kun Khmer, Para judo, Kumite, Budō, Choy Li Fut, Iaido, Shoot boxing, Kyokushin kaikan, Kenjutsu, Chin Na
   g: Capoeira
   r: Kalaripayattu, Jōdō, German school of fencing, Daitō-ryū Aiki-jūjutsu, Kyūdō, Stick fighting, Ki Aikido, Pencak silat, Thang-Ta, Indian martial arts, Real Aikido, Korean martial arts, Okinawan kobudō, Taijutsu, Marine Corps Martial Arts Program, Vietnamese martial arts, Fujian White Crane, Chen-styl
   d(last): , Shurikenjutsu, Hōzōin-ryū, Mizongyi, Nanquan, Hojōjutsu, Haidong Gumdo, Iaijutsu, Liuhebafa, Shōrei-ryū, Singlestick, Nanbudō, Chāquán, Abir-Qesheth Hebrew Warrior Arts, Angampora, Hokushin Ittō-ryū
@@ -1310,18 +1310,18 @@
   r: Arthur Wellesley, 1st Duke of Wellington, Benjamin Disraeli, Arthur Balfour, Andy Burnham, Charles Grey, 2nd Earl Grey, James Callaghan, Ramsay MacDonald, Robert Walpole, George Hamilton-Gordon, 4th Earl of Aberdeen, George Canning, Clement Attlee, William Pitt, 1st Earl of Chatham, Edward Smith-Sta
   d(last): ount Sidmouth, William Wyndham Grenville, 1st Baron Grenville, William Cavendish-Bentinck, 3rd Duke of Portland, F. J. Robinson, 1st Viscount Goderich, Basil Feilding, 6th Earl of Denbigh, Rishi Sunak
 
-[h-egypt] Name an ancient Egyptian god or goddess  n=137 aliases=145  p:7 c:1 s:32 r:47 d:49 g:1
+[h-egypt] Name an ancient Egyptian god or goddess  n=137 aliases=145  p:7 c:0 s:33 r:47 d:49 g:1
   p: Ra, Osiris, Isis, Anubis, Horus, Set, Thoth
-  c: Bastet
-  s: Hathor, Amun, Ptah, Sobek, Sekhmet, Nut, Geb, Maat, Aten, Apophis, Atum, Nephthys, Bes, Khonsu, Shu, Tefnut, Khepri, Mut, Hapi, Neith, Serket, Wadjet, Nekhbet, Min, Khnum, Montu, Seshat, Heka, Anuket, Wepwawet, Ammit, Apis
+  c: 
+  s: Bastet, Hathor, Amun, Ptah, Sobek, Sekhmet, Nut, Geb, Maat, Aten, Apophis, Atum, Nephthys, Bes, Khonsu, Shu, Tefnut, Khepri, Mut, Hapi, Neith, Serket, Wadjet, Nekhbet, Min, Khnum, Montu, Seshat, Heka, Anuket, Wepwawet, Ammit, Apis
   g: Taweret
   r: Imhotep, Nun, Bat, Heh, Kek, Aker, Serapis, Anat, Satis, Amunet, Hu, Ash, Sia, Sokar, Iah, Shai, Amenhotep, son of Hapu, Shed, Ha, Tutu, Babi, Ihy, Hapy (Son of Horus), Bata, Nefertem, Ba-Pef, Heqet, Rem, Amun-Ra, Meretseger, Onuris, Harpocrates, Maahes, Meskhenet, Sopdu, Renenutet, Sopdet, Imsety, 
   d(last): t, Petsuchos, Tayt, Hedetet, Iunit, Shesmetet, Nebethetepet, Khor-akhti, Ta-Bitjet, Weneg, Hemsut, Khensit, Hauron, Petbe, Nehmetawy, Kherty, Hauhet, Akhty, Kauket, Her-sema-tawy, Harsomtus, Hedjhotep
 
-[h-renaissance] Name a Renaissance artist  n=170 aliases=1235  p:7 c:1 s:35 r:58 d:68 g:1
+[h-renaissance] Name a Renaissance artist  n=170 aliases=1235  p:7 c:0 s:36 r:58 d:68 g:1
   p: Leonardo da Vinci, Michelangelo, Raphael, Donatello, Titian, Albrecht Dürer, Jan van Eyck
-  c: Sandro Botticelli
-  s: Pieter Bruegel the Elder, El Greco, Hans Holbein the Younger, Filippo Brunelleschi, Giotto, Tintoretto, Paolo Veronese, Giovanni Bellini, Masaccio, Fra Angelico, Andrea Mantegna, Giorgione, Piero della Francesca, Lorenzo Ghiberti, Benvenuto Cellini, Sofonisba Anguissola, Correggio, Parmigianino, Bronzino, Andrea del Verrocchio, Domenico Ghirlandaio, Pietro Perugino, Filippo Lippi, Paolo Uccello, G
+  c: 
+  s: Sandro Botticelli, Pieter Bruegel the Elder, El Greco, Hans Holbein the Younger, Filippo Brunelleschi, Giotto, Tintoretto, Paolo Veronese, Giovanni Bellini, Masaccio, Fra Angelico, Andrea Mantegna, Giorgione, Piero della Francesca, Lorenzo Ghiberti, Benvenuto Cellini, Sofonisba Anguissola, Correggio, Parmigianino, Bronzino, Andrea del Verrocchio, Domenico Ghirlandaio, Pietro Perugino, Filippo Lipp
   g: Hieronymus Bosch
   r: Jacopo Bellini, Lorenzo Costa, Pontormo, Filippino Lippi, Karel van Mander the Elder, Pisanello, Pinturicchio, Rosso Fiorentino, Giambologna, Il Sodoma, Baldassare Peruzzi, Michelozzo, Giacomo Barozzi da Vignola, Antonis Mor, Federico Barocci, Sebastiano del Piombo, Andrea del Castagno, Benozzo Gozz
   d(last): o del Fiore, Luigi Tansillo, Bartolomeo Bimbi, Marco Palmezzano, Antonio Badile, Pier Jacopo Alari Bonacolsi, Matteo Perez d'Aleccio, Eugenio Caxés, Girolamo del Pacchia, Fernando Yáñez de la Almedina
@@ -1374,10 +1374,10 @@
   r: Indian defense, Semi-Open Game, Scholar's mate, Queen's Gambit Declined, Old Indian Defense, Gambit, The Game of the Century, Three Knights Game, King's Knight Opening, Semi-Closed Game, Larsen's Opening, King's Indian Attack, English Defence, King's Pawn Game, Queen's Pawn Game, Owen's Defence, Fro
   d(last): ap, Tartakower variant, Richter–Rauzer Attack, Giuoco pianissimo, Sicilian Defence, Taimanov Variation, Schallopp Gambit, Quaade Gambit, King's Indian Defence, Sämisch Variation, Polugaevsky Variation
 
-[h-teamsport] Name a team sport  n=52 aliases=12  p:5 c:1 s:11 r:16 d:18 g:1
+[h-teamsport] Name a team sport  n=52 aliases=12  p:5 c:0 s:12 r:16 d:18 g:1
   p: Football, Basketball, Baseball, American football, Volleyball
-  c: Quidditch
-  s: Ice hockey, Rugby union, Cricket, Water polo, Lacrosse, Handball, Field hockey, Softball, Ultimate, Netball, Rugby league
+  c: 
+  s: Ice hockey, Rugby union, Cricket, Water polo, Lacrosse, Handball, Field hockey, Softball, Ultimate, Netball, Rugby league, Quidditch
   g: Sepak takraw
   r: Australian rules football, Gaelic football, Hurling, Polo, Korfball, Kabaddi, Bandy, Dodgeball, Kickball, Rowing, Curling, Roller derby, Bossaball, Underwater hockey, Floorball, Beach volleyball
   d(last): h soccer, Paintball, Tug of war, Cycle ball, Tchoukball, Kin-Ball, Hornussen, Shinty, Camogie, Rinkball, Ringette, Broomball, Wheelchair basketball, Goalball, Sitting volleyball, Synchronized swimming
